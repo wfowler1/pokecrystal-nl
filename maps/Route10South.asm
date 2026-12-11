@@ -70,8 +70,8 @@ PokefanmRobertAfterBattleText:
 Route10SignText:
 	text "ROUTE 10"
 
-	para "CERULEAN CITY -"
-	line "LAVENDER TOWN"
+	para "CERULEUMSTAD -" ; "CERULEAN CITY -"
+	line "LAVENDELVEEN" ; "LAVENDER TOWN"
 	done
 
 Route10South_MapEvents:

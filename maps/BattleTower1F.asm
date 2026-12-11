@@ -382,7 +382,7 @@ Text_BattleTowerIntroduction_1: ; unreferenced
 
 	para "There are many"
 	line "BATTLE ROOMS in"
-	cont "the BATTLE TOWER."
+	cont "the GEVECHTSTOREN." ; "the BATTLE TOWER."
 
 	para "Each ROOM holds"
 	line "seven trainers."
@@ -561,7 +561,7 @@ Text_PleaseStepThisWay:
 Text_WouldYouLikeToHearAboutTheBattleTower:
 	text "Wil je horen wat" ; "Would you like to"
 	line "gebeurt in de" ; "hear about the"
-	cont "GEVECHTSOREN?" ; "BATTLE TOWER?"
+	cont "GEVECHTSTOREN?" ; "BATTLE TOWER?"
 	done
 
 Text_CantBeRegistered:

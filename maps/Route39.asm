@@ -316,8 +316,8 @@ PokefanfJaimeAfterBattleText:
 Route39SignText:
 	text "ROUTE 39"
 
-	para "OLIVINE CITY -"
-	line "ECRUTEAK CITY"
+	para "OLIVIJNDAM -" ; "OLIVINE CITY -"
+	line "TEAKSTAD" ; "ECRUTEAK CITY"
 	done
 
 MoomooFarmSignText:

@@ -218,7 +218,7 @@ FastShip1FSailor1Text_ToVermilion:
 FastShip1FSailor1Text_ToOlivine:
 	text "SNELSCHIP S.S.AQUA" ; "FAST SHIP S.S.AQUA"
 	line "is op weg naar" ; "is en route to"
-	cont "OLIVINE CITY." ; "OLIVINE CITY."
+	cont "OLIVIJNDAM." ; "OLIVINE CITY."
 
 	para "We kondigen het" ; "We will make an"
 	line "aan zodra we" ; "announcement when"
@@ -274,7 +274,7 @@ FastShip1FGrandpaText:
 FastShip1FSailor1Text_InOlivine:
 	text "SNELSCHIP S.S.AQUA" ; "FAST SHIP S.S.AQUA"
 	line "is aangekomen in" ; "has arrived in"
-	cont "OLIVINE CITY." ; "OLIVINE CITY."
+	cont "OLIVIJNDAM." ; "OLIVINE CITY."
 	done
 
 FastShip1FSailor1Text_InVermilion:

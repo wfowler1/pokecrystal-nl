@@ -260,7 +260,7 @@ PokemonFanClubSignText:
 	done
 
 VermilionCityDiglettsCaveSignText:
-	text "GRAAFJE-GROT"  ; "DIGLETT'S CAVE"
+	text "GRAAFJESGROT"  ; "DIGLETT'S CAVE"
 	done
 
 VermilionCityPortSignText:

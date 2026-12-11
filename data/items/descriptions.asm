@@ -767,7 +767,7 @@ CardKeyDesc:
 
 MachinePartDesc:
 	db   "Onderdeel uit de" ; "A machine part for"
-	next "STROOMCENTRALE.@" ; "the POWER PLANT.@"
+	next "ENERGIECENTRALE.@" ; "the POWER PLANT.@"
 
 EggTicketDesc:
 	db   "Gebruik in Golden-" ; "May use at Golden-"
@@ -930,7 +930,7 @@ TeruSama22Desc:
 
 UpGradeDesc:
 	db   "Mysterieuze doos" ; "A mysterious box"
-	next "van SILPH CO.@" ; "made by SILPH CO.@"
+	next "van SILPH B.V.@" ; "made by SILPH CO.@"
 
 BerryDesc:
 	db   "Herstelt 10 LP van" ; "A self-restore"

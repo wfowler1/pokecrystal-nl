@@ -75,8 +75,8 @@ CooltrainerfQuinnAfterBattleText:
 Route1SignText:
 	text "ROUTE 1"
 
-	para "PALLET TOWN -"
-	line "VIRIDIAN CITY"
+	para "PALETDORP -" ; "PALLET TOWN -"
+	line "VIRIDIAANSTAD" ; "VIRIDIAN CITY"
 	done
 
 Route1_MapEvents:

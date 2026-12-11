@@ -68,8 +68,8 @@ FuchsiaCityPokefanMText:
 	done
 
 FuchsiaCityTeacherText:
-	text "De SAFARIZONE is" ; "The SAFARI ZONE is"
-	line "dicht… Jammer," ; "closed… It's sad,"
+	text "Het SAFARIGEBIED" ; "The SAFARI ZONE is"
+	line "is dicht… Jammer," ; "closed… It's sad,"
 
 	para "want het is" ; "considering it's"
 	line "FUCHSIA's hoofd-" ; "FUCHSIA's main"
@@ -77,14 +77,14 @@ FuchsiaCityTeacherText:
 	done
 
 FuchsiaCitySignText:
-	text "FUCHSIA CITY"
+	text "FUCHSIASTAD" ; "FUCHSIA CITY"
 
 	para "Aanschouw! Het is" ; "Behold! It's"
 	line "passie-roze!" ; "Passion Pink!"
 	done
 
 FuchsiaGymSignText:
-	text "FUCHSIA CITY"
+	text "FUCHSIASTAD" ; "FUCHSIA CITY"
 	line "#MON-GYMLEIDER:"
 	cont "JANINE" ; "LEADER: JANINE"
 
@@ -96,13 +96,13 @@ SafariZoneOfficeSignText:
 	text "Er is een" ; "There's a notice"
 	line "briefje hier…" ; "here…"
 
-	para "SAFARIZONE-KANTOOR" ; "SAFARI ZONE OFFICE"
+	para "SAFARIKANTOOR" ; "SAFARI ZONE OFFICE"
 	line "is dicht tot" ; "is closed until"
 	cont "nader order." ; "further notice."
 	done
 
 WardensHomeSignText:
-	text "SAFARIZONE" ; "SAFARI ZONE"
+	text "SAFARIGEBIED" ; "SAFARI ZONE"
 	line "BOSWACHTERSHUISJE" ; "WARDEN'S HOME"
 	done
 
@@ -110,8 +110,8 @@ SafariZoneClosedSignText:
 	text "De BOSWACHTER is" ; "The WARDEN is"
 	line "op reis." ; "traveling abroad."
 
-	para "Daarom is de" ; "Therefore, the"
-	line "SAFARIZONE" ; "SAFARI ZONE is"
+	para "Daarom is het" ; "Therefore, the"
+	line "SAFARIGEBIED" ; "SAFARI ZONE is"
 	cont "gesloten." ; "closed."
 	done
 

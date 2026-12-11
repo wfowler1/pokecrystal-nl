@@ -241,7 +241,7 @@ FakeDirectorTextAfter:
 Executivef1SeenText:
 	text "Herken je mij van" ; "Remember me from"
 	line "de SCHUILPLAATS" ; "the HIDEOUT in"
-	cont "in MAHOGANY TOWN?" ; "MAHOGANY TOWN?"
+	cont "in MAHONIEDORP?" ; "MAHOGANY TOWN?"
 
 	para "Ik verloor toen," ; "I lost then, but I"
 	line "maar deze keer" ; "won't this time."
@@ -340,7 +340,7 @@ RadioTower5FDirectorThankYouText:
 
 RadioTower5FDirectorDescribeClearBellText:
 	text "Er was hier in" ; "There used to be a"
-	line "GOLDENROD CITY" ; "tower right here"
+	line "GULDENSTAD" ; "tower right here"
 	cont "vroeger een toren." ; "in GOLDENROD CITY."
 
 	para "Maar die was oud" ; "But it was old and"
@@ -366,7 +366,7 @@ RadioTower5FDirectorDescribeClearBellText:
 	line "verband met de" ; "connection to the"
 
 	para "TINTOREN in" ; "TIN TOWER in"
-	line "ECRUTEAK CITY…"
+	line "TEAKSTAD…" ; "ECRUTEAK CITY…"
 
 	para "Ah!"
 

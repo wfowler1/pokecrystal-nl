@@ -740,11 +740,11 @@ LoadPinkPage:
 	ret
 
 .Status_Type:
-	db   "STATUS/"
-	next "TYPE/@"
+	db   "STATUS/" ; "STATUS/"
+	next "TYPE/@" ; "TYPE/@"
 
 .OK_str:
-	db "OK @"
+	db "OK @" ; "OK @"
 
 .ExpPointStr:
 	db "ERV PUNTEN@" ; "EXP POINTS@"
@@ -756,7 +756,7 @@ LoadPinkPage:
 	db "NAAR@" ; "TO@"
 
 .PkrsStr:
-	db "#RUS@"
+	db "#RUS@" ; "#RUS@"
 
 .HappinessStr:
 	db "BLIJDSCHAP@" ; "HAPPINESS@"
@@ -801,7 +801,7 @@ LoadGreenPage:
 	db "VOORW.@" ; "ITEM@"
 
 .ThreeDashes:
-	db "---@"
+	db "---@" ; "---@"
 
 .Move:
 	db "AANVAL@" ; "MOVE@"
@@ -924,10 +924,10 @@ LoadBluePage:
 	ret
 
 IDNoString:
-	db "<ID>№.@"
+	db "<ID>№.@" ; "<ID>№.@"
 
 OTString:
-	db "OT/@"
+	db "OT/@" ; "OT/@"
 
 MetAtMapString:
 	db "ONTMOET/@" ; "MET/@"
@@ -1532,7 +1532,7 @@ EggString:
 	db "EI@" ; "EGG@"
 
 FiveQMarkString:
-	db "?????@"
+	db "?????@" ; "?????@"
 
 EggSoonString:
 	db   "Het maakt geluid" ; "It's making sounds"

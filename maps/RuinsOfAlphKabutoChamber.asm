@@ -162,7 +162,7 @@ RuinsOfAlphKabutoChamberReceptionistText:
 	para "Aan de rechterkant" ; "To the right is a"
 	line "staat een be-" ; "description of the"
 	cont "schrijving van de" ; "#MON."
-	cont "#MON."
+	cont "#MON." ; "#MON."
 
 	para "Wetenschappers" ; "Scientists in the"
 	line "achterin onder-" ; "back are examining"
@@ -246,7 +246,7 @@ RuinsOfAlphKabutoChamberWallHoleText:
 RuinsOfAlphKabutoChamberAncientReplicaText:
 	text "Het is een replica" ; "It's a replica of"
 	line "van een oude #-" ; "an ancient #-"
-	cont "MON."
+	cont "MON." ; "MON."
 	done
 
 RuinsOfAlphKabutoChamberDescriptionText:

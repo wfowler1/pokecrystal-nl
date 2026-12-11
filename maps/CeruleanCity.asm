@@ -227,14 +227,14 @@ CeruleanCityYoungsterText2:
 	done
 
 CeruleanCitySignText:
-	text "CERULEAN CITY" ; "CERULEAN CITY"
+	text "CERULEUMSTAD" ; "CERULEAN CITY"
 
 	para "Omringd door een" ; "A Mysterious Blue"
 	line "mysterieus aura" ; "Aura Surrounds It"
 	done
 
 CeruleanGymSignText:
-	text "CERULEAN CITY" ; "CERULEAN CITY"
+	text "CERULEUMSTAD" ; "CERULEAN CITY"
 	line "#MON-GYMLEIDER:" ; "#MON GYM"
 	cont "MISTY" ; "LEADER: MISTY"
 
@@ -247,8 +247,8 @@ CeruleanBikeShopSignText:
 	line "een briefje…" ; "here…"
 
 	para "De FIETSENWINKEL" ; "The BIKE SHOP has"
-	line "is nu in GOLDENROD" ; "moved to GOLDENROD"
-	cont "CITY in JOHTO…" ; "CITY in JOHTO…"
+	line "is nu in GULDEN-" ; "moved to GOLDENROD"
+	cont "STAD in JOHTO…" ; "CITY in JOHTO…"
 	done
 
 CeruleanPoliceSignText:

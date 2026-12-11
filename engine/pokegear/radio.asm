@@ -571,7 +571,7 @@ OaksPKMNTalk11:
 	jp PlaceRadioString
 
 .pokemon_string
-	db "#MON@"
+	db "#MON@" ; "#MON@"
 
 OaksPKMNTalk12:
 	ld hl, wRadioTextDelay
@@ -658,10 +658,10 @@ PokedexShow_GetDexEntryBank:
 	ret
 
 .PokedexEntryBanks:
-	db BANK("Pokedex Entries 001-064")
-	db BANK("Pokedex Entries 065-128")
-	db BANK("Pokedex Entries 129-192")
-	db BANK("Pokedex Entries 193-251")
+	db BANK("Pokedex Nummers 001-064") ; "Pokedex Entries 001-064"
+	db BANK("Pokedex Nummers 065-128") ; "Pokedex Entries 065-128"
+	db BANK("Pokedex Nummers 129-192") ; "Pokedex Entries 129-192"
+	db BANK("Pokedex Nummers 193-251") ; "Pokedex Entries 193-251"
 
 PokedexShow1:
 	call StartRadioStation

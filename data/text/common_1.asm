@@ -1291,8 +1291,8 @@ _TradingMonForOTMonText::
 ; Mobile Adapter End
 
 _ObtainedTheVoltorbBadgeText:: ; unreferenced
-	text "kreeg the" ; "Obtained the"
-	line "VOLTORBBADGE!" ; "VOLTORBBADGE!"
+	text "kreeg de" ; "Obtained the"
+	line "VOLTBALBADGE!" ; "VOLTORBBADGE!"
 	done
 
 _AskFloorElevatorText::

@@ -331,7 +331,7 @@ SailorGarrettAfterBattleText:
 	line "passagiers tussen" ; "passengers from"
 
 	para "VERMILION CITY en" ; "VERMILION CITY to"
-	line "OLIVINE CITY." ; "OLIVINE CITY."
+	line "OLIVIJNDAM." ; "OLIVINE CITY."
 	done
 
 FisherJonahSeenText:

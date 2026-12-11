@@ -88,9 +88,9 @@ IrwinRisingBadgeGossipText:
 
 IrwinEliteFourGossipText:
 	text "Gisteren ging ik" ; "Yesterday, I went"
-	line "naar NEW BARK" ; "out to NEW BARK"
+	line "naar NIEUWLOOF" ; "out to NEW BARK"
 
-	para "TOWN. Daar was een" ; "TOWN.  There was a"
+	para "Daar was een" ; "TOWN.  There was a"
 	line "dame die erg veel" ; "lady who looked a"
 
 	para "op jou leek," ; "lot like you,"

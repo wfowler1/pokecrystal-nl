@@ -62,7 +62,7 @@ DayOfWeekSiblingsHousePokedexText3:
 	line "ROUTE 32"
 
 	para "Zaterdag, SANTOS" ; "Saturday, SANTOS"
-	line "BLACKTHORN CITY"
+	line "SLEEDOORNSTAD" ; "BLACKTHORN CITY"
 
 	para "Zondag, SUNNY" ; "Sunday, SUNNY"
 	line "ROUTE 37"

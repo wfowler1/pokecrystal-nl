@@ -542,18 +542,18 @@ Route32CooltrainerMText_AideIsWaiting:
 	done
 
 Route32CooltrainerMText_UnusedSproutTower:
-	text "Heb je SPROUT-" ; "Have you gone to"
+	text "Heb je SCHEUT-" ; "Have you gone to"
 	line "TOREN al bezocht?" ; "SPROUT TOWER?"
 
-	para "Als je ooit VIOLET" ; "If you ever visit"
-	line "CITY bezoekt," ; "VIOLET CITY, "
+	para "Als je ooit naar" ; "If you ever visit"
+	line "VIOOLHOVEN gaat," ; "VIOLET CITY, "
 
 	para "verwachten ze dat" ; "they'll expect you"
 	line "je daar traint." ; "to train there."
 
 	para "Zo starten alle" ; "That's basic for"
 	line "trainers. Ga naar" ; "trainers. Go to"
-	cont "SPROUT-TOREN!" ; "SPROUT TOWER!"
+	cont "SCHEUTTOREN!" ; "SPROUT TOWER!"
 	done
 
 Route32CooltrainerMText_VioletGym:
@@ -577,7 +577,7 @@ Route32CooltrainerMText_HaveThisSeed:
 	line "je veel hebt" ; "the training you"
 
 	para "getraind rond" ; "gave them around"
-	line "VIOLET CITY." ; "VIOLET CITY."
+	line "VIOOLHOVEN." ; "VIOLET CITY."
 
 	para "Het trainen rond" ; "The training at"
 	line "de GYM hielp vast" ; "the GYM must have"
@@ -586,7 +586,7 @@ Route32CooltrainerMText_HaveThisSeed:
 	line "meest." ; "helpful."
 
 	para "Een souvenir" ; "As a souvenir of"
-	line "uit VIOLET CITY," ; "VIOLET CITY, take"
+	line "uit VIOOLHOVEN," ; "VIOLET CITY, take"
 	cont "voor jou." ; "this."
 
 	para "Het versterkt de" ; "It increases the"
@@ -596,7 +596,7 @@ Route32CooltrainerMText_HaveThisSeed:
 
 Route32CooltrainerMText_ExperiencesShouldBeUseful:
 	text "Je ervaringen uit" ; "Your experiences"
-	line "VIOLET CITY komen" ; "in VIOLET CITY"
+	line "VIOOLHOVEN komen" ; "in VIOLET CITY"
 
 	para "vast van pas op" ; "should be useful"
 	line "je reis." ; "for your journey."
@@ -814,7 +814,7 @@ PicnickerLiz1AfterText:
 
 BirdKeeperPeterSeenText:
 	text "Die BADGE! Die is" ; "That BADGE! It's"
-	line "van VIOLET CITY!" ; "from VIOLET CITY!"
+	line "van VIOOLHOVEN!" ; "from VIOLET CITY!"
 
 	para "Heb je FALKNER" ; "You beat FALKNER?"
 	line "verslagen?"
@@ -828,7 +828,7 @@ BirdKeeperPeterBeatenText:
 BirdKeeperPeterAfterText:
 	text "Ik zou weer moeten" ; "I should train"
 	line "trainen in de GYM" ; again at the GYM"
-	cont "in VIOLET CITY." ; "in VIOLET CITY."
+	cont "in VIOOLHOVEN." ; "in VIOLET CITY."
 	done
 
 Route32UnusedText: ; unreferenced
@@ -907,8 +907,8 @@ FriedaNotFridayText:
 Route32SignText:
 	text "ROUTE 32" ; "ROUTE 32"
 
-	para "VIOLET CITY -" ; "VIOLET CITY -"
-	line "AZALEA TOWN" ; "AZALEA TOWN"
+	para "VIOOLHOVEN -" ; "VIOLET CITY -"
+	line "AZALEADORP" ; "AZALEA TOWN"
 	done
 
 Route32RuinsSignText:

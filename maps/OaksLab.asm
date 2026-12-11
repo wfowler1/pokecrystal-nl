@@ -142,7 +142,7 @@ OakOpenMtSilverText:
 	cont "geval, <PLAY_G>." ;
 
 	para "Ga naar INDIGO-" ; "Go up to INDIGO"
-	line "PLATEAU. Je kan" ; "PLATEAU. You can"
+	line "HOOGTE. Je kan" ; "PLATEAU. You can"
 
 	para "ZILVERBERG vanaf" ; "reach MT.SILVER"
 	line "daar bereiken." ; "from there."
@@ -256,8 +256,8 @@ OaksLabPCText:
 	para "Het verheugt me" ; "I'm delighted to"
 	line "dat te horen." ; "hear that."
 
-	para "ELM in NEW BARK"
-	line "TOWN 8-)"
+	para "ELM in" ; "ELM in NEW BARK"
+	line "NIEUWLOOF." ; "TOWN 8-)"
 	done
 
 OaksLab_MapEvents:

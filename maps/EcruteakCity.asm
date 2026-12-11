@@ -219,7 +219,7 @@ EcruteakCityGramps3Text:
 	done
 
 EcruteakCitySignText:
-	text "ECRUTEAK CITY" ; "ECRUTEAK CITY"
+	text "TEAKSTAD" ; "ECRUTEAK CITY"
 	line "Een Historische" ; "A Historical City"
 	cont "Stad" ; 
 
@@ -236,7 +236,7 @@ TinTowerSignText:
 	done
 
 EcruteakGymSignText:
-	text "ECRUTEAK CITY" ; "ECRUTEAK CITY"
+	text "TEAKSTAD" ; "ECRUTEAK CITY"
 	line "#MON-GYMLEIDER:" ; "#MON GYM"
 	cont "MORTY" ; "LEADER: MORTY"
 

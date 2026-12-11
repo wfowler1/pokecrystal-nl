@@ -77,7 +77,7 @@ LavenderTownYoungsterText:
 	done
 
 LavenderTownSignText:
-	text "LAVENDER TOWN"
+	text "LAVENDELVEEN" ; "LAVENDER TOWN"
 
 	para "Het Edele" ; "The Noble Purple"
 	line "Purperen Dorp" ; "Town"

@@ -254,7 +254,7 @@ ClairText_WhatsTheMatterDragonDen:
 	line "daar komt?" ; "get there?"
 
 	para "Ga vanaf hier naar" ; "From here, go to"
-	line "NEW BARK TOWN."
+	line "NIEUWLOOF." ; "NEW BARK TOWN."
 
 	para "SURF dan naar het" ; "Then SURF east to"
 	line "oosten." ; "#MON LEAGUE."

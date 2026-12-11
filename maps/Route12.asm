@@ -157,7 +157,7 @@ Route12SignText:
 	text "ROUTE 12"
 
 	para "NOORDWAARTS NAAR" ; "NORTH TO LAVENDER"
-	line "LAVENDER TOWN" ; "TOWN"
+	line "LAVENDELVEEN" ; "TOWN"
 	done
 
 FishingSpotSignText:

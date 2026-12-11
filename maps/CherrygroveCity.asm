@@ -535,7 +535,7 @@ MysticWaterGuyTextAfter:
 	done
 
 CherrygroveCitySignText:
-	text "CHERRYGROVE CITY"
+	text "KERSENBURG" ; "CHERRYGROVE CITY"
 
 	para "Stad van Schattige" ; "The City of Cute,"
 	line "Geurende Bloemen." ; "Fragrant Flowers"

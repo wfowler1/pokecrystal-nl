@@ -316,7 +316,7 @@ GoldenrodCityCooltrainerF1Text_ClearedRadioTower:
 
 GoldenrodCityCooltrainerF2Text:
 	text "De RADIOTOREN in" ; "The RADIO TOWER in"
-	line "GOLDENROD CITY is" ; "GOLDENROD CITY is"
+	line "GULDENSTAD is" ; "GOLDENROD CITY is"
 	cont "'n oriëntatiepunt." ; "a landmark."
 
 	para "Ze voeren een" ; "They're running a"
@@ -415,12 +415,12 @@ GoldenrodCityRocket6Text:
 	done
 
 GoldenrodCityStationSignText:
-	text "GOLDENROD CITY" ; "GOLDENROD CITY"
-	line "STATION" ; "STATION"
+	text "STATION" ; "GOLDENROD CITY"
+	line "GULDENSTAD" ; "STATION"
 	done
 
 GoldenrodCityRadioTowerSignText:
-	text "GOLDENROD CITY" ; "GOLDENROD CITY"
+	text "GULDENSTAD" ; "GOLDENROD CITY"
 	line "RADIOTOREN" ; "RADIO TOWER"
 	done
 
@@ -428,12 +428,12 @@ GoldenrodDeptStoreSignText:
 	text "Grote selectie aan" ; "Full Selection of"
 	line "#MON-goederen!" ; "#MON Goods!"
 
-	para "GOLDENROD CITY" 
+	para "GULDENSTAD" ; "GOLDENROD CITY"
 	line "WARENHUIS" ; "DEPT.STORE"
 	done
 
 GoldenrodGymSignText:
-	text "GOLDENROD CITY" ; "GOLDENROD CITY"
+	text "GULDENSTAD" ; "GOLDENROD CITY"
 	line "#MON-GYMLEIDER:"
 	cont "WHITNEY" ; "LEADER: WHITNEY"
 
@@ -442,7 +442,7 @@ GoldenrodGymSignText:
 	done
 
 GoldenrodCitySignText:
-	text "GOLDENROD CITY" ; "GOLDENROD CITY"
+	text "GULDENSTAD" ; "GOLDENROD CITY"
 
 	para "De Feestelijke" ; "The Festive City"
 	line "Stad van Weelde" ; "of Opulent Charm"
@@ -458,7 +458,7 @@ GoldenrodCityBikeShopSignText:
 GoldenrodCityGameCornerSignText:
 	text "Jouw speeltuin!" ; "Your Playground!"
 
-	para "GOLDENROD CITY"
+	para "GULDENSTAD" ; "GOLDENROD CITY"
 	line "SPELHOEK" ; "GAME CORNER"
 	done
 

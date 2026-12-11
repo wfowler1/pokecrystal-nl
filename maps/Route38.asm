@@ -333,7 +333,7 @@ BirdKeeperTobyBeatenText:
 
 BirdKeeperTobyAfterBattleText:
 	text "Ik wil trainen in" ; "I plan to train in"
-	line "CIANWOOD CITY om" ; "CIANWOOD CITY to"
+	line "AZUURDAM om" ; "CIANWOOD CITY to"
 
 	para "mijn #MON te" ; "teach my #MON"
 	line "leren VLIEGEN." ; "how to FLY."
@@ -450,8 +450,8 @@ BeautyOliviaAfterBattleText:
 Route38SignText:
 	text "ROUTE 38"
 
-	para "OLIVINE CITY -"
-	line "ECRUTEAK CITY"
+	para "OLIVIJNDAM -" ; "OLIVINE CITY -"
+	line "TEAKSTAD" ; "ECRUTEAK CITY"
 	done
 
 Route38TrainerTipsText:

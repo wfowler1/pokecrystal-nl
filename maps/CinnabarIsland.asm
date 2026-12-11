@@ -119,7 +119,7 @@ CinnabarIslandGymSignText:
 	done
 
 CinnabarIslandSignText:
-	text "CINNABAR EILAND" ; "CINNABAR ISLAND"
+	text "CINNABER-EILAND" ; "CINNABAR ISLAND"
 
 	para "De Vurige Stad van" ; "The Fiery Town of"
 	line "Brandend Verlangen" ; "Burning Desire"

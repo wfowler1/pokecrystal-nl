@@ -191,14 +191,14 @@ CeladonCityLassText:
 	done
 
 CeladonCitySignText:
-	text "CELADON CITY" ; "CELADON CITY"
+	text "ZEEGROENSTAD" ; "CELADON CITY"
 
 	para "De stad van" ; "The City of"
 	line "Regenboogdromen" ; "Rainbow Dreams"
 	done
 
 CeladonGymSignText:
-	text "CELADON CITY" ; "CELADON CITY"
+	text "ZEEGROENSTAD" ; "CELADON CITY"
 	line "#MON-GYMLEIDER:" ; "#MON GYM"
 	cont "ERIKA" ; "LEADER: ERIKA"
 

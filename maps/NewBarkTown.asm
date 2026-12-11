@@ -260,7 +260,7 @@ NewBarkTownRivalText2:
 	done
 
 NewBarkTownSignText:
-	text "NEW BARK TOWN" ; "NEW BARK TOWN"
+	text "NIEUWLOOF" ; "NEW BARK TOWN"
 
 	para "Het Dorp Waar de" ; "The Town Where the"
 	line "Wind van een Nieuw" ; "Winds of a New"
