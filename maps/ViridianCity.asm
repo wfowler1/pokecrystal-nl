@@ -180,7 +180,7 @@ ViridianCityYoungsterText:
 	line "veel voorwerpen" ; "are many items on"
 
 	para "op de grond liggen" ; "the ground in"
-	line "in VIRIDIANWOUD." ; "VIRIDIAN FOREST."
+	line "in VIRIDIAANWOUD." ; "VIRIDIAN FOREST."
 	done
 
 ViridianCitySignText:
@@ -205,7 +205,7 @@ ViridianCityWelcomeSignText:
 	line "VIRIDIAN CITY,"
 
 	para "DE POORT NAAR" ; "THE GATEWAY TO"
-	line "INDIGO-PLATEAU" ; "INDIGO PLATEAU"
+	line "INDIGO-HOOGTE" ; "INDIGO PLATEAU"
 	done
 
 TrainerHouseSignText:

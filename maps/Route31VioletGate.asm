@@ -15,7 +15,7 @@ Route31VioletGateCooltrainerFScript:
 
 Route31VioletGateOfficerText:
 	text "Hallo daar!" ; "Hi there!"
-	line "Heb je de SPROUT-" ; "Did you visit"
+	line "Heb je de SCHEUT-" ; "Did you visit"
 	cont "TOREN bezocht?" ; "SPROUT TOWER?"
 	done
 

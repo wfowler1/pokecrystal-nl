@@ -85,7 +85,7 @@ BikerDwayneSeenText:
 	done
 
 BikerDwayneBeatenText:
-	text "S-sorry!"
+	text "S-sorry!" ; "S-sorry!"
 	done
 
 BikerDwayneAfterBattleText:

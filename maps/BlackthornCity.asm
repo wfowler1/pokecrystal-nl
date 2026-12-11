@@ -275,14 +275,14 @@ BlackthornCooltrainerF2Text:
 	done
 
 BlackthornCitySignText:
-	text "BLACKTHORN CITY"
+	text "SLEEDOORNSTAD" ; "BLACKTHORN CITY"
 
 	para "Stil Toevluchts-" ; "A Quiet Mountain"
 	line "oord in de Bergen." ; "Retreat"
 	done
 
 BlackthornGymSignText:
-	text "BLACKTHORN CITY"
+	text "SLEEDOORNSTAD" ; "BLACKTHORN CITY"
 	line "#MON-GYMLEIDER:" ; "#MON GYM"
 	cont "CLAIR" ; "LEADER: CLAIR"
 

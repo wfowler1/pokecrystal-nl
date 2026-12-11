@@ -69,7 +69,7 @@ SproutTower1FSage1Text:
 	done
 
 SproutTower1FSage2Text:
-	text "SPROUT-TOREN werd" ; "SPROUT TOWER was"
+	text "SCHEUTTOREN werd" ; "SPROUT TOWER was"
 	line "lang geleden" ; "built long ago"
 
 	para "gebouwd om #MON" ; "as a place for"

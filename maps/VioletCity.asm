@@ -205,7 +205,7 @@ Text_HereTeacherIAm:
 VioletCityLassText:
 	text "Het gerucht is dat" ; "Ghosts are rumored"
 	line "geesten rondspoken" ; "to appear in"
-	cont "in SPROUT-TOREN." ; "SPROUT TOWER."
+	cont "in SCHEUTTOREN." ; "SPROUT TOWER."
 
 	para "Men zegt dat" ; "They said normal-"
 	line "normale aanvallen" ; "type #MON moves"
@@ -249,14 +249,14 @@ VioletCityYoungsterText:
 	done
 
 VioletCitySignText:
-	text "VIOLET CITY"
+	text "VIOOLHOVEN" ; "VIOLET CITY"
 
 	para "De Stad van Nos-" ; "The City of"
 	line "talgische Geuren" ; "Nostalgic Scents"
 	done
 
 VioletGymSignText:
-	text "VIOLET CITY"
+	text "VIOOLHOVEN" ; "VIOLET CITY"
 	line "#MON-GYMLEIDER:" ; "#MON GYM"
 	cont "FALKNER" ; "LEADER: FALKNER"
 

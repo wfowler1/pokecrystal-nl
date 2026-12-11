@@ -513,7 +513,7 @@ RockSmashGuyText3:
 UnusedOddTreeText: ; unreferenced
 	text "Een vreemde boom" ; "An odd tree is"
 	line "blokkeert de weg" ; "blocking the way"
-	cont "naar GOLDENROD." ; "to GOLDENROD CITY."
+	cont "naar GULDENSTAD." ; "to GOLDENROD CITY."
 
 	para "Ik wilde het" ; "I wanted to go see"
 	line "pas geopende," ; "the huge #MON"
@@ -525,7 +525,7 @@ UnusedOddTreeText: ; unreferenced
 Route36LassText:
 	text "Een vreemde boom" ; "An odd tree is"
 	line "blokkeert de weg" ; "blocking the way"
-	cont "naar GOLDENROD." ; "to GOLDENROD CITY."
+	cont "naar GULDENSTAD." ; "to GOLDENROD CITY."
 
 	para "Daardoor kan ik" ; "It's preventing"
 	line "er niet shoppen." ; "me from shopping."

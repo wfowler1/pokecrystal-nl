@@ -183,10 +183,10 @@ Route13SignText:
 
 Route13DirectionsSignText:
 	text "NOORD NAAR" ; "NORTH TO LAVENDER"
-	line "LAVENDER TOWN" ; "TOWN"
+	line "LAVENDELVEEN" ; "TOWN"
 
 	para "WEST NAAR" ; "WEST TO FUCHSIA"
-	line "FUCHSIA CITY" ; "CITY"
+	line "FUCHSIASTAD" ; "CITY"
 	done
 
 Route13_MapEvents:

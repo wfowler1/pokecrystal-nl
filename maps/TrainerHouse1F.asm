@@ -54,7 +54,7 @@ TrainerHouse1FReceptionistText:
 TrainerHouse1FCooltrainerMText:
 	text "VIRIDIAN ligt het" ; "VIRIDIAN is the"
 	line "dichtst bij het" ; "town closest to"
-	cont "INDIGO-PLATEAU." ; "INDIGO PLATEAU."
+	cont "INDIGO-HOOGTE." ; "INDIGO PLATEAU."
 
 	para "Deze plek is ge-" ; "They built this"
 	line "bouwd omdat zoveel" ; "place because so"
@@ -63,7 +63,7 @@ TrainerHouse1FCooltrainerMText:
 	line "passeerden op" ; "through on their"
 
 	para "weg naar het" ; "way up to INDIGO"
-	line "INDIGO-PLATEAU." ; "PLATEAU."
+	line "INDIGO-HOOGTE." ; "PLATEAU."
 	done
 
 TrainerHouse1FCooltrainerFText:

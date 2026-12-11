@@ -27,9 +27,9 @@ _NameRaterWhichMonText::
 	prompt
 
 _NameRaterBetterNameText::
-	text "Hm… @"
+	text "Hm… @" ; "Hm… @"
 	text_ram wStringBuffer1 ; MaxLength MaxPokemonNameLength
-	text "…"
+	text "…" ; "…"
 	line "Dat is best een" ; "That's a fairly"
 	cont "prima naam." ; "decent name."
 
@@ -60,9 +60,9 @@ _NameRaterComeAgainText::
 	done
 
 _NameRaterPerfectNameText::
-	text "Hm… @"
+	text "Hm… @" ; "Hm… @"
 	text_ram wStringBuffer1 ; MaxLength MaxPokemonNameLength
-	text "?"
+	text "?" ; "?"
 	line "Goede naam!" ; "What a great name!"
 	cont "Echt perfect." ; "It's perfect."
 
@@ -92,7 +92,7 @@ _NameRaterNamedText::
 	line "#MON heet nu" ; "#MON is now"
 	cont "@" ; "named @"
 	text_ram wStringBuffer1 ; MaxLength MaxPokemonNameLength
-	text "."
+	text "." ; "."
 	prompt
 
 Text_Gained::
@@ -136,12 +136,12 @@ _YourFoesWeakGetmMonText::
 
 _BattleMonNicknameText::
 	text_ram wBattleMonNickname
-	text "!"
+	text "!" ; "!"
 	done
 
 _BattleMonNickCommaText::
 	text_ram wBattleMonNickname
-	text ",@"
+	text ",@" ; ",@"
 	text_end
 
 _ThatsEnoughComeBackText::
@@ -176,7 +176,7 @@ _ContainedMoveText::
 	text "Hij bevatte" ; "It contained"
 	line "@"
 	text_ram wStringBuffer2 ; MaxLength MaxMoveNameLength
-	text "."
+	text "." ; "."
 
 	para "Leer @" ; "Teach @"
 	text_ram wStringBuffer2 ; MaxLength MaxMoveNameLength
@@ -186,16 +186,16 @@ _ContainedMoveText::
 
 _TMHMNotCompatibleText::
 	text_ram wStringBuffer2 ; MaxLength MaxMoveNameLength
-	text " is"
+	text " is" ; " is"
 	line "niet compatibel" ; "not compatible"
 	cont "met @" ; "with @"
 	text_ram wStringBuffer1 ; MaxLength MaxPokemonNameLength
-	text "."
+	text "." ; "."
 
 	para "Kan niet leren" ; "It can't learn"
 	line "@"
 	text_ram wStringBuffer2 ; MaxLength MaxMoveNameLength
-	text "."
+	text "." ; "."
 	prompt
 
 _NoRoomTMHMText::
@@ -203,14 +203,14 @@ _NoRoomTMHMText::
 	line "voor meer" ; "for any more"
 	cont "@"
 	text_ram wStringBuffer1 ; MaxLength MaxItemNameLength
-	text "S."
+	text "S." ; "S."
 	prompt
 
 _ReceivedTMHMText::
 	text "Je ontving" ; "You received"
 	line "@"
 	text_ram wStringBuffer1 ; MaxLength MaxItemNameLength
-	text "!"
+	text "!" ; "!"
 	prompt
 
 _MysteryGiftCanceledText::
@@ -248,7 +248,7 @@ _MysteryGiftSentText::
 	text " verzond" ; " sent"
 	line "@"
 	text_ram wStringBuffer1 ; MaxLength MaxItemNameLength
-	text "."
+	text "." ; "."
 	prompt
 
 _MysteryGiftSentHomeText::
@@ -275,7 +275,7 @@ _NameCardListedCardText::
 	text "'s KAART was" ; "'s CARD was"
 	line "vermeld als nr.@" ; "listed as no.@"
 	text_decimal wTextDecimalByte, 1, 2
-	text "."
+	text "." ; "."
 	prompt
 
 _NameCardNotRegisteredCardText::
@@ -574,7 +574,7 @@ _AskRockSmashText::
 	done
 
 _RodBiteText::
-	text "Oh!"
+	text "Oh!" ; "Oh!"
 	line "Beet!" ; "A bite!"
 	prompt
 
@@ -592,14 +592,14 @@ _GotOnBikeText::
 	text "<PLAYER> stapte op" ; "<PLAYER> got on the"
 	line "@"
 	text_ram wStringBuffer2 ; MaxLength MaxItemNameLength
-	text "."
+	text "." ; "."
 	done
 
 _GotOffBikeText::
 	text "<PLAYER> stapte" ; "<PLAYER> got off"
 	line "van @" ; "the @"
 	text_ram wStringBuffer2 ; MaxLength MaxItemNameLength
-	text "."
+	text "." ; "."
 	done
 
 _AskCutText::
@@ -618,7 +618,7 @@ _FoundItemText::
 	text "<PLAYER> vond" ; "<PLAYER> found"
 	line "@"
 	text_ram wStringBuffer3 ; MaxLength MaxItemNameLength
-	text "!"
+	text "!" ; "!"
 	done
 
 _CantCarryItemText::
@@ -683,14 +683,14 @@ _SweetScentNothingText::
 
 _SquirtbottleNothingText::
 	text "<PLAYER> sprenkelde" ; "<PLAYER> sprinkled"
-	line "water."
+	line "water." ; "water."
 
 	para "Maar er gebeurde" ; "But nothing"
 	line "niks…" ; "happened…"
 	done
 
 _UseSacredAshText::
-	text "<PLAYER>'s #MON"
+	text "<PLAYER>'s #MON" ; "<PLAYER>'s #MON"
 	line "zijn genezen!" ; "were all healed!"
 	done
 
@@ -725,21 +725,21 @@ _ThrewAwayText::
 	prompt
 
 _OakThisIsntTheTimeText::
-	text "OAK: <PLAYER>!"
+	text "OAK: <PLAYER>!" ; "OAK: <PLAYER>!"
 	line "Dit is niet het" ; "This isn't the"
 	cont "moment daarvoor!" ; "time to use that!"
 	prompt
 
 _YouDontHaveAMonText::
 	text "Je hebt geen" ; "You don't have a"
-	line "#MON!"
+	line "#MON!" ; "#MON!"
 	prompt
 
 _RegisteredItemText::
 	text "Registreerde" ; "Registered the"
 	line "@"
 	text_ram wStringBuffer2 ; MaxLength MaxItemNameLength
-	text "."
+	text "." ; "."
 	prompt
 
 _CantRegisterText::
@@ -767,7 +767,7 @@ _AreYouABoyOrAreYouAGirlText::
 	done
 
 Text_BattleEffectActivate::
-	text "<USER>'s"
+	text "<USER>'s" ; "<USER>'s"
 	line "@"
 	text_ram wStringBuffer2 ; MaxLength MaxStatNameLength
 	text_end
@@ -784,7 +784,7 @@ _BattleStatWentUpText::
 	prompt
 
 Text_BattleFoeEffectActivate::
-	text "<TARGET>'s"
+	text "<TARGET>'s" ; "<TARGET>'s"
 	line "@"
 	text_ram wStringBuffer2 ; MaxLength MaxStatNameLength
 	text_end
@@ -801,7 +801,7 @@ _BattleStatFellText::
 	prompt
 
 Text_BattleUser::
-	text "<USER>@"
+	text "<USER>@" ; "<USER>@"
 	text_end
 
 _BattleMadeWhirlwindText::
@@ -835,7 +835,7 @@ _BattleDugText::
 	prompt
 
 _ActorNameText::
-	text "<USER>@"
+	text "<USER>@" ; "<USER>@"
 	text_end
 
 _UsedMoveText::
@@ -850,11 +850,11 @@ _UsedInsteadText:: ; PreviousInstruction line
 
 _MoveNameText::
 	text_ram wStringBuffer2 ; MaxLength MaxMoveNameLength
-	text "!"
+	text "!" ; "!"
 	done
 
 Text_BreedHuh::
-	text "Huh?"
+	text "Huh?" ; "Huh?"
 
 	para "@"
 	text_end
@@ -877,7 +877,7 @@ _BreedAskNicknameText::
 	text "Geef een naam aan" ; "Give a nickname to"
 	line "@"
 	text_ram wStringBuffer1 ; MaxLength MaxPokemonNameLength
-	text "?"
+	text "?" ; "?"
 	done
 
 _LeftWithDayCareLadyText::
@@ -906,28 +906,28 @@ _BreedNoInterestText::
 	line "interesse in" ; "in @"
 	cont "@"
 	text_ram wStringBuffer1 ; MaxLength MaxPokemonNameLength
-	text "."
+	text "." ; "."
 	prompt
 
 _BreedAppearsToCareForText::
 	text "Het lijkt te geven" ; "It appears to care"
 	line "om @" ; "for @"
 	text_ram wStringBuffer1 ; MaxLength MaxPokemonNameLength
-	text "."
+	text "." ; "."
 	prompt
 
 _BreedFriendlyText::
 	text "Het is vriendelijk" ; "It's friendly with"
 	line "met @" ; "@"
 	text_ram wStringBuffer1 ; MaxLength MaxPokemonNameLength
-	text "."
+	text "." ; "."
 	prompt
 
 _BreedShowsInterestText::
 	text "Toont interesse" ; "It shows interest"
-	line "in @"
+	line "in @" ; "in @"
 	text_ram wStringBuffer1 ; MaxLength MaxPokemonNameLength
-	text "."
+	text "." ; "."
 	prompt
 
 _EmptyMailboxText::
@@ -977,7 +977,7 @@ _AnimationTypeText:: ; unreferenced
 	text " @"
 	text_ram wStringBuffer1 ; MaxLength 14
 	text_start
-	line "Animation type @"
+	line "Animation type @" ; "Animation type @"
 	text_ram wStringBuffer2 ; MaxLength 3
 	text_end
 
@@ -1029,7 +1029,7 @@ _PCMonHoldingMailText::
 _ContestCaughtMonText::
 	text "Ving @" ; "Caught @"
 	text_ram wStringBuffer1 ; MaxLength MaxPokemonNameLength
-	text "!"
+	text "!" ; "!"
 	prompt
 
 _ContestAskSwitchText::
@@ -1040,18 +1040,18 @@ _ContestAlreadyCaughtText::
 	text "Je ving al" ; "You already caught"
 	line "een @" ; "a @"
 	text_ram wStringBuffer1 ; MaxLength MaxPokemonNameLength
-	text "."
+	text "." ; "."
 	prompt
 
 _ContestJudging_FirstPlaceText::
 	text "De winnaar van de" ; "This Bug-Catching"
 	line "Wedstrijd is@" ; "Contest winner is@"
 	text_pause
-	text "…"
+	text "…" ; "…"
 
 	para "@"
 	text_ram wBugContestWinnerName
-	text ","
+	text "," ; ","
 	line "wie een" ; "who caught a"
 	cont "@"
 	text_ram wStringBuffer1 ; MaxLength MaxPokemonNameLength
@@ -1062,7 +1062,7 @@ _ContestJudging_FirstPlaceScoreText::
 	text_start
 
 	para "De winnende score" ; "The winning score"
-	line "was @"
+	line "was @" ; "was @"
 	text_decimal wBugContestFirstPlaceScore, 2, 3
 	text " punten!" ; " points!"
 	prompt
@@ -1071,7 +1071,7 @@ _ContestJudging_SecondPlaceText::
 	text "Op de tweede plek" ; "Placing second was"
 	line "@"
 	text_ram wBugContestWinnerName
-	text ","
+	text "," ; ","
 
 	para "wie een" ; "who caught a"
 	line "@"
@@ -1092,7 +1092,7 @@ _ContestJudging_ThirdPlaceText::
 	text "De derde plek was" ; "Placing third was"
 	line "@"
 	text_ram wBugContestWinnerName
-	text ","
+	text "," ; ","
 
 	para "wie een" ; "who caught a"
 	line "@"
@@ -1140,7 +1140,7 @@ _LuckyNumberMatchPartyText::
 
 	para "van @" ; "of @"
 	text_ram wStringBuffer1 ; MaxLength MaxPokemonNameLength
-	text " in"
+	text " in" ; " in"
 	line "je team." ; "your party."
 	prompt
 
@@ -1152,7 +1152,7 @@ _LuckyNumberMatchPCText::
 
 	para "van @" ; "of @"
 	text_ram wStringBuffer1 ; MaxLength MaxPokemonNameLength
-	text " in"
+	text " in" ; " in"
 	line "je PC BOX." ; "your PC BOX."
 	prompt
 
@@ -1233,7 +1233,7 @@ _PokecenterPCWhoseText::
 	done
 
 _PokecenterBillsPCText::
-	text "BILL's PC"
+	text "BILL's PC" ; "BILL's PC"
 	line "geopend." ; "accessed."
 
 	para "#MON Opslag-" ; "#MON Storage"
@@ -1248,7 +1248,7 @@ _PokecenterPlayersPCText::
 	prompt
 
 _PokecenterOaksPCText::
-	text "PROF.OAK's PC"
+	text "PROF.OAK's PC" ; "PROF.OAK's PC"
 	line "geopend." ; "accessed."
 
 	para "#DEX Beoordeel-" ; "#DEX Rating"
@@ -1256,7 +1256,7 @@ _PokecenterOaksPCText::
 	prompt
 
 _PokecenterPCOaksClosedText::
-	text "…"
+	text "…" ; "…"
 	line "Link gesloten…" ; "Link closed…"
 	done
 
@@ -1277,7 +1277,7 @@ _OakPCText3::
 	text_ram wStringBuffer4 ; MaxLength 3
 	text " #MON bezit" ; " #MON owned"
 
-	para "PROF.OAK's"
+	para "PROF.OAK's" ; "PROF.OAK's"
 	line "Oordeel:" ; "Rating:"
 	done
 
@@ -1510,7 +1510,7 @@ _ItemsTooImportantText::
 	prompt
 
 _ItemsOakWarningText::
-	text "OAK: <PLAYER>!"
+	text "OAK: <PLAYER>!" ; "OAK: <PLAYER>!"
 	line "Dit is daar niet" ; "This isn't the"
 	cont "het moment voor!" ; "time to use that!"
 	done
@@ -1518,7 +1518,7 @@ _ItemsOakWarningText::
 _PokemonSwapItemText::
 	text "Nam @" ; "Took @"
 	text_ram wMonOrItemNameBuffer ; MaxLength MaxPokemonNameLength
-	text "'s"
+	text "'s" ; "'s"
 	line "@"
 	text_ram wStringBuffer1 ; MaxLength MaxItemNameLength
 	text " en" ; " and"
@@ -1562,7 +1562,7 @@ _PokemonTookItemText::
 	text_start
 	line "van @" ; "from @"
 	text_ram wMonOrItemNameBuffer ; MaxLength MaxPokemonNameLength
-	text "."
+	text "." ; "."
 	prompt
 
 _PokemonAskSwapItemText::
@@ -1591,7 +1591,7 @@ _MailDetachedText::
 	text "MAIL losgemaakt" ; "MAIL detached from"
 	line "van @" ; "@"
 	text_ram wStringBuffer1 ; MaxLength MaxPokemonNameLength
-	text "."
+	text "." ; "."
 	prompt
 
 _MailNoSpaceText::

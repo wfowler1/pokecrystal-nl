@@ -401,15 +401,15 @@ Route31YoungsterText:
 	line "om te vechten" ; "it to take on"
 	cont "tegen FALKNER." ; "FALKNER."
 
-	para "Hij leidt VIOLET" ; "He's the leader of"
-	line "CITY's GYM." ; "VIOLET CITY's GYM."
+	para "Hij is de baas in" ; "He's the leader of"
+	line "VIOOLHOVEN's GYM." ; "VIOLET CITY's GYM."
 	done
 
 Route31SignText:
 	text "ROUTE 31"
 
-	para "VIOLET CITY -"
-	line "CHERRYGROVE CITY"
+	para "VIOOLHOVEN -" ; "VIOLET CITY -"
+	line "KERSENBURG" ; "CHERRYGROVE CITY"
 	done
 
 DarkCaveSignText:

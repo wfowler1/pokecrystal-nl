@@ -16,7 +16,7 @@ Route16FuchsiaSpeechHouseSuperNerdText:
 	text "Als je 't FIETSPAD" ; "If you cruise down"
 	line "afrijdt, kom je" ; "CYCLING ROAD, you"
 
-	para "in FUCHSIA CITY" ; "will end up in"
+	para "in FUCHSIASTAD" ; "will end up in"
 	line "terecht." ; "FUCHSIA CITY."
 	done
 

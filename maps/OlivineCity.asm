@@ -250,7 +250,7 @@ OlivineCitySailor2Text:
 	done
 
 OlivineCitySignText:
-	text "OLIVINE CITY"
+	text "OLIVIJNDAM" ; "OLIVINE CITY"
 
 	para "De Haven Nabij" ; "The Port Closest"
 	line "Verre Oorden" ; "to Foreign Lands"
@@ -262,7 +262,7 @@ OlivineCityPortSignText:
 	done
 
 OlivineGymSignText:
-	text "OLIVINE CITY"
+	text "OLIVIJNDAM" ; "OLIVINE CITY"
 	line "#MON GYMLEIDER:"
 	cont "JASMINE" ; "LEADER: JASMINE"
 
@@ -283,7 +283,7 @@ OlivineCityBattleTowerSignText:
 
 OlivineCityBattleTowerSignText_NotYetOpen: ; unreferenced
 ; originally shown when the Battle Tower was closed
-	text "BATTLE TOWER AHEAD"
+	text "GEVECHTSTOREN DAAR" ; "BATTLE TOWER AHEAD"
 	done
 
 OlivineCity_MapEvents:

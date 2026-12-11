@@ -184,7 +184,7 @@ BillsMomText_BeforeEcruteak:
 	line "roepen naar het" ; "to the #MON"
 
 	para "#MONCENTRUM in" ; "CENTER in ECRUTEAK"
-	line "ECRUTEAK CITY." ; "CITY."
+	line "TEAKSTAD." ; "CITY."
 
 	para "Mijn man is net" ; "My husband went"
 	line "naar de SPELHOEK" ; "off to the GAME"

@@ -18,7 +18,7 @@ ArnieAnswerPhoneDayText:
 
 ArnieAnswerPhoneNiteText:
 	text "Ja, hallo. " ; "Yeah, hello, you"
-	line "met @" ; "got @"
+	line "Met @" ; "got @"
 	text_ram wStringBuffer3 ; MaxLength 5
 	text "." ; "."
 

@@ -502,8 +502,8 @@ Route44Sign1Text:
 Route44Sign2Text:
 	text "ROUTE 44"
 
-	para "MAHOGANY TOWN -"
-	line "BLACKTHORN CITY"
+	para "MAHONIEDORP -" ; "MAHOGANY TOWN -"
+	line "SLEEDOORN" ; "BLACKTHORN CITY"
 	done
 
 Route44_MapEvents:

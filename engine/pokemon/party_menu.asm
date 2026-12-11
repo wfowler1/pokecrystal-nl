@@ -546,11 +546,11 @@ PlacePartyMonMobileBattleSelection:
 	jr .loop2
 
 .String_Banme:
-	db "　ばんめ　　@" ; Place
+	db "　ばんめ　　@" ; "　ばんめ　　@" Place
 .String_Sanka_Shinai:
-	db "さんかしない@" ; Cancel
+	db "さんかしない@" ; "さんかしない@" Cancel
 .String_Kettei_Yameru:
-	db "けってい　　やめる@" ; Quit
+	db "けってい　　やめる@" ; "けってい　　やめる@" Quit
 .Strings_1_2_3:
 	db "１@", "２@", "３@" ; 1st, 2nd, 3rd
 

@@ -403,7 +403,7 @@ AzaleaTownKurtText3:
 	done
 
 AzaleaTownSignText:
-	text "AZALEA TOWN" ; "AZALEA TOWN"
+	text "AZALEADORP" ; "AZALEA TOWN"
 	line "Waar Mensen en" ; "Where People and"
 
 	para "#MON in Blije" ; "#MON Live in"
@@ -415,7 +415,7 @@ KurtsHouseSignText:
 	done
 
 AzaleaGymSignText:
-	text "AZALEA TOWN" ; "AZALEA TOWN"
+	text "AZALEADORP" ; "AZALEA TOWN"
 	line "#MON-GYMLEIDER:" ; "#MON GYM"
 	cont "BUGSY" ; "LEADER: BUGSY"
 
@@ -425,7 +425,7 @@ AzaleaGymSignText:
 	done
 
 SlowpokeWellSignText:
-	text "LANGSAAM-PUT" ; "SLOWPOKE WELL"
+	text "LANGSAAMPUT" ; "SLOWPOKE WELL"
 
 	para "Ook bekend als" ; "Also known as the"
 	line "REGENMAKERPUT." ; "RAINMAKER WELL."

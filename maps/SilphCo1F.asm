@@ -29,7 +29,7 @@ SilphCoOfficerScript:
 
 SilphCoReceptionistText:
 	text "Welkom. Dit is" ; "Welcome. This is"
-	line "SILPH B.V's" ; "SILPH CO.'s HEAD"
+	line "SILPH B.V.'s" ; "SILPH CO.'s HEAD"
 	cont "HOOFDKANTOOR." ; "OFFICE BUILDING."
 	done
 
@@ -46,7 +46,7 @@ SilphCoOfficerText:
 	done
 
 SilphCoOfficerText_GotUpGrade:
-	text "Het is SILPH B.V's" ; "It's SILPH CO.'s"
+	text "Het is SILPH B.V.'s" ; "It's SILPH CO.'s"
 	line "nieuwste product." ; "latest product."
 
 	para "Het is nog nergens" ; "It's not for sale"

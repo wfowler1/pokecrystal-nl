@@ -8859,11 +8859,11 @@ ReadAndPrintLinkBattleRecord:
 	ret
 
 .Scores:
-	db "   0    0    0@"
+	db "   0    0    0@" ; "   0    0    0@"
 
 .Format:
-	db "  ---  <LF>"
-	db "         -    -    -@"
+	db "  ---  <LF>" ; "  ---  <LF>"
+	db "         -    -    -@" ; "         -    -    -@"
 .Record:
 	db "<PLAYER>'s POTJES@" ; "<PLAYER>'s RECORD@"
 .Result:

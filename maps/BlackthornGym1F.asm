@@ -263,7 +263,7 @@ BlackthornGymClairText_League:
 	line "het is?" ; "where it is?"
 
 	para "Ga van hier naar" ; "From here, go to"
-	line "NEW BARK TOWN."
+	line "NIEUWLOOF." ; "NEW BARK TOWN."
 
 	para "SURF dan naar het" ; "Then SURF east."
 	line "oosten. De weg" ; "The route there is"

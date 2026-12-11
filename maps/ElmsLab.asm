@@ -1020,8 +1020,8 @@ ElmAfterTheftText5:
 	cont "moeten proberen." ; "challenge."
 
 	para "De eerste GYM is" ; "The closest GYM"
-	line "verderop in VIOLET" ; "would be the one"
-	cont "CITY." ; "in VIOLET CITY."
+	line "verderop in " ; "would be the one"
+	cont "VIOOLHOVEN" ; "in VIOLET CITY."
 	done
 
 ElmAfterTheftText6:
@@ -1052,7 +1052,7 @@ ElmAideHasEggText:
 	para "Hij zou naar je" ; "He should have met"
 	line "komen met het EI" ; "you with the EGG"
 
-	para "in VIOLET CITY's" ; "at VIOLET CITY's"
+	para "in VIOOLHOVEN's" ; "at VIOLET CITY's"
 	line "#MONCENTRUM." ; "#MON CENTER."
 
 	para "Je hebt hem vast" ; "You must have just"
@@ -1199,7 +1199,7 @@ ElmGiveTicketText1:
 
 ElmGiveTicketText2:
 	text "Het schip vertrekt" ; "The ship departs"
-	line "uit OLIVINE CITY." ; "from OLIVINE CITY."
+	line "uit OLIVIJNDAM." ; "from OLIVINE CITY."
 
 	para "Maar dat wist je" ; "But you knew that"
 	line "al, <PLAY_G>." ; "already, <PLAY_G>."

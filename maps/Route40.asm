@@ -173,7 +173,7 @@ SwimmermSimonBeatenText:
 	done
 
 SwimmermSimonAfterBattleText:
-	text "CIANWOOD is een" ; "CIANWOOD CITY is"
+	text "AZUURDAM is een" ; "CIANWOOD CITY is"
 	line "aardig stuk" ; "a good distance"
 	cont "verderop." ; "away from here."
 	done
@@ -332,8 +332,8 @@ MonicaNotMondayText:
 Route40SignText:
 	text "ROUTE 40"
 
-	para "CIANWOOD CITY -"
-	line "OLIVINE CITY"
+	para "AZUURDAM -" ; "CIANWOOD CITY -"
+	line "OLIVIJNDAM" ; "OLIVINE CITY"
 	done
 
 Route40_MapEvents:

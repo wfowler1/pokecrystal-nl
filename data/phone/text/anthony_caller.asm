@@ -10,7 +10,7 @@ AnthonyMonAteSomeBerriesText:
 	para "Het leek te ge-" ; "It looked like it"
 	line "nieten van de" ; "was enjoying its"
 
-	para "de maaltijd, dus" ; "meal, so I decided"
+	para "maaltijd, dus" ; "meal, so I decided"
 	line "ik nam een hap." ; "to try some."
 
 	para "Ik weet niet of" ; "I'm not sure if"

@@ -197,8 +197,8 @@ SchoolboyBillyAfterBattleText:
 Route15SignText:
 	text "ROUTE 15"
 
-	para "FUCHSIA CITY -"
-	line "LAVENDER TOWN"
+	para "FUCHSIASTAD -" ; "FUCHSIA CITY -"
+	line "LAVENDELVEEN" ; "LAVENDER TOWN"
 	done
 
 Route15_MapEvents:

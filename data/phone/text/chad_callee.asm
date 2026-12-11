@@ -55,7 +55,7 @@ ChadGreetNiteText:
 	para "Het is @" ; "It's @"
 	text_ram wStringBuffer3 ; MaxLength 4
 	text "." ; "."
-	line "hoe gat het?" ; "How are you?"
+	line "Hoe gaat het?" ; "How are you?"
 	done
 
 ChadGenericText:
