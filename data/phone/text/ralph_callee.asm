@@ -32,21 +32,21 @@ RalphGreetText:
 	text "Hiya, met Oom" ; "Hiya, it's Uncle"
 	line "@"
 	text_ram wStringBuffer3 ; MaxLength 5
-	text "."
+	text "." ; "."
 	done
 
 RalphGreetDayText:
 	text "Hiya, met Oom" ; "Hiya, it's Uncle"
 	line "@"
 	text_ram wStringBuffer3 ; MaxLength 5
-	text "."
+	text "." ; "."
 	done
 
 RalphGreetNiteText:
 	text "Hiya, met Oom" ; "Hiya, it's Uncle"
 	line "@"
 	text_ram wStringBuffer3 ; MaxLength 5
-	text "."
+	text "." ; "."
 	done
 
 RalphGenericText:
@@ -55,5 +55,5 @@ RalphGenericText:
 
 	para "moet goed zorgen" ; "#MON? You have"
 	line "voor al je" ; "to be good to your"
-	cont "partners!"
+	cont "partners!" ; "partners!"
 	done

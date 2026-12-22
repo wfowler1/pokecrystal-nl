@@ -1693,10 +1693,10 @@ endr
 	ret
 
 .String_PressAToLink_BToCancel_JP:
-	db   "エーボタン<WO>おすと"
-	next "つうしん<GA>おこなわれるよ！"
-	next "ビーボタン<WO>おすと"
-	next "つうしん<WO>ちゅうし　します"
+	db   "エーボタン<WO>おすと" ; "エーボタン<WO>おすと"
+	next "つうしん<GA>おこなわれるよ！" ; "つうしん<GA>おこなわれるよ！"
+	next "ビーボタン<WO>おすと" ; "ビーボタン<WO>おすと"
+	next "つうしん<WO>ちゅうし　します" ; "つうしん<WO>ちゅうし　します"
 	db   "@"
 
 .NameCardReceivedCardText:

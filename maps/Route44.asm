@@ -353,7 +353,7 @@ FisherEdgarSeenText:
 	done
 
 FisherEdgarBeatenText:
-	text "Hmmmm… "
+	text "Hmmmm… " ; "Hmmmm… "
 	line "Dit is niet goed." ; "This isn't right."
 	done
 
@@ -377,7 +377,7 @@ BirdKeeperVance1BeatenText:
 	done
 
 BirdKeeperVanceLegendaryBirdsText:
-	text "ARTICUNO, ZAPDOS"
+	text "ARTICUNO, ZAPDOS" ; "ARTICUNO, ZAPDOS"
 	line "en MOLTRES zijn de" ; "and MOLTRES are"
 
 	para "drie legendarische" ; "the three legend-"
@@ -494,15 +494,15 @@ CooltrainerfCybilAfterBattleText:
 	done
 
 Route44Sign1Text:
-	text "ROUTE 44"
+	text "ROUTE 44" ; "ROUTE 44"
 	line "IJSPAD NABIJ" ; "ICE PATH AHEAD"
 	done
 
 Route44Sign2Text:
-	text "ROUTE 44"
+	text "ROUTE 44" ; "ROUTE 44"
 
-	para "MAHOGANY TOWN -"
-	line "BLACKTHORN CITY"
+	para "MAHOGANY TOWN -" ; "MAHOGANY TOWN -"
+	line "BLACKTHORN CITY" ; "BLACKTHORN CITY"
 	done
 
 Route44_MapEvents:

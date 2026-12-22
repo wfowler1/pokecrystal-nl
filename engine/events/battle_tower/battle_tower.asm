@@ -480,7 +480,7 @@ endr
 	ret
 
 BT_ChrisName:
-	db "CHRIS@"
+	db "CHRIS@" ; "CHRIS@"
 
 Function17042c:
 	ld hl, w3_d202TrainerData
@@ -844,10 +844,10 @@ Function1704e1:
 	ret
 
 .String_Mail:
-	db "ルーム@"
+	db "ルーム@" ; "ルーム@"
 
 .String_PastReaders:
-	db "れきだいりーダーいちらん@"
+	db "れきだいりーダーいちらん@" ; "れきだいりーダーいちらん@"
 
 BattleTowerAction:
 	jumptable .dw, wScriptVar

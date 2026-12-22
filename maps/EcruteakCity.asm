@@ -228,7 +228,7 @@ EcruteakCitySignText:
 	done
 
 TinTowerSignText:
-	text "TINTOREN" ; "TIN TOWER"
+	text "KLOKKENTOREN" ; "TIN TOWER"
 
 	para "Een legendarische" ; "A legendary #-"
 	line "#MON zou hier" ; "MON is said to"

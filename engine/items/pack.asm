@@ -167,7 +167,7 @@ Pack:
 	db STATICMENU_CURSOR | STATICMENU_NO_TOP_SPACING ; flags
 	db 2 ; items
 	db "GEB.@" ; "USE@"
-	db "UIT@" ; "QUIT@"
+	db "STOP@" ; "QUIT@"
 
 .Jumptable1:
 	dw .UseItem
@@ -184,7 +184,7 @@ Pack:
 	db 3 ; items
 	db "GEB.@" ; "USE@"
 	db "GEEF@" ; "GIVE@"
-	db "UIT@" ; "QUIT@"
+	db "STOP@" ; "QUIT@"
 
 .Jumptable2:
 	dw .UseItem
@@ -321,7 +321,7 @@ MenuHeader_UsableKeyItem:
 	db "GEEF@" ; "GIVE@"
 	db "WEG@" ; "TOSS@"
 	db "REG.@" ; "SEL@"
-	db "UIT@" ; "QUIT@"
+	db "STOP@" ; "QUIT@"
 
 Jumptable_UseGiveTossRegisterQuit:
 	dw UseItem
@@ -342,7 +342,7 @@ MenuHeader_UsableItem:
 	db "GEB.@" ; "USE@"
 	db "GEEF@" ; "GIVE@"
 	db "WEG@" ; "TOSS@"
-	db "UIT@" ; "QUIT@"
+	db "STOP@" ; "QUIT@"
 
 Jumptable_UseGiveTossQuit:
 	dw UseItem
@@ -360,7 +360,7 @@ MenuHeader_UnusableItem:
 	db STATICMENU_CURSOR | STATICMENU_NO_TOP_SPACING ; flags
 	db 2 ; items
 	db "GEB.@" ; "USE@"
-	db "UIT@" ; "QUIT@"
+	db "STOP@" ; "QUIT@"
 
 Jumptable_UseQuit:
 	dw UseItem
@@ -377,7 +377,7 @@ MenuHeader_UnusableKeyItem:
 	db 3 ; items
 	db "GEB.@" ; "USE@"
 	db "REG.@" ; "SEL@"
-	db "UIT@" ; "QUIT@"
+	db "STOP@" ; "QUIT@"
 
 Jumptable_UseRegisterQuit:
 	dw UseItem
@@ -396,7 +396,7 @@ MenuHeader_HoldableKeyItem:
 	db "GEEF@" ; "GIVE@"
 	db "WEG@" ; "TOSS@"
 	db "REG.@" ; "SEL@"
-	db "UIT@" ; "QUIT@"
+	db "STOP@" ; "QUIT@"
 
 Jumptable_GiveTossRegisterQuit:
 	dw GiveItem
@@ -415,7 +415,7 @@ MenuHeader_HoldableItem:
 	db 3 ; items
 	db "GEEF@" ; "GIVE@"
 	db "WEG@" ; "TOSS@"
-	db "UIT@" ; "QUIT@"
+	db "STOP@" ; "QUIT@"
 
 Jumptable_GiveTossQuit:
 	dw GiveItem
@@ -815,7 +815,7 @@ TMHMSubmenu:
 	db STATICMENU_CURSOR | STATICMENU_NO_TOP_SPACING ; flags
 	db 2 ; items
 	db "GEB.@" ; "USE@"
-	db "UIT@" ; "QUIT@"
+	db "STOP@" ; "QUIT@"
 
 .UsableJumptable:
 	dw .Use
@@ -830,7 +830,7 @@ TMHMSubmenu:
 .UnusableMenuData:
 	db STATICMENU_CURSOR | STATICMENU_NO_TOP_SPACING ; flags
 	db 1 ; items
-	db "UIT@" ; "QUIT@"
+	db "STOP@" ; "QUIT@"
 
 .UnusableJumptable:
 	dw .Quit

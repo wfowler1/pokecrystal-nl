@@ -174,7 +174,7 @@ FarmerFText_HealedMiltank:
 
 Text_ReceivedTM13: ; unreferenced
 	text "<PLAYER> ontving" ; "<PLAYER> received"
-	line "TM13."
+	line "TM13." ; "TM13."
 	done
 
 FarmerFText_SnoreSpeech:

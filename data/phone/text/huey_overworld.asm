@@ -74,7 +74,7 @@ HueyRematchGiftText:
 	line "probleem…" ; "it is…"
 
 	para "Hier, neem dit," ; "Here, take this,"
-	line "<PLAYER>."
+	line "<PLAYER>." ; "<PLAYER>."
 
 	para "Ik heb het niet" ; "I won't be needing"
 	line "langer nodig…" ; "it anymore…"

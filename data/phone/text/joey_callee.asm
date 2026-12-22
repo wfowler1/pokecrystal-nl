@@ -31,7 +31,7 @@ JoeyGreetText:
 
 	para "Dit is @" ; "This is @"
 	text_ram wStringBuffer3 ; MaxLength 4
-	text ","
+	text "," ; ","
 	line "heb je even?" ; "got a minute?"
 	done
 
@@ -41,7 +41,7 @@ JoeyGreetDayText:
 
 	para "Dit is @" ; "This is @"
 	text_ram wStringBuffer3 ; MaxLength 4
-	text ","
+	text "," ; ","
 	line "heb je even?" ; "got a minute?"
 	done
 
@@ -51,7 +51,7 @@ JoeyGreetNiteText:
 
 	para "Dit is @" ; "This is @"
 	text_ram wStringBuffer3 ; MaxLength 4
-	text ","
+	text "," ; ","
 	line "heb je even?" ; "got a minute?"
 	done
 

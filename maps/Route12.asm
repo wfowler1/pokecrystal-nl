@@ -154,7 +154,7 @@ FisherKyleAfterBattleText:
 	done
 
 Route12SignText:
-	text "ROUTE 12"
+	text "ROUTE 12" ; "ROUTE 12"
 
 	para "NOORDWAARTS NAAR" ; "NORTH TO LAVENDER"
 	line "LAVENDER TOWN" ; "TOWN"

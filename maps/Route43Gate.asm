@@ -236,7 +236,7 @@ OfficerText_FoundTM:
 
 Text_ReceivedTM30: ; unreferenced
 	text "<PLAYER> ontving" ; "<PLAYER> received"
-	line "TM30."
+	line "TM30." ; "TM30."
 	done
 
 OfficerText_AvoidGrass:

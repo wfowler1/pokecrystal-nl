@@ -152,9 +152,9 @@ GoldenrodGameCornerTMVendorMenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "TM25    {4d:GOLDENRODGAMECORNER_TM25_COINS}@"
-	db "TM14    {4d:GOLDENRODGAMECORNER_TM14_COINS}@"
-	db "TM38    {4d:GOLDENRODGAMECORNER_TM38_COINS}@"
+	db "TM25    {4d:GOLDENRODGAMECORNER_TM25_COINS}@" ; "TM25    {4d:GOLDENRODGAMECORNER_TM25_COINS}@"
+	db "TM14    {4d:GOLDENRODGAMECORNER_TM14_COINS}@" ; "TM14    {4d:GOLDENRODGAMECORNER_TM14_COINS}@"
+	db "TM38    {4d:GOLDENRODGAMECORNER_TM38_COINS}@" ; "TM38    {4d:GOLDENRODGAMECORNER_TM38_COINS}@"
 	db "SLUITEN@" ; "CANCEL@"
 
 GoldenrodGameCornerPrizeMonVendorScript:
@@ -238,9 +238,9 @@ GoldenrodGameCornerPrizeMonVendorScript:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "ABRA       {4d:GOLDENRODGAMECORNER_ABRA_COINS}@"
-	db "CUBONE     {4d:GOLDENRODGAMECORNER_CUBONE_COINS}@"
-	db "WOBBUFFET  {4d:GOLDENRODGAMECORNER_WOBBUFFET_COINS}@"
+	db "ABRA       {4d:GOLDENRODGAMECORNER_ABRA_COINS}@" ; "ABRA       {4d:GOLDENRODGAMECORNER_ABRA_COINS}@"
+	db "CUBONE     {4d:GOLDENRODGAMECORNER_CUBONE_COINS}@" ; "CUBONE     {4d:GOLDENRODGAMECORNER_CUBONE_COINS}@"
+	db "WOBBUFFET  {4d:GOLDENRODGAMECORNER_WOBBUFFET_COINS}@" ; "WOBBUFFET  {4d:GOLDENRODGAMECORNER_WOBBUFFET_COINS}@"
 	db "SLUITEN@" ; "CANCEL@"
 
 GoldenrodGameCornerPharmacistScript:
@@ -335,7 +335,7 @@ GoldenrodGameCornerPrizeVendorWhichPrizeText:
 
 GoldenrodGameCornerPrizeVendorConfirmPrizeText:
 	text_ram wStringBuffer3 ; MaxLength MaxItemNameLength
-	text "."
+	text "." ; "."
 	line "Klopt dat?" ; "Is that right?"
 	done
 

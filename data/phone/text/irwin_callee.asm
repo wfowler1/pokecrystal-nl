@@ -27,30 +27,30 @@ IrwinAnswerPhoneNiteText:
 
 IrwinGreetText:
 	text "Uh, hallo." ; "Uh, hello."
-	line "<PLAY_G>?"
+	line "<PLAY_G>?" ; "<PLAY_G>?"
 
 	para "Het is je vriend," ; "It's your pal,"
 	line "@"
 	text_ram wStringBuffer3 ; MaxLength 5
-	text "!"
+	text "!" ; "!"
 	done
 
 IrwinGreetDayText:
 	text "Uh, hallo." ; "Uh, hello."
-	line "<PLAY_G>?"
+	line "<PLAY_G>?" ; "<PLAY_G>?"
 
 	para "Het is je maatje" ; "It's your buddy"
 	line "@"
 	text_ram wStringBuffer3 ; MaxLength 5
-	text "!"
+	text "!" ; "!"
 	done
 
 IrwinGreetNiteText:
 	text "Uh, hallo." ; "Uh, hello."
-	line "<PLAY_G>?"
+	line "<PLAY_G>?" ; "<PLAY_G>?"
 
 	para "Het is je hulpje" ; "It's your sidekick"
 	line "@"
 	text_ram wStringBuffer3 ; MaxLength 5
-	text "!"
+	text "!" ; "!"
 	done

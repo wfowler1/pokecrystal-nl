@@ -79,9 +79,9 @@ SwimmerfLoriBeatenText:
 	done
 
 SwimmerfLoriAfterBattleText:
-	text "SURF is niet meer" ; "SURF is no longer"
-	line "de enige VM die je" ; "the only HM move"
-	cont "in water gebruikt." ; "you use in water."
+	text "SURFEN is niet" ; "SURF is no longer"
+	line "meer de enige VM" ; "the only HM move"
+	cont "voor in water." ; "you use in water."
 	done
 
 SwimmermCameronSeenText:

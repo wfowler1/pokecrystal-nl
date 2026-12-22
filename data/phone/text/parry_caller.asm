@@ -9,7 +9,7 @@ ParryDefeatedMonText:
 	text "We versloegen een" ; "Yeah, we KO'd a"
 	line "wilde @" ; "wild @"
 	text_ram wStringBuffer4 ; MaxLength MaxPokemonNameLength
-	text "!"
+	text "!" ; "!"
 
 	para "Leuk hoor, maar ik" ; "That was OK, but I"
 	line "wilde het vangen…" ; "wanted to get it…"
@@ -21,7 +21,7 @@ ParryLostAMonText:
 
 	para "@"
 	text_ram wStringBuffer4 ; MaxLength MaxPokemonNameLength
-	text "."
+	text "." ; "."
 	line "We twijfelden of" ; "We were debating"
 
 	para "we die moesten" ; "whether to catch"
@@ -45,7 +45,7 @@ ParryBattleRematchText:
 	para "Yep! Ik zie je op" ; "Yep! We'll meet on"
 	line "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "!"
+	text "!" ; "!"
 	done
 
 ParryHangUpText:
@@ -62,7 +62,7 @@ ParryHaventYouGottenToText:
 	text "Ben je nog niet" ; "Haven't you gotten"
 	line "op @" ; "to @"
 	text_ram wStringBuffer5 ; MaxLength 14
-	text "?"
+	text "?" ; "?"
 
 	para "Ik vind het niet" ; "Waiting here isn't"
 	line "erg om te wachten," ; "bad, but I'd sure"

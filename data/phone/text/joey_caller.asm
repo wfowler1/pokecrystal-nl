@@ -31,7 +31,7 @@ JoeyLostAMonText:
 	text "Oh ja, ik zag een" ; "Oh yeah, I saw a"
 	line "wilde @" ; "wild @"
 	text_ram wStringBuffer4 ; MaxLength MaxPokemonNameLength
-	text "!"
+	text "!" ; "!"
 
 	para "Ik overwoog er" ; "I thought about"
 	line "voor te gaan, maar" ; "going for it, but"
@@ -87,5 +87,5 @@ JoeyReminderText:
 	para "Ik wacht op" ; "I'm waiting on"
 	line "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "!"
+	text "!" ; "!"
 	done

@@ -148,7 +148,7 @@ CianwoodGymMovement_ChuckChucksBoulder:
 	step_end
 
 ChuckIntroText1:
-	text "WAHAHAH!"
+	text "WAHAHAH!" ; "WAHAHAH!"
 
 	para "Dus je bent zo" ; "So you've come"
 	line "ver gekomen!" ; "this far!"
@@ -165,10 +165,10 @@ ChuckIntroText1:
 	done
 
 ChuckIntroText2:
-	text "CHUCK: Urggh!"
-	line "…"
+	text "CHUCK: Urggh!" ; "CHUCK: Urggh!"
+	line "…" ; "…"
 
-	para "Oooarrgh!"
+	para "Oooarrgh!" ; "Oooarrgh!"
 	done
 
 ChuckIntroText3:
@@ -196,7 +196,7 @@ ChuckLossText:
 
 GetStormBadgeText:
 	text "<PLAYER> ontving" ; "<PLAYER> received"
-	line "STORMBADGE."
+	line "STORMBADGE." ; "STORMBADGE."
 	done
 
 ChuckExplainBadgeText:
@@ -283,7 +283,7 @@ BlackbeltNobSeenText:
 	done
 
 BlackbeltNobBeatenText:
-	text "…"
+	text "…" ; "…"
 	done
 
 BlackbeltNobAfterText:

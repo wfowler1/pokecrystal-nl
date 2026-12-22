@@ -10,7 +10,7 @@ KenjiRemainDedicatedText:
 	para "Ik blijf gericht" ; "I remain dedicated"
 	line "op mijn training." ; "to my training."
 
-	para "Oooooaaarrrgh!"
+	para "Oooooaaarrrgh!" ; "Oooooaaarrrgh!"
 	done
 
 KenjiCallMeBackAnotherTimeText:
@@ -20,7 +20,7 @@ KenjiCallMeBackAnotherTimeText:
 	para "Kun je een andere" ; "but call me back"
 	line "keer bellen?" ; "another time."
 
-	para "Oooooaaarrrgh!"
+	para "Oooooaaarrrgh!" ; "Oooooaaarrrgh!"
 	done
 
 KenjiIllHaveTimeToChatTomorrowText:
@@ -33,7 +33,7 @@ KenjiIllHaveTimeToChatTomorrowText:
 	para "Ik heb morgen tijd" ; "I'll have time to"
 	line "om te praten!" ; "chat tomorrow!"
 
-	para "Yiiihah!"
+	para "Yiiihah!" ; "Yiiihah!"
 	done
 
 KenjiHangUpMorningText:
@@ -41,7 +41,7 @@ KenjiHangUpMorningText:
 	line "straks te lunchen." ; "lunch break, so"
 
 	para "Kom anders dan!" ; "come see me then!"
-	line "Ayiiiyah!"
+	line "Ayiiiyah!" ; "Ayiiiyah!"
 	done
 
 KenjiTakingABreakText:
@@ -59,5 +59,5 @@ KenjiHangUpNightText:
 	para "Nu moet ik weer" ; "Now it's time to"
 	line "gaan trainen!" ; "resume training!"
 
-	para "Oooryaah!"
+	para "Oooryaah!" ; "Oooryaah!"
 	done

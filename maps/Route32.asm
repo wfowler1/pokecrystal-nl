@@ -553,7 +553,7 @@ Route32CooltrainerMText_UnusedSproutTower:
 
 	para "Zo starten alle" ; "That's basic for"
 	line "trainers. Ga naar" ; "trainers. Go to"
-	cont "SPROUT-TOREN!" ; "SPROUT TOWER!"
+	cont "SPROUTTOREN!" ; "SPROUT TOWER!"
 	done
 
 Route32CooltrainerMText_VioletGym:

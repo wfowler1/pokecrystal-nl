@@ -72,7 +72,7 @@ LeaderBlueBeforeText:
 	line "klaar om met je" ; "to battle you."
 	cont "te vechten." ;
 
-	para "…"
+	para "…" ; "…"
 
 	para "Je zegt dat je" ; "You're telling me"
 	line "alle GYMS in" ; "you conquered all"
@@ -102,7 +102,7 @@ LeaderBlueWinText:
 	para "Hoe heb ik nou" ; "How the heck did I"
 	line "van je verloren?" ; "lose to you?"
 
-	para "…"
+	para "…" ; "…"
 
 	para "Tss, vooruit…" ; "Tch, all right…"
 	line "Hier, neem dit--" ; "Here, take this--"
@@ -115,7 +115,7 @@ Text_ReceivedEarthBadge:
 	done
 
 LeaderBlueAfterText:
-	text "BLUE: …"
+	text "BLUE: …" ; "BLUE: …"
 
 	para "Oké, ik had 't" ; "All right, I was"
 	line "mis. Je bent 't" ; "wrong. You're the"

@@ -302,7 +302,7 @@ RadioTower5FRocketBossBeforeText:
 
 RadioTower5FRocketBossWinText:
 	text "Nee! Vergeef me," ; "No! Forgive me,"
-	line "GIOVANNI!"
+	line "GIOVANNI!" ; "GIOVANNI!"
 	done
 
 RadioTower5FRocketBossAfterText:
@@ -366,9 +366,9 @@ RadioTower5FDirectorDescribeClearBellText:
 	line "verband met de" ; "connection to the"
 
 	para "TINTOREN in" ; "TIN TOWER in"
-	line "ECRUTEAK CITY…"
+	line "ECRUTEAK CITY…" ; "ECRUTEAK CITY…"
 
-	para "Ah!"
+	para "Ah!" ; "Ah!"
 
 	para "Dat doet denken…" ; "That reminds me…"
 
@@ -392,7 +392,7 @@ RadioTower5FDirectorDescribeClearBellText:
 
 RadioTower5FDirectorText:
 	text "DIRECTEUR: Hallo," ; "DIRECTOR: Hello,"
-	line "<PLAY_G>!"
+	line "<PLAY_G>!" ; "<PLAY_G>!"
 
 	para "Weet je, ik" ; "You know, I love"
 	line "hou van #MON." ; "#MON."

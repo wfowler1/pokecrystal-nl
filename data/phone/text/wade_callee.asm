@@ -33,7 +33,7 @@ WadeGreetText:
 
 	para "Ik ben het, @" ; "It's me, @"
 	text_ram wStringBuffer3 ; MaxLength 4
-	text "."
+	text "." ; "."
 	line "Lekker weertje hé?" ; "Isn't it nice out?"
 	done
 
@@ -42,17 +42,17 @@ WadeGreetDayText:
 
 	para "Ik ben het, @" ; "It's me, @"
 	text_ram wStringBuffer3 ; MaxLength 4
-	text "."
+	text "." ; "."
 	line "Lekker weertje hé?" ; "Isn't it nice out?"
 	done
 
 WadeGreetNiteText:
 	text "Goedenavond," ; "Good evening,"
-	line "<PLAY_G>!"
+	line "<PLAY_G>!" ; "<PLAY_G>!"
 
 	para "Ik ben het, @" ; "It's me, @"
 	text_ram wStringBuffer3 ; MaxLength 4
-	text "."
+	text "." ; "."
 	line "Was je wakker?" ; "Were you awake?"
 	done
 

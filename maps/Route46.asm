@@ -244,7 +244,7 @@ PicnickerErin2BeatenText:
 	done
 
 Route46SignText:
-	text "ROUTE 46"
+	text "ROUTE 46" ; "ROUTE 46"
 	line "BERGPAD NABIJ" ; "MOUNTAIN RD. AHEAD"
 	done
 

@@ -4,7 +4,7 @@ LizAnswerPhoneText:
 	text_start
 	line "spreekt hier." ; "speaking."
 
-	para "Oh, <PLAY_G>."
+	para "Oh, <PLAY_G>." ; "Oh, <PLAY_G>."
 	line "Goedemorgen." ; "Good morning."
 	done
 
@@ -14,7 +14,7 @@ LizAnswerPhoneDayText:
 	text_start
 	line "spreekt hier." ; "speaking."
 
-	para "Oh, <PLAY_G>."
+	para "Oh, <PLAY_G>." ; "Oh, <PLAY_G>."
 	line "Hoe gaat het?" ; "How are you?"
 	done
 
@@ -24,17 +24,17 @@ LizAnswerPhoneNiteText:
 	text_start
 	line "spreekt hier." ; "speaking."
 
-	para "Oh, <PLAY_G>."
+	para "Oh, <PLAY_G>." ; "Oh, <PLAY_G>."
 	line "Goedenavond." ; "Good evening."
 	done
 
 LizGreetText:
 	text "Goedemorgen," ; "Good morning,"
-	line "<PLAY_G>."
+	line "<PLAY_G>." ; "<PLAY_G>."
 
 	para "Met @" ; "This is @"
 	text_ram wStringBuffer3 ; MaxLength 3
-	text "."
+	text "." ; "."
 	line "Sliep je?" ; "Were you sleeping?"
 	done
 
@@ -42,7 +42,7 @@ LizGreetDayText:
 	text "Hoi, <PLAY_G>." ; "Hi, <PLAY_G>."
 	line "Met @" ; "This is @"
 	text_ram wStringBuffer3 ; MaxLength 3
-	text "."
+	text "." ; "."
 
 	para "Hoe gaat het met" ; "How are things"
 	line "jou?" ; "going for you?"
@@ -50,11 +50,11 @@ LizGreetDayText:
 
 LizGreetNiteText:
 	text "Goedenavond," ; "Good evening,"
-	line "<PLAY_G>."
+	line "<PLAY_G>." ; "<PLAY_G>."
 
 	para "Met @" ; "This is @"
 	text_ram wStringBuffer3 ; MaxLength 3
-	text "."
+	text "." ; "."
 	line "Ben je wakker?" ; "Are you awake?"
 	done
 

@@ -214,7 +214,7 @@ PsychicNathanSeenText:
 	done
 
 PsychicNathanBeatenText:
-	text "…"
+	text "…" ; "…"
 	done
 
 PsychicNathanAfterBattleText:
@@ -275,7 +275,7 @@ RuinsOfAlphOutsideYoungster1Text:
 
 RuinsOfAlphOutsideYoungster2Text:
 	text "V… O… O… R…" ; "A… H… E… A… D…"
-	line "Hmm…"
+	line "Hmm…" ; "Hmm…"
 
 	para "Wat?" ; "What?"
 

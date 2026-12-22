@@ -104,7 +104,7 @@ MeetMomTalkedScript:
 	sjump MeetMomScript
 
 PokegearName:
-	db "#GEAR@"
+	db "#GEAR@" ; "#GEAR@"
 
 PlayersHouse1FReceiveItemStd:
 	jumpstd ReceiveItemScript
@@ -301,7 +301,7 @@ SoWhatWasProfElmsErrandText:
 	text "Wat voor klus had" ; "So, what was PROF."
 	line "PROF. ELM?" ; "ELM's errand?"
 
-	para "…"
+	para "…" ; "…"
 
 	para "Dat klinkt als een" ; "That does sound"
 	line "uitdaging." ; "challenging."
@@ -320,7 +320,7 @@ ImBehindYouText:
 
 NeighborMornIntroText:
 	text "Goedemorgen," ; "Good morning,"
-	line "<PLAY_G>!"
+	line "<PLAY_G>!" ; "<PLAY_G>!"
 
 	para "Ik ben op bezoek!" ; "I'm visiting!"
 	done
@@ -332,7 +332,7 @@ NeighborDayIntroText:
 
 NeighborNiteIntroText:
 	text "Goedenavond," ; "Good evening,"
-	line "<PLAY_G>!"
+	line "<PLAY_G>!" ; "<PLAY_G>!"
 
 	para "Ik ben op bezoek!" ; "I'm visiting!"
 	done
@@ -348,14 +348,14 @@ NeighborText:
 	line "stent te worden." ; "ELM's assistant."
 
 	para "Ze houdt echt van" ; "She really loves"
-	line "#MON!"
+	line "#MON!" ; "#MON!"
 	done
 
 PlayersHouse1FStoveText:
 	text "Haar specialiteit!" ; "Mom's specialty!"
 
 	para "CINNABAR VULKAAN-" ; "CINNABAR VOLCANO"
-	line "BURGER!"
+	line "BURGER!" ; "BURGER!"
 	done
 
 PlayersHouse1FSinkText:

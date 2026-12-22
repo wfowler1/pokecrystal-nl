@@ -2,16 +2,16 @@ WiltonAnswerPhoneText:
 	text "Hallo, je spreekt" ; "Hello, you have"
 	line "met @" ; "reached @"
 	text_ram wStringBuffer3 ; MaxLength 6
-	text "…"
+	text "…" ; "…"
 
-	para "Ah, <PLAY_G>."
+	para "Ah, <PLAY_G>." ; "Ah, <PLAY_G>."
 	done
 
 WiltonAnswerPhoneDayText:
 	text "Hallo, je spreekt" ; "Hello, you have"
 	line "met @" ; "reached @"
 	text_ram wStringBuffer3 ; MaxLength 6
-	text "…"
+	text "…" ; "…"
 
 	para "Ah, <PLAY_G>, of" ; "Ah, <PLAY_G>, is"
 	line "niet?" ; "it?"
@@ -21,16 +21,16 @@ WiltonAnswerPhoneNiteText:
 	text "Hallo, je spreekt" ; "Hello, you have"
 	line "met @" ; "reached @"
 	text_ram wStringBuffer3 ; MaxLength 6
-	text "…"
+	text "…" ; "…"
 
 	para "Ah, daar heb je" ; "Ah, if it isn't"
-	line "<PLAY_G>."
+	line "<PLAY_G>." ; "<PLAY_G>."
 	done
 
 WiltonGreetText:
 	text "Ah, het is @" ; "Ah, it's @"
 	text_ram wStringBuffer3 ; MaxLength 6
-	text "…"
+	text "…" ; "…"
 
 	para "Heb je even een" ; "Have you got a"
 	line "momentje?" ; "moment?"
@@ -39,7 +39,7 @@ WiltonGreetText:
 WiltonGreetDayText:
 	text "Ah, het is @" ; "Ah, it's @"
 	text_ram wStringBuffer3 ; MaxLength 6
-	text "…"
+	text "…" ; "…"
 
 	para "Kun je nu praten?" ; "Can you talk now?"
 	done
@@ -47,7 +47,7 @@ WiltonGreetDayText:
 WiltonGreetNiteText:
 	text "Ah, het is @" ; "Ah, it's @"
 	text_ram wStringBuffer3 ; MaxLength 6
-	text "…"
+	text "…" ; "…"
 
 	para "Sorry dat ik zo" ; "Sorry for calling"
 	line "laat bel." ; "so late."

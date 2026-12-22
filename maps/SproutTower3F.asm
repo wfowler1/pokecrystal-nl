@@ -173,8 +173,8 @@ SproutTowerElderLecturesRivalText:
 	done
 
 SproutTowerRivalOnlyCareAboutStrongText:
-	text "…"
-	line "…Humph!"
+	text "…" ; "…"
+	line "…Humph!" ; "…Humph!"
 
 	para "Hij beweert de" ; "He claims to be"
 	line "OUDERE te zijn," ; "the ELDER but"
@@ -218,7 +218,7 @@ SageLiSeenText:
 	cont "bouwen."
 
 	para "Ik ben de laatste" ; "I am the final"
-	line "test."
+	line "test." ; "test."
 
 	para "Laat me de band" ; "Allow me to check"
 	line "tussen jou en je" ; "the ties between"
@@ -318,7 +318,7 @@ SageNealAfterBattleText:
 SproutTower3FPaintingText:
 	text "Het is een mooi" ; "It's a powerful"
 	line "schilderij van een" ; "painting of a"
-	cont "BELLSPROUT."
+	cont "BELLSPROUT." ; "BELLSPROUT."
 	done
 
 SproutTower3FStatueText:

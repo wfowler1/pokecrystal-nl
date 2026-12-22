@@ -225,7 +225,7 @@ Route35NationalParkGatePlayerEnterParkMovement:
 Route35NationalParkGateOfficer1AskToParticipateText:
 	text "Het is @" ; "Today's @"
 	text_ram wStringBuffer3 ; Day of the week MaxLength 9
-	text "."
+	text "." ; "."
 	line "De dag van het" ; "That means the"
 
 	para "wekelijkse" ; "Bug-Catching Con-"
@@ -281,7 +281,7 @@ Route35NationalParkGateOfficer1ExplainsRulesText:
 
 
 Route35NationalParkGateOfficer1AskToUseFirstMonText:
-	text "Uh-oh…"
+	text "Uh-oh…" ; "Uh-oh…"
 
 	para "Je hebt meer dan" ; "You have more than"
 	line "één #MON." ; "one #MON."
@@ -305,7 +305,7 @@ Route35NationalParkGateOfficer1WellHoldYourMonText:
 	done
 
 Route35NationalParkGatePlayersMonLeftWithHelperText:
-	text "<PLAYER>'s #MON"
+	text "<PLAYER>'s #MON" ; "<PLAYER>'s #MON"
 	line "zijn achtergelaten" ; "were left with the"
 	cont "bij TOERNOOIHULP." ; "CONTEST HELPER."
 	done
@@ -325,7 +325,7 @@ Route35NationalParkGateOfficer1TakePartInFutureText:
 	done
 
 Route35NationalParkGateOfficer1FirstMonCantBattleText:
-	text "Uh-oh…"
+	text "Uh-oh…" ; "Uh-oh…"
 	line "De eerste #MON" ; "The first #MON"
 
 	para "in je team kan" ; "in your party"
@@ -339,7 +339,7 @@ Route35NationalParkGateOfficer1FirstMonCantBattleText:
 	done
 
 Route35NationalParkGateOfficer1MakeRoomText:
-	text "Uh-oh…"
+	text "Uh-oh…" ; "Uh-oh…"
 	line "Zowel je team als" ; "Both your party"
 
 	para "je PC-BOX zitten" ; "and your PC BOX"
@@ -357,7 +357,7 @@ Route35NationalParkGateOfficer1MakeRoomText:
 	done
 
 Route35NationalParkGateOfficer1EggAsFirstMonText:
-	text "Uh-oh…"
+	text "Uh-oh…" ; "Uh-oh…"
 	line "Je hebt een EI als" ; "You have an EGG as"
 
 	para "eerste #MON in" ; "the first #MON"

@@ -284,7 +284,7 @@ CopycatText_Male_3:
 	line "Bedankt voor het" ; "Thanks a lot for"
 	cont "TREINKAARTJE!" ; "the rail PASS!"
 
-	para "<PLAYER>: Pardon?"
+	para "<PLAYER>: Pardon?" ; "<PLAYER>: Pardon?"
 
 	para "<PLAYER>: Is het" ; "<PLAYER>: Is it"
 	line "zo leuk om alles" ; "that fun to mimic"
@@ -305,7 +305,7 @@ CopycatText_Female_1:
 	line "niet. Ik vroeg het" ; "me. I asked you."
 	cont "aan jou."
 
-	para "<PLAYER>: Pardon?"
+	para "<PLAYER>: Pardon?" ; "<PLAYER>: Pardon?"
 	line "Je bent raar!" ; "You're weird!"
 	done
 
@@ -332,7 +332,7 @@ CopycatText_Female_3:
 	text "<PLAYER>: Bedankt" ; "<PLAYER>: Thank you"
 	line "voor het KAARTJE!" ; "for the rail PASS!"
 
-	para "<PLAYER>: …Pardon?"
+	para "<PLAYER>: …Pardon?" ; "<PLAYER>: …Pardon?"
 
 	para "<PLAYER>: Is het" ; "<PLAYER>: Is it"
 	line "echt zo leuk om" ; "really that fun to"
@@ -342,7 +342,7 @@ CopycatText_Female_3:
 	done
 
 CopycatsDodrioText1:
-	text "DODRIO: Gii giii!"
+	text "DODRIO: Gii giii!" ; "DODRIO: Gii giii!"
 	done
 
 CopycatsDodrioText2:
@@ -356,7 +356,7 @@ CopycatsDodrioText2:
 
 CopycatsHouse2FDollText:
 	text "Een zeldzame" ; "This is a rare"
-	line "#MON! Huh?"
+	line "#MON! Huh?" ; "#MON! Huh?"
 
 	para "Het is een pop…" ; "It's only a doll…"
 	done

@@ -158,7 +158,7 @@ BurnedTower1FEusineMovement:
 	step_end
 
 BurnedTowerRival_BeforeText:
-	text "<……> <……> <……>"
+	text "<……> <……> <……>" ; "<……> <……> <……>"
 
 	para "…Oh, jij bent het." ; "…Oh, it's you."
 
@@ -261,7 +261,7 @@ BurnedTower1FEusineText:
 	done
 
 BurnedTower1FMortyText:
-	text "MORTY: ECRUTEAK's"
+	text "MORTY: ECRUTEAK's" ; "MORTY: ECRUTEAK's"
 	line "GYMLEIDER hoort de" ; "GYM LEADER has to"
 
 	para "naar zeggen legen-" ; "study what are"

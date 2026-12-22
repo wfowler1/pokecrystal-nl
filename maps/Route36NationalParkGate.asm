@@ -476,7 +476,7 @@ Route36NationalParkGatePlayerWaitWithContestantsMovement:
 Route36NationalParkGateOfficer1AskToParticipateText:
 	text "Het is @" ; "Today's @"
 	text_ram wStringBuffer3 ; Day of the week MaxLength 9
-	text "."
+	text "." ; "."
 	line "De dag van het" ; "That means the"
 
 	para "wekelijkse" ; "Bug-Catching Con-"
@@ -531,7 +531,7 @@ Route36NationalParkGateOfficer1ExplainsRulesText:
 	done
 
 Route36NationalParkGateOfficer1AskToUseFirstMonText:
-	text "Uh-oh…"
+	text "Uh-oh…" ; "Uh-oh…"
 
 	para "Je hebt meer dan" ; "You have more than"
 	line "één #MON." ; "one #MON."
@@ -555,7 +555,7 @@ Route36NationalParkGateOfficer1WellHoldYourMonText:
 	done
 
 Route36NationalParkGatePlayersMonLeftWithHelperText:
-	text "<PLAYER>'s #MON"
+	text "<PLAYER>'s #MON" ; "<PLAYER>'s #MON"
 	line "zijn achtergelaten" ; "were left with the"
 	cont "bij TOERNOOIHULP." ; "CONTEST HELPER."
 	done
@@ -575,7 +575,7 @@ Route36NationalParkGateOfficer1TakePartInFutureText:
 	done
 
 Route36NationalParkGateOfficer1FirstMonCantBattleText:
-	text "Uh-oh…"
+	text "Uh-oh…" ; "Uh-oh…"
 	line "De eerste #MON" ; "The first #MON"
 
 	para "in je team kan" ; "in your party"
@@ -589,7 +589,7 @@ Route36NationalParkGateOfficer1FirstMonCantBattleText:
 	done
 
 Route36NationalParkGateOfficer1MakeRoomText:
-	text "Uh-oh…"
+	text "Uh-oh…" ; "Uh-oh…"
 	line "Zowel je team als" ; "Both your party"
 
 	para "je PC-BOX zitten" ; "and your PC BOX"
@@ -607,7 +607,7 @@ Route36NationalParkGateOfficer1MakeRoomText:
 	done
 
 Route36NationalParkGateOfficer1EggAsFirstMonText:
-	text "Uh-oh…"
+	text "Uh-oh…" ; "Uh-oh…"
 	line "Je hebt een EI als" ; "You have an EGG as"
 
 	para "eerste #MON in" ; "the first #MON"
@@ -806,7 +806,7 @@ UnusedSilphScope2Text: ; unreferenced
 
 	para "Je kan ze identi-" ; "You can reveal its"
 	line "ficeren met een" ; "identity using a"
-	cont "SILPHSCOPE 2."
+	cont "SILPHSCOPE 2." ; "SILPHSCOPE 2."
 	done
 
 UnusedBugCatchingContestExplanationText:
@@ -843,7 +843,7 @@ Route36NationalParkGateOfficer1WellHoldPrizeText:
 	done
 
 Route36NationalParkGateOfficer1HeresThePrizeText:
-	text "<PLAYER>?"
+	text "<PLAYER>?" ; "<PLAYER>?"
 
 	para "Hier is de prijs" ; "Here's the prize"
 	line "die we voor je" ; "we were holding"

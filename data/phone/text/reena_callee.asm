@@ -2,7 +2,7 @@ ReenaAnswerPhoneText:
 	text "Hallo, met" ; "Hello, this is"
 	line "@"
 	text_ram wStringBuffer3 ; MaxLength 5
-	text "…"
+	text "…" ; "…"
 
 	para "Oh. Hoi, <PLAYER>." ; "Oh. Hi, <PLAYER>."
 	line "Hoe gaat ie?" ; "What's up?"
@@ -12,7 +12,7 @@ ReenaAnswerPhoneDayText:
 	text "Hallo, met" ; "Hello, this is"
 	line "@"
 	text_ram wStringBuffer3 ; MaxLength 5
-	text "…"
+	text "…" ; "…"
 	
 	para "Oh. Hoi, <PLAYER>." ; "Oh. Hi, <PLAYER>."
 	line "Hoe gaat ie?" ; "What's up?"
@@ -22,7 +22,7 @@ ReenaAnswerPhoneNiteText:
 	text "Hallo, met" ; "Hello, this is"
 	line "@"
 	text_ram wStringBuffer3 ; MaxLength 5
-	text "…"
+	text "…" ; "…"
 	
 	para "Oh. Hoi, <PLAYER>." ; "Oh. Hi, <PLAYER>."
 	line "Hoe gaat ie?" ; "What's up?"
@@ -34,7 +34,7 @@ ReenaGreetText:
 
 	para "Ik ben het, @" ; "It's me, @"
 	text_ram wStringBuffer3 ; MaxLength 5
-	text "!"
+	text "!" ; "!"
 	done
 
 ReenaGreetDayText:
@@ -43,7 +43,7 @@ ReenaGreetDayText:
 	
 	para "Ik ben het, @" ; "It's me, @"
 	text_ram wStringBuffer3 ; MaxLength 5
-	text "!"
+	text "!" ; "!"
 	done
 
 ReenaGreetNiteText:
@@ -52,7 +52,7 @@ ReenaGreetNiteText:
 	
 	para "Ik ben het, @" ; "It's me, @"
 	text_ram wStringBuffer3 ; MaxLength 5
-	text "!"
+	text "!" ; "!"
 	done
 
 ReenaGenericText:

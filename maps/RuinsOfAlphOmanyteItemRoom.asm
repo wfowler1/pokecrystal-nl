@@ -27,7 +27,7 @@ RuinsOfAlphOmanyteItemRoomAncientReplica:
 RuinsOfAlphOmanyteItemRoomAncientReplicaText:
 	text "Het is een replica" ; "It's a replica of"
 	line "van een oude #-" ; "an ancient #-"
-	cont "MON."
+	cont "MON." ; "MON."
 	done
 
 RuinsOfAlphOmanyteItemRoom_MapEvents:

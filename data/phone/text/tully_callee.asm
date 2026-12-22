@@ -2,17 +2,17 @@ TullyAnswerPhoneText:
 	text "Hallo, dit is" ; " Hello, this is" ; "
 	line "@"
 	text_ram wStringBuffer3 ; MaxLength 5
-	text "…"
+	text "…" ; "…"
 
 	para "Oh, goedemorgen," ; "Oh, Good morning,"
-	line "<PLAY_G>."
+	line "<PLAY_G>." ; "<PLAY_G>."
 	done
 
 TullyAnswerPhoneDayText:
 	text "Hallo, dit is" ; " Hello, this is" ; "
 	line "@"
 	text_ram wStringBuffer3 ; MaxLength 5
-	text "…"
+	text "…" ; "…"
 
 	para "Die stem…" ; "That voice…"
 	line "<PLAY_G>, toch?" ; "<PLAY_G> ", right?"
@@ -22,10 +22,10 @@ TullyAnswerPhoneNiteText:
 	text "Hallo, dit is" ; " Hello, this is" ; "
 	line "@"
 	text_ram wStringBuffer3 ; MaxLength 5
-	text "…"
+	text "…" ; "…"
 
 	para "Dit is vast" ; "This must be"
-	line "<PLAY_G>!"
+	line "<PLAY_G>!" ; "<PLAY_G>!"
 	done
 
 TullyGreetText:

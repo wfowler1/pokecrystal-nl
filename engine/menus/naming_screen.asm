@@ -117,7 +117,7 @@ NamingScreenJumptable:
 	ret
 
 .NicknameStrings:
-	db "'S@"
+	db "'S@" ; "'S@"
 	db "BIJNAAM?@" ; "NICKNAME?@"
 
 .Player:
@@ -190,7 +190,7 @@ NamingScreenJumptable:
 	ret
 
 .FriendsNameString:
-	db "おともだち　の　なまえは？@"
+	db "おともだち　の　なまえは？@" ; "おともだち　の　なまえは？@"
 
 .LoadSprite:
 	push de
@@ -971,7 +971,7 @@ INCBIN "gfx/naming_screen/mail.2bpp"
 	ret
 
 .PleaseWriteAMailString: ; unreferenced
-	db "メールを　かいてね@"
+	db "メールを　かいてね@" ; "メールを　かいてね@"
 
 .InitCharset:
 	call FinishBGMapTransfer

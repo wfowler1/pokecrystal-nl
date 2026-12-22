@@ -239,7 +239,7 @@ RadioTower1FLuckyNumberManThisWeeksIdIsText:
 	line "deze week" ; "number is @"
 	cont "is @" ;
 	text_ram wStringBuffer3 ; MaxLength 5
-	text "."
+	text "." ; "."
 	done
 
 RadioTower1FLuckyNumberManCheckIfMatchText:
@@ -248,8 +248,8 @@ RadioTower1FLuckyNumberManCheckIfMatchText:
 	done
 
 RadioTower1FLuckyNumberManDotDotDotText:
-	text "<……>"
-	line "<……>"
+	text "<……>" ; "<……>"
+	line "<……>" ; "<……>"
 	done
 
 RadioTower1FLuckyNumberManComeAgainText:

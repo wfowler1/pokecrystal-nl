@@ -1,7 +1,7 @@
 JackIntelligenceKeepsRisingText:
 	text "Mijn @" ; "My @"
 	text_ram wStringBuffer4 ; MaxLength MaxPokemonNameLength
-	text "'s"
+	text "'s" ; "'s"
 	line "intelligentie" ; "intelligence keeps"
 
 	para "stijgt steeds. Het" ; "rising. It might"
@@ -14,7 +14,7 @@ JackDefeatedMonText:
 	line "met gemak een" ; "easily defeated a"
 	cont "@"
 	text_ram wStringBuffer4 ; MaxLength MaxPokemonNameLength
-	text "."
+	text "." ; "."
 
 	para "Tips met jou uit-" ; "I think swapping"
 	line "wisselen begint" ; "tips with you is"
@@ -47,7 +47,7 @@ JackBattleRematchText:
 	para "Je vindt me op" ; "I'll be in"
 	line "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "."
+	text "." ; "."
 
 	para "Geef een gil als" ; "Give me a shout if"
 	line "je er bent." ; "you're nearby."
@@ -189,5 +189,5 @@ JackReminderText:
 	para "Ik ben bij" ; "I'll be at"
 	line "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "."
+	text "." ; "."
 	done

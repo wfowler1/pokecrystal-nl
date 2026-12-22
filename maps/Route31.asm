@@ -280,7 +280,7 @@ BugCatcherWade1SeenText:
 	done
 
 BugCatcherWade1BeatenText:
-	text "Awwwww…"
+	text "Awwwww…" ; "Awwwww…"
 	done
 
 BugCatcherWade1AfterText:
@@ -296,7 +296,7 @@ BugCatcherWade1AfterText:
 	done
 
 Text_Route31SleepyMan:
-	text "… Hnuurg… Huh?"
+	text "… Hnuurg… Huh?" ; "… Hnuurg… Huh?"
 
 	para "Ik heb vandaag te" ; "I walked too far"
 	line "veel gelopen toen" ; "today looking for"
@@ -309,11 +309,11 @@ Text_Route31SleepyMan:
 	line "#MON was, was" ; "#MON, I'd be"
 	cont "ik zo te vangen…" ; "easy to catch…"
 
-	para "…Zzzz…"
+	para "…Zzzz…" ; "…Zzzz…"
 	done
 
 Text_Route31SleepyManGotMail:
-	text "…Zzzz… Huh?"
+	text "…Zzzz… Huh?" ; "…Zzzz… Huh?"
 
 	para "Wat is dat? Heb je" ; "What's that? You"
 	line "POST voor me?" ; "have MAIL for me?"
@@ -359,7 +359,7 @@ Text_Route31DescribeNightmare:
 	para "van een slapende" ; "the HP of a sleep-"
 	line "vijand tapt." ; "ing enemy.""
 
-	para "Ooooh…"
+	para "Ooooh…" ; "Ooooh…"
 	line "Wat eng…" ; "That's scary…"
 
 	para "Ik wil geen nare" ; "I don't want to"
@@ -406,10 +406,10 @@ Route31YoungsterText:
 	done
 
 Route31SignText:
-	text "ROUTE 31"
+	text "ROUTE 31" ; "ROUTE 31"
 
-	para "VIOLET CITY -"
-	line "CHERRYGROVE CITY"
+	para "VIOLET CITY -" ; "VIOLET CITY -"
+	line "CHERRYGROVE CITY" ; "CHERRYGROVE CITY"
 	done
 
 DarkCaveSignText:

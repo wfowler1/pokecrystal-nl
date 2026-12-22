@@ -15,7 +15,7 @@ TullyDefeatedMonText:
 	text "Oh ja, ik versloeg" ; "Oh yeah, I KO'd a"
 	line "een @" ; "wild @"
 	text_ram wStringBuffer4 ; MaxLength MaxPokemonNameLength
-	text "."
+	text "." ; "."
 
 	para "Die was giga, echt" ; "It was huge, like"
 	line "zo groot zelfs." ; "this big even."
@@ -29,7 +29,7 @@ TullyLostAMonText:
 	text "Ik verloor ook een" ; "Oh yeah, I lost a"
 	line "wilde @" ; "wild @"
 	text_ram wStringBuffer4 ; MaxLength MaxPokemonNameLength
-	text "."
+	text "." ; "."
 
 	para "Die was giga, echt" ; "It was huge, like"
 	line "zo groot zelfs." ; "this big even."
@@ -46,7 +46,7 @@ TullyBattleRematchText:
 	para "Ik vis nu op" ; "I'll be fishing on"
 	line "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "."
+	text "." ; "."
 
 	para "Wip langs als je" ; "Swing by if you"
 	line "tijd hebt." ; "have the time."
@@ -68,7 +68,7 @@ TullyFoundItemText:
 	para "Ik wacht op" ; "I'll be waiting on"
 	line "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "."
+	text "." ; "."
 	done
 
 TullyNoItemText:
@@ -90,7 +90,7 @@ TullyForwardText:
 	para "We vechten straks" ; "Our battle will be"
 	line "op @" ; "on @"
 	text_ram wStringBuffer5 ; MaxLength 14
-	text "."
+	text "." ; "."
 	done
 
 TullyHurryText:
@@ -100,5 +100,5 @@ TullyHurryText:
 	para "Waggel even naar" ; "Hustle over to"
 	line "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "."
+	text "." ; "."
 	done
