@@ -176,7 +176,7 @@ GetCaughtLevel:
 	ret
 
 .unknown_level
-	db "???@"
+	db "???@" ; "???@"
 
 GetCaughtTime:
 	ld a, [wSeerCaughtData]

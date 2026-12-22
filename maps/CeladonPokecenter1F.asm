@@ -81,7 +81,7 @@ CeladonPokecenter1FCooltrainerFText:
 	done
 
 CeladonPokecenter1FPharmacistText:
-	text "TEAM ROCKET's"
+	text "TEAM ROCKET's" ; "TEAM ROCKET's"
 	line "schuilplaats is" ; "hideout is in the"
 
 	para "in de kelder van" ; "basement of the"
@@ -116,7 +116,7 @@ EusineLeavesCeladonText:
 	line "team genezen," ; "party healed, so"
 
 	para "dus nu ga ik naar" ; "now I'm headed to"
-	line "ECRUTEAK."
+	line "ECRUTEAK." ; "ECRUTEAK."
 
 	para "Ik zie je daar," ; "I'll be seeing"
 	line "<PLAYER>!" ; "you, <PLAYER>!"
@@ -124,7 +124,7 @@ EusineLeavesCeladonText:
 
 NoBeastsText:
 	text "Oh, trouwens," ; "Oh, by the way,"
-	line "<PLAYER>."
+	line "<PLAYER>." ; "<PLAYER>."
 
 	para "Heb je de legen-" ; "Have you caught"
 	line "darische #MON" ; "the legendary"
@@ -132,7 +132,7 @@ NoBeastsText:
 	para "RAIKOU en ENTEI" ; "#MON RAIKOU and"
 	line "gevangen?" ; "ENTEI?"
 
-	para "<……><……><……>"
+	para "<……><……><……>" ; "<……><……><……>"
 
 	para "Oké…" ; "Okay…"
 

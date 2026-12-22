@@ -231,7 +231,7 @@ BlackthornGymClairText_YouKeptMeWaiting:
 
 BlackthornGymText_ReceivedTM24:
 	text "<PLAYER> ontving" ; "<PLAYER> received"
-	line "TM24."
+	line "TM24." ; "TM24."
 	done
 
 BlackthornGymClairText_DescribeTM24:
@@ -257,13 +257,13 @@ BlackthornGymClairText_League:
 
 	para "Ben je niet op weg" ; "Aren't you headed"
 	line "naar de #MON-" ; "to the #MON"
-	cont "LEAGUE?"
+	cont "LEAGUE?" ; "LEAGUE?"
 
 	para "Weet je niet waar" ; "Don't you know"
 	line "het is?" ; "where it is?"
 
 	para "Ga van hier naar" ; "From here, go to"
-	line "NEW BARK TOWN."
+	line "NEW BARK TOWN." ; "NEW BARK TOWN."
 
 	para "SURF dan naar het" ; "Then SURF east."
 	line "oosten. De weg" ; "The route there is"

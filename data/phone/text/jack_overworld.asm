@@ -39,7 +39,7 @@ JackNumberDeclinedText:
 	done
 
 JackPhoneFullText:
-	text "Oh?"
+	text "Oh?" ; "Oh?"
 	line "Je hebt geen plek." ; "Your phone's full."
 
 	para "Mijn nummer kan" ; "It can't register"

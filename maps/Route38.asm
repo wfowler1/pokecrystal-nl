@@ -448,10 +448,10 @@ BeautyOliviaAfterBattleText:
 	done
 
 Route38SignText:
-	text "ROUTE 38"
+	text "ROUTE 38" ; "ROUTE 38"
 
-	para "OLIVINE CITY -"
-	line "ECRUTEAK CITY"
+	para "OLIVINE CITY -" ; "OLIVINE CITY -"
+	line "ECRUTEAK CITY" ; "ECRUTEAK CITY"
 	done
 
 Route38TrainerTipsText:

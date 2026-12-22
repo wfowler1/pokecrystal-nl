@@ -362,8 +362,8 @@ RadioTower2FTeacherText_Rockets:
 	done
 
 RadioTowerJigglypuffText:
-	text "JIGGLYPUFF:"
-	line "Jiggly…"
+	text "JIGGLYPUFF:" ; "JIGGLYPUFF:"
+	line "Jiggly…" ; "Jiggly…"
 	done
 
 RadioTower2FBlackBelt1Text:
@@ -449,7 +449,7 @@ GruntM6AfterBattleText:
 	done
 
 GruntF2SeenText:
-	text "Hahaha!"
+	text "Hahaha!" ; "Hahaha!"
 
 	para "Saai. Het was veel" ; "How boring."
 	line "te makkelijk om" ; "It was far too"
@@ -473,7 +473,7 @@ GruntF2AfterBattleText:
 
 RadioTower2FBuenaShowIntroductionText:
 	text "BUENA: Hoi! Ik ben" ; "BUENA: Hi! I'm"
-	line "BUENA!"
+	line "BUENA!" ; "BUENA!"
 
 	para "Ken je het" ; "Do you know about"
 	line "radioprogramma" ; "a radio program"
@@ -535,7 +535,7 @@ RadioTower2FBuenaEveryoneSayPasswordText:
 	line "het wachtwoord van" ; "shout out today's"
 
 	para "vandaag horen voor" ; "password for"
-	line "<PLAY_G>!"
+	line "<PLAY_G>!" ; "<PLAY_G>!"
 	done
 
 RadioTower2FBuenaComeBackAfterListeningText:
@@ -548,7 +548,7 @@ RadioTower2FBuenaComeBackAfterListeningText:
 	done
 
 RadioTower2FBuenaAlreadyPlayedText:
-	text "BUENA: Sorry…"
+	text "BUENA: Sorry…" ; "BUENA: Sorry…"
 
 	para "Je krijgt maar" ; "You get just one"
 	line "één kans per dag." ; "chance each day."
@@ -569,7 +569,7 @@ RadioTower2FBuenaCorrectAnswerText:
 	done
 
 RadioTower2FBuenaDidYouForgetText:
-	text "BUENA: Aww…"
+	text "BUENA: Aww…" ; "BUENA: Aww…"
 	line "Dat is 'm niet…" ; "That's not it…"
 
 	para "Ben je het wacht-" ; "Did you forget the"
@@ -580,7 +580,7 @@ RadioTower2FBuenaThanksForComingText:
 	text "BUENA: Ja! Onze" ; "BUENA: Yup! Our"
 	line "deelnemer was" ; "contestant was"
 
-	para "<PLAY_G>."
+	para "<PLAY_G>." ; "<PLAY_G>."
 	line "Bedankt voor je" ; "Thanks for coming!"
 
 	para "komst! Ik hoop" ; "I hope all you"
@@ -649,7 +649,7 @@ RadioTower2FBuenaOfferPhoneNumberText:
 	done
 
 RadioTower2FBuenaOfferNumberAgainText:
-	text "BUENA: <PLAY_G>,"
+	text "BUENA: <PLAY_G>," ; "BUENA: <PLAY_G>,"
 	line "wil je mijn" ; "do you want to"
 
 	para "telefoonnummer" ; "register my phone"
@@ -674,7 +674,7 @@ RadioTower2FBuenaSadRejectedText:
 	done
 
 RadioTower2FBuenaYourPhoneIsFullText:
-	text "BUENA: <PLAY_G>,"
+	text "BUENA: <PLAY_G>," ; "BUENA: <PLAY_G>,"
 	line "je telefoonlijst" ; "your phone list"
 
 	para "heeft geen ruimte" ; "has no room left"

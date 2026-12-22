@@ -10,7 +10,7 @@ ChrisNameMenuHeader:
 	db 5 ; items
 	db "NIEUW@" ; "NEW NAME@"
 MalePlayerNameArray:
-	db "CHRIS@"
+	db "CHRIS@" ; "CHRIS@"
 	db "JORIS@" ; "MAT@"
 	db "SAM@" ; "ALLAN@"
 	db "WILLEM@" ; "JON@"
@@ -29,7 +29,7 @@ KrisNameMenuHeader:
 	db 5 ; items
 	db "NIEUW@" ; "NEW NAME@"
 FemalePlayerNameArray:
-	db "KRIS@"
+	db "KRIS@" ; "KRIS@"
 	db "SASKIA@" ; "AMANDA@"
 	db "JULIA@" ; "JUANA@"
 	db "ELINE@" ; "JODI@"

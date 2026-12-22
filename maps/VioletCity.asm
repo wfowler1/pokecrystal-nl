@@ -205,7 +205,7 @@ Text_HereTeacherIAm:
 VioletCityLassText:
 	text "Het gerucht is dat" ; "Ghosts are rumored"
 	line "geesten rondspoken" ; "to appear in"
-	cont "in SPROUT-TOREN." ; "SPROUT TOWER."
+	cont "in SPROUTTOREN." ; "SPROUT TOWER."
 
 	para "Men zegt dat" ; "They said normal-"
 	line "normale aanvallen" ; "type #MON moves"

@@ -43,7 +43,7 @@ BattleMenuHeader:
 
 .Text:
 	db "VECHT@" ; "FIGHT@"
-	db "<PKMN>@"
+	db "<PKMN>@" ; "<PKMN>@"
 	db "TAS@" ; "PACK@"
 	db "REN@" ; "RUN@"
 
@@ -88,7 +88,7 @@ ContestBattleMenuHeader:
 
 .Text:
 	db "VECHT@" ; "FIGHT@"
-	db "<PKMN>@"
+	db "<PKMN>@" ; "<PKMN>@"
 	db "PARKBAL×   @" ; "PARKBALL×  @"
 	db "REN@" ; "RUN@"
 

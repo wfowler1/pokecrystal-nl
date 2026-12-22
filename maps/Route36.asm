@@ -469,7 +469,7 @@ FloriaText2:
 	done
 
 RockSmashGuyText1:
-	text "Wa-hey!"
+	text "Wa-hey!" ; "Wa-hey!"
 
 	para "Ik ging die boom" ; "I was going to"
 	line "omhakken met" ; "snap that tree"
@@ -492,7 +492,7 @@ RockSmashGuyText2:
 
 Text_ReceivedTM08: ; unreferenced
 	text "<PLAYER> ontving" ; "<PLAYER> received"
-	line "TM08."
+	line "TM08." ; "TM08."
 	done
 
 RockSmashGuyText3:
@@ -620,7 +620,7 @@ ArthurNotThursdayText:
 	done
 
 Route36SignText:
-	text "ROUTE 36"
+	text "ROUTE 36" ; "ROUTE 36"
 	done
 
 RuinsOfAlphNorthSignText:

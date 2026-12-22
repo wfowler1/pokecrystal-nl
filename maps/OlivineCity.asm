@@ -250,7 +250,7 @@ OlivineCitySailor2Text:
 	done
 
 OlivineCitySignText:
-	text "OLIVINE CITY"
+	text "OLIVINE CITY" ; "OLIVINE CITY"
 
 	para "De Haven Nabij" ; "The Port Closest"
 	line "Verre Oorden" ; "to Foreign Lands"
@@ -262,7 +262,7 @@ OlivineCityPortSignText:
 	done
 
 OlivineGymSignText:
-	text "OLIVINE CITY"
+	text "OLIVINE CITY" ; "OLIVINE CITY"
 	line "#MON GYMLEIDER:"
 	cont "JASMINE" ; "LEADER: JASMINE"
 

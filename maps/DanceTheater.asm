@@ -280,7 +280,7 @@ SurfGuyLikeADanceText:
 	done
 
 SurfGuySurfExplanationText:
-	text "Dat is SURF." ; "That's SURF."
+	text "Dat is SURFEN." ; "That's SURF."
 
 	para "Een aanval die" ; "It's a move that"
 	line "#MON over" ; "lets #MON swim"

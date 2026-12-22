@@ -12,7 +12,7 @@ WiltonDefeatedMonText:
 	text "We versloegen een" ; "We beat a wild"
 	line "@"
 	text_ram wStringBuffer4 ; MaxLength MaxPokemonNameLength
-	text "…"
+	text "…" ; "…"
 
 	para "Weet je, vissen" ; "You know, I have"
 	line "vind ik leuker dan" ; "more fun fishing"
@@ -28,7 +28,7 @@ WiltonLostAMonText:
 	para "een wilde" ; "to landing a wild"
 	line "@"
 	text_ram wStringBuffer4 ; MaxLength MaxPokemonNameLength
-	text "."
+	text "." ; "."
 
 	para "Het was een reus," ; "I tell you, it was"
 	line "zeg ik je. Echt." ; "huge. Believe me."
@@ -38,7 +38,7 @@ WiltonBattleRematchText:
 	text "Ik vis op" ; "I'm fishing on"
 	line "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text ","
+	text "," ; ","
 
 	para "maar niks bijt" ; "but nothing's"
 	line "vandaag." ; "biting today."
@@ -59,7 +59,7 @@ WiltonFoundItemText:
 	para "Kom maar halen op" ; "Come pick it up on"
 	line "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "."
+	text "." ; "."
 	done
 
 WiltonHaventFoundAnythingText:
@@ -80,7 +80,7 @@ WiltonNotBitingText:
 	para "zoals eerder op" ; "like before on"
 	line "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "…"
+	text "…" ; "…"
 
 	para "Je moet langskomen" ; "You have to come"
 	line "voor een gevecht!" ; "for a battle!"
@@ -95,9 +95,9 @@ WiltonWantThisText:
 
 	para "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "…"
+	text "…" ; "…"
 	line "Wandel van" ; "Just head from"
 
 	para "MAHOGANY richting" ; "MAHOGANY toward"
-	line "BLACKTHORN!"
+	line "BLACKTHORN!" ; "BLACKTHORN!"
 	done

@@ -393,7 +393,7 @@ TinTower1FSage2Text:
 	para "Ze zijn…" ; "They are…"
 
 	para "SUICUNE, ENTEI en" ; "SUICUNE, ENTEI and"
-	line "RAIKOU."
+	line "RAIKOU." ; "RAIKOU."
 
 	para "Dat is wat" ; "That is what they"
 	line "ze zeggen." ; "say."

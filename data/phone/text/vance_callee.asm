@@ -7,7 +7,7 @@ VanceAnswerPhoneText:
 	para "Mogge, <PLAY_G>!" ; "Morning, <PLAY_G>!"
 
 	para "Gebruik je vogel-" ; "Are you using bird"
-	line "#MON?"
+	line "#MON?" ; "#MON?"
 	done
 
 VanceAnswerPhoneDayText:
@@ -38,11 +38,11 @@ VanceAnswerPhoneNiteText:
 
 VanceGreetText:
 	text "Goedemorgen," ; "Good morning,"
-	line "<PLAY_G>!"
+	line "<PLAY_G>!" ; "<PLAY_G>!"
 
 	para "Dit is @" ; "It's @"
 	text_ram wStringBuffer3 ; MaxLength 5
-	text "!"
+	text "!" ; "!"
 	line "Goedemorgen!" ; "Good morning!"
 	done
 
@@ -51,17 +51,17 @@ VanceGreetDayText:
 
 	para "Dit is @" ; "It's @"
 	text_ram wStringBuffer3 ; MaxLength 5
-	text "!"
+	text "!" ; "!"
 	line "Ken je me nog?" ; "Remember me?"
 	done
 
 VanceGreetNiteText:
 	text "Goedenavond," ; "Good evening,"
-	line "<PLAY_G>!"
+	line "<PLAY_G>!" ; "<PLAY_G>!"
 
 	para "Dit is @" ; "It's @"
 	text_ram wStringBuffer3 ; MaxLength 5
-	text "!"
+	text "!" ; "!"
 	line "Heb je even tijd?" ; "Are you free now?"
 	done
 

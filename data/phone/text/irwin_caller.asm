@@ -58,7 +58,7 @@ IrwinRocketHideoutGossipText:
 	line "filmheld, zeg!" ; "movie hero, even!"
 
 	para "Maar uhm… Wat was" ; "But um… What was"
-	line "TEAM ROCKET?"
+	line "TEAM ROCKET?" ; "TEAM ROCKET?"
 	done
 
 IrwinRadioTowerGossipText:
@@ -94,7 +94,7 @@ IrwinEliteFourGossipText:
 	line "dame die erg veel" ; "lady who looked a"
 
 	para "op jou leek," ; "lot like you,"
-	line "<PLAY_G>."
+	line "<PLAY_G>." ; "<PLAY_G>."
 
 	para "Wat? Was die dame" ; "What? That lady"
 	line "je moeder?" ; "was your mom?"
@@ -161,7 +161,7 @@ IrwinSnorlaxGossipText:
 	text "Ik zag het, echt!" ; "I saw, I saw!"
 
 	para "Jij wekte een" ; "You waking up"
-	line "SNORLAX!"
+	line "SNORLAX!" ; "SNORLAX!"
 
 	para "Ik keek van ver," ; "I was watching you"
 	line "dus zag niet" ; "from afar, so I"

@@ -36,7 +36,7 @@ HueyReminderText:
 
 	para "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "!"
+	text "!" ; "!"
 
 	para "Als de wiedeweerga" ; "Hustle over quick!"
 	line "komen! Ik wacht!" ; "I'm waiting!"

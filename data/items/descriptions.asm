@@ -922,7 +922,7 @@ TeruSama22Desc:
 
 UpGradeDesc:
 	db   "Mysterieuze doos" ; "A mysterious box"
-	next "van SILPH CO.@" ; "made by SILPH CO.@"
+	next "van SILPH B.V.@" ; "made by SILPH CO.@"
 
 BerryDesc:
 	db   "Herstelt 10 LP van" ; "A self-restore"

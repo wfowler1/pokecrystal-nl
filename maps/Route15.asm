@@ -90,7 +90,7 @@ TeacherColetteSeenText:
 	done
 
 TeacherColetteBeatenText:
-	text "Kyaaah!"
+	text "Kyaaah!" ; "Kyaaah!"
 	done
 
 TeacherColetteAfterBattleText:
@@ -195,10 +195,10 @@ SchoolboyBillyAfterBattleText:
 	done
 
 Route15SignText:
-	text "ROUTE 15"
+	text "ROUTE 15" ; "ROUTE 15"
 
-	para "FUCHSIA CITY -"
-	line "LAVENDER TOWN"
+	para "FUCHSIA CITY -" ; "FUCHSIA CITY -"
+	line "LAVENDER TOWN" ; "LAVENDER TOWN"
 	done
 
 Route15_MapEvents:

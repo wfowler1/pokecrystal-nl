@@ -68,10 +68,10 @@ GiftSpearowMail:
 	next "leidt elders@" ; "to another road@"
 
 GiftSpearowName:
-	db "KENYA@"
+	db "KENYA@" ; "KENYA@"
 
 GiftSpearowOTName:
-	db "RANDY@"
+	db "RANDY@" ; "RANDY@"
 
 	db 0 ; unused
 

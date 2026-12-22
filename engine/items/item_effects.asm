@@ -771,10 +771,10 @@ HeavyBall_GetDexEntryBank:
 	ret
 
 .PokedexEntryBanks:
-	db BANK("Pokedex Entries 001-064")
-	db BANK("Pokedex Entries 065-128")
-	db BANK("Pokedex Entries 129-192")
-	db BANK("Pokedex Entries 193-251")
+	db BANK("Pokedex Entries 001-064") ; "Pokedex Entries 001-064"
+	db BANK("Pokedex Entries 065-128") ; "Pokedex Entries 065-128"
+	db BANK("Pokedex Entries 129-192") ; "Pokedex Entries 129-192"
+	db BANK("Pokedex Entries 193-251") ; "Pokedex Entries 193-251"
 
 HeavyBallMultiplier:
 ; subtract 20 from catch rate if weight < 102.4 kg
