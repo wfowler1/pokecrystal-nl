@@ -2738,7 +2738,7 @@ UpdateFaintedPlayerMon:
 	ld [wBattleResult], a
 	ld a, [wWhichMonFaintedFirst]
 	and a
-	ret z
+	; ret z
 	; code was probably dummied out here
 	ret
 
@@ -4709,7 +4709,7 @@ CheckDanger:
 PrintPlayerHUD:
 	ld de, wBattleMonNickname
 	hlcoord 10, 7
-	call Battle_DummyFunction
+	; call Battle_DummyFunction
 	call PlaceString
 
 	push bc
@@ -4803,7 +4803,7 @@ DrawEnemyHUD:
 	call GetBaseData
 	ld de, wEnemyMonNickname
 	hlcoord 1, 0
-	call Battle_DummyFunction
+	; call Battle_DummyFunction
 	call PlaceString
 	ld h, b
 	ld l, c
@@ -4941,11 +4941,11 @@ UpdateHPPal:
 	ret z
 	jp FinishBattleAnim
 
-Battle_DummyFunction:
+; Battle_DummyFunction:
 ; Called before placing either battler's nickname in the HUD.
 ; This was CenterMonName in Gen 1.
 ; In Gen 2, pokemon nicknames are always left-aligned on the HUD.
-	ret
+	; ret
 
 BattleMenu:
 	xor a
