@@ -57,7 +57,7 @@ Fixes in the [multi-player battle engine](#multi-player-battle-engine) category 
   - [(FIXED) AI does not discourage Nightmare if the player has any status condition](#fixed-ai-does-not-discourage-nightmare-if-the-player-has-any-status-condition)
   - [(FIXED) AI does not discourage Future Sight when it's already been used](#fixed-ai-does-not-discourage-future-sight-when-its-already-been-used)
   - [(FIXED) AI makes a false assumption about `CheckTypeMatchup`](#fixed-ai-makes-a-false-assumption-about-checktypematchup)
-  - [AI incorrectly checks if a Pokémon has at least a quarter of its max HP](#ai-incorrectly-checks-if-a-pok%C3%A9mon-has-at-least-a-quarter-of-its-max-HP)
+  - [(FIXED) AI incorrectly checks if a Pokémon has at least a quarter of its max HP](#fixed-ai-incorrectly-checks-if-a-pok%C3%A9mon-has-at-least-a-quarter-of-its-max-HP)
   - [(FIXED) AI use of Full Heal or Full Restore does not cure Nightmare status](#fixed-ai-use-of-full-heal-or-full-restore-does-not-cure-nightmare-status)
   - [(FIXED) AI use of Full Heal does not cure confusion status](#fixed-ai-use-of-full-heal-does-not-cure-confusion-status)
   - [(FIXED) AI use of Full Heal or Full Restore does not cure Attack or Speed drops from burn or paralysis](#fixed-ai-use-of-full-heal-or-full-restore-does-not-cure-attack-or-speed-drops-from-Burn-or-Paralysis)
@@ -1420,7 +1420,7 @@ There is an incorrect assumption about this function made in the AI related code
 ```
 
 
-### AI incorrectly checks if a Pokémon has at least a quarter of its max HP
+### (FIXED) AI incorrectly checks if a Pokémon has at least a quarter of its max HP
 
 When an enemy Pokémon has less than 256 HP, the switch AI should check whether it has at least a quarter left, but it instead checks whether its current HP is not divisible by 4.
 
