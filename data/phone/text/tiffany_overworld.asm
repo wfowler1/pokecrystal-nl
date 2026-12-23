@@ -33,7 +33,7 @@ TiffanyNumberDeclinedText:
 	line "Zoek me op als je" ; "Look for me if you"
 
 	para "wil praten over" ; "want to talk about"
-	line "CLEFEE."
+	line "CLEFEE." ; "CLEFAIRY."
 	done
 
 TiffanyPhoneFullText:

@@ -244,7 +244,7 @@ MortyText_FogBadgeSpeech:
 	line "naar je." ; "you."
 
 	para "En, #MON die" ; "Also, #MON that"
-	line "SURF kennen" ; "know SURF will be"
+	line "SURFEN kennen" ; "know SURF will be"
 
 	para "kunnen die aanval" ; "able to use that"
 	line "overal gebruiken." ; "move anytime."

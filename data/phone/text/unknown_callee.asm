@@ -7,7 +7,7 @@ UnknownGenericText:
 
 	para "@"
 	text_ram wStringBuffer4 ; MaxLength MaxPokemonNameLength
-	text ","
+	text "," ; ","
 	line "vooral." ; "especially."
 
 	para "Steeds als het een" ; "Every time it"

@@ -184,7 +184,7 @@ MagikarpLengthRaterText_TooShort:
 
 MagikarpLengthRaterText_NotMagikarp:
 	text "Wat? Dat is geen" ; "What? That's not a"
-	line "MAGIKARPER!"
+	line "MAGIKARPER!" ; "MAGIKARP!"
 	done
 
 MagikarpLengthRaterText_Refused:

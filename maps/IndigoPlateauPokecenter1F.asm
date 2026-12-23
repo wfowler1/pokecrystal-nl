@@ -233,12 +233,12 @@ PlateauRivalText1:
 	para "stampen je de" ; "are going to pound"
 	line "grond in." ; "you."
 
-	para "<PLAYER>!"
+	para "<PLAYER>!" ; "<PLAYER>!"
 	line "Ik daag je uit!" ; "I challenge you!"
 	done
 
 PlateauRivalWinText:
-	text "…"
+	text "…" ; "…"
 
 	para "OK--ik verloor…" ; "OK--I lost…"
 	done
@@ -256,7 +256,7 @@ PlateauRivalText2:
 	done
 
 PlateauRivalLoseText:
-	text "…"
+	text "…" ; "…"
 
 	para "Whew…" ; "Whew…"
 	line "Met mijn partners" ; "With my partners,"
@@ -297,7 +297,7 @@ TeleportGuyNoText:
 	done
 
 AbraText:
-	text "ABRA: Aabra…"
+	text "ABRA: Aabra…" ; "ABRA: Aabra…"
 	done
 
 IndigoPlateauPokecenter1F_MapEvents:

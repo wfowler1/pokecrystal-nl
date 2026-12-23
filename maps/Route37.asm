@@ -194,11 +194,11 @@ SunnyGivesGiftText2:
 SunnyGaveGiftText:
 	text "SUNNY: Dat ding…" ; "SUNNY: That thing…"
 
-	para "Um…"
+	para "Um…" ; "Um…"
 
 	para "… Wat was het nou…" ; "… What was it now…"
 
-	para "…"
+	para "…" ; "…"
 
 	para "Oh! Ik weet het" ; "Oh! I remember"
 	line "weer!" ; "now!"
@@ -217,8 +217,8 @@ SunnyGaveGiftText:
 SunnySundayText:
 	text "SUNNY: Mijn zussen" ; "SUNNY: My sisters"
 	line "en broers zijn" ; "and brothers are"
-	cont "MONICA, TUSCANY,"
-	cont "WESLEY, ARTHUR,"
+	cont "MONICA, TUSCANY," ; "MONICA, TUSCANY,"
+	cont "WESLEY, ARTHUR," ; "WESLEY, ARTHUR,"
 	cont "FRIEDA en SANTOS." ; "FRIEDA and SANTOS."
 
 	para "Ze zijn allemaal" ; "They're all older"
@@ -232,7 +232,7 @@ SunnyNotSundayText:
 	done
 
 Route37SignText:
-	text "ROUTE 37"
+	text "ROUTE 37" ; "ROUTE 37"
 	done
 
 Route37_MapEvents:

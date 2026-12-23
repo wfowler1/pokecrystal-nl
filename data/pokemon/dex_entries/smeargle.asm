@@ -8,4 +8,4 @@
 
 	page "is anders voor" ; "tail is predeter-"
 	next "iedere wilde" ; "mined for each"
-	next "SMEERGEL.@"
+	next "SMEERGEL.@" ; "SMEARGLE.@"

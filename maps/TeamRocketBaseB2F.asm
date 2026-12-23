@@ -665,7 +665,7 @@ RocketBaseLancePostBattleText:
 	done
 
 RocketBaseLancePowerOffText:
-	text "Sorry, <PLAY_G>."
+	text "Sorry, <PLAY_G>." ; "Sorry, <PLAY_G>."
 	line "Ik zag hoe goed" ; "I saw how well you"
 
 	para "je het deed, dus" ; "were doing, so I"
@@ -763,7 +763,7 @@ RocketBaseLanceWhirlpoolText:
 	done
 
 RocketBaseLanceMonMasterText:
-	text "<PLAY_G>…"
+	text "<PLAY_G>…" ; "<PLAY_G>…"
 
 	para "De reis om de" ; "The journey to be-"
 	line "#MON-MEESTER te" ; "coming the #MON"
@@ -775,7 +775,7 @@ RocketBaseLanceMonMasterText:
 	line "je verder blijven" ; "you keep going?"
 	cont "gaan?" ;
 
-	para "…"
+	para "…" ; "…"
 
 	para "Hm-hm. Nee," ; "I see. No, you're"
 	line "je hebt gelijk." ; "right."
@@ -806,7 +806,7 @@ LanceHealsText1:
 	done
 
 LanceHealsText2:
-	text "LANCE: <PLAY_G>,"
+	text "LANCE: <PLAY_G>," ; "LANCE: <PLAY_G>,"
 	line "laten we ons best" ; "let's give it our"
 	cont "doen voor onze" ; "best for #MON."
 	cont "#MON." ;
@@ -872,7 +872,7 @@ GruntM19SeenText:
 	done
 
 GruntM19BeatenText:
-	text "Grrrr…"
+	text "Grrrr…" ; "Grrrr…"
 	done
 
 GruntM19AfterBattleText:

@@ -121,7 +121,7 @@ GoldenrodDeptStoreRoofTwinText:
 	done
 
 GoldenrodDeptStoreRoofSuperNerdOhWowText:
-	text "Oh, wow!"
+	text "Oh, wow!" ; "Oh, wow!"
 	done
 
 GoldenrodDeptStoreRoofSuperNerdQuitBotheringMeText:

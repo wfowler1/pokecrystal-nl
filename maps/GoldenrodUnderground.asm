@@ -521,7 +521,7 @@ GoldenrodUndergroundTheDoorIsOpenText:
 	done
 
 GoldenrodUndergroundBasementKeyOpenedDoorText:
-	text "De KLDRSLEUTEL"; "The BASEMENT KEY"
+	text "De KELDERSLEUTEL"; "The BASEMENT KEY"
 	line "opent de deur."; "opened the door."
 	done
 

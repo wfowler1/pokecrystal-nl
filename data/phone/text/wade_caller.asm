@@ -79,7 +79,7 @@ WadeBugCatchingContestText:
 	line "NATIONAAL PARK." ; "today."
 
 	para "Ga jij erheen," ; "Are you going,"
-	line "<PLAY_G>?"
+	line "<PLAY_G>?" ; "<PLAY_G>?"
 
 	para "Ik zit nog te" ; "I'm trying to make"
 	line "twijfelen." ; "up my mind."
@@ -95,7 +95,7 @@ WadeFoundItemText:
 	para "Ik wacht op" ; "I'll be waiting on"
 	line "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "."
+	text "." ; "."
 	done
 
 WadeNoBerriesText:
@@ -115,7 +115,7 @@ WadeQuickBattleText:
 
 	para "@"
 	text_ram wStringBuffer5 ; MaxLength 15
-	text " is"
+	text " is" ; " is"
 	line "waar ik ben." ; "where I am."
 
 	para "Kom alsjeblieft zo" ; "Please get here as"
@@ -128,7 +128,7 @@ WadeComeQuickText:
 
 	para "@"
 	text_ram wStringBuffer5 ; MaxLength 15
-	text " is"
+	text " is" ; " is"
 	line "waar ik ben." ; "where I am."
 
 	para "Kom alsjeblieft zo" ; "Please get here as"

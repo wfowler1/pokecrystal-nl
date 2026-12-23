@@ -421,7 +421,7 @@ PsychicGilbertSeenText:
 	para "Laat me raden" ; "Let me guess what"
 	line "wat je denkt." ; "you're thinking."
 
-	para "Mmmmmmm…"
+	para "Mmmmmmm…" ; "Mmmmmmm…"
 
 	para "Ik heb het! Je" ; "I got it! You're"
 	line "bent bezig met" ; "on the #MON"

@@ -554,7 +554,7 @@ MonMailAction:
 	db 3 ; items
 	db "LEES@" ; "READ@"
 	db "NEEM@" ; "TAKE@"
-	db "SLUIT@" ; "QUIT@"
+	db "STOP@" ; "QUIT@"
 
 .MailLoseMessageText:
 	text_far _MailLoseMessageText

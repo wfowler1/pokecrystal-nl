@@ -81,7 +81,7 @@ Route24RocketAfterBattleText:
 	line "door mij, verstopt" ; "by me, hide it I"
 
 	para "ik in GYM van de" ; "did in GYM of the"
-	line "CERULEAN."
+	line "CERULEAN." ; "CERULEAN."
 
 	para "In water stopte" ; "Inside water put"
 	line "deed ik. Zoek" ; "it I did. Look for"
@@ -103,7 +103,7 @@ Route24RocketAfterBattleText:
 	done
 
 Route24RocketDisappearsText:
-	text "…"
+	text "…" ; "…"
 
 	para "Je zegt wat? TEAM" ; "You say what? TEAM"
 	line "ROCKET houdt voor" ; "ROCKET bye-bye a"

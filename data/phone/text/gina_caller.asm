@@ -41,7 +41,7 @@ GinaBattleRematchText:
 	para "Ik wacht op" ; "I'll be waiting on"
 	line "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "."
+	text "." ; "."
 
 	para "…Kun je volgende" ; "…Could you take it"
 	line "keer iets minder" ; "a little easier on"
@@ -77,7 +77,7 @@ GinaFoundItemText:
 
 	para "@"
 	text_ram wStringBuffer5 ; MaxLength 15
-	text " is"
+	text " is" ; " is"
 	line "waar ik ben." ; "where I am."
 	done
 
@@ -93,7 +93,7 @@ GinaHaventFoundAnythingYetText:
 	done
 
 GinaReminderText:
-	text "Oh, <PLAY_G>!"
+	text "Oh, <PLAY_G>!" ; "Oh, <PLAY_G>!"
 	line "Hoe snel kom je" ; "How soon can I"
 
 	para "hier naartoe voor" ; "expect to see you"
@@ -102,7 +102,7 @@ GinaReminderText:
 	para "Niet vergeten," ; "Don't forget,"
 	line "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "!"
+	text "!" ; "!"
 	done
 
 GinaComePickUpText:
@@ -115,5 +115,5 @@ GinaComePickUpText:
 	para "Kom snel naar" ; "Hurry over to"
 	line "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "!"
+	text "!" ; "!"
 	done

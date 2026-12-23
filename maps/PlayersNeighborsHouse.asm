@@ -72,13 +72,13 @@ PlayersNeighborText:
 	line "te worden." ; "ELM's assistant."
 
 	para "Ze is dol op" ; "She really loves"
-	line "#MON!"
+	line "#MON!" ; "#MON!"
 
 	para "Maar ja, ik ook!" ; "But then, so do I!"
 	done
 
 PlayerNeighborRadioText1:
-	text "PROF.OAK'S #MON"
+	text "PROF.OAK'S #MON" ; "PROF.OAK'S #MON"
 	line "PRAAT! Luister" ; "TALK! Please tune"
 	cont "later weer!" ; "in next time!"
 	done
@@ -93,7 +93,7 @@ PlayerNeighborRadioText3:
 	done
 
 PlayerNeighborRadioText4:
-	text "#MON!"
+	text "#MON!" ; "#MON!"
 	line "#MON-KANAAL…" ; "#MON CHANNEL…"
 	done
 

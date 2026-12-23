@@ -28,7 +28,7 @@ TiffanyDefeatedMonText:
 	para "Ik haat die nare" ; "I hate those nasty"
 	line "@"
 	text_ram wStringBuffer4 ; MaxLength MaxPokemonNameLength
-	text "!"
+	text "!" ; "!"
 	done
 
 TiffanyLostAMonText:
@@ -62,17 +62,17 @@ TiffanyBattleRematchText:
 	line "CLEFEE op" ; "with CLEFAIRY on"
 	cont "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "."
+	text "." ; "."
 	done
 
 TiffanyItsAwfulText:
 	text_ram wStringBuffer4 ; MaxLength MaxPokemonNameLength
-	text "!"
+	text "!" ; "!"
 
 	para "Wat erg. Mijn" ; "It's awful."
 	line "CLEFEE…" ; "My CLEFAIRY…"
 
-	para "Huh? <PLAY_G>?"
+	para "Huh? <PLAY_G>?" ; "Huh? <PLAY_G>?"
 
 	para "Oh, sorry! Ik had" ; "Oh, sorry! I was"
 	line "haast, en ik…" ; "in a hurry, and I…"
@@ -91,7 +91,7 @@ TiffanyFoundItemText:
 
 	; para "GOLDENROD WAREN-" ; "DEPT.STORE for my"
 	; line "HUIS voor mijn" ; "CLEFAIRY."
-	; cont "CLEFEE."
+	; cont "CLEFEE." ; "CLEFAIRY."
 	
 	text "Ik vond wat FEE-" ; "I found some FAIRY"
 	line "ENVEREN, maar" ; "FEATHERs, but"
@@ -102,7 +102,7 @@ TiffanyFoundItemText:
 	para "Haal maar op bij" ; "Come collect it on"
 	line "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "."
+	text "." ; "."
 	done
 
 TiffanyNoItemText:
@@ -123,7 +123,7 @@ TiffanyAsleepText:
 	para "Haast je naar" ; "Please hurry to"
 	line "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "!"
+	text "!" ; "!"
 	done
 
 TiffanyHurryText:
@@ -132,10 +132,10 @@ TiffanyHurryText:
 
 	para "Dit ziet er vast" ; "I'm sure this will"
 	line "goed uit bij jouw" ; "look good on your"
-	cont "CLEFEE."
+	cont "CLEFEE." ; "CLEFAIRY."
 
 	para "Haast je naar" ; "Please hurry to"
 	line "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "!"
+	text "!" ; "!"
 	done

@@ -100,12 +100,12 @@ PicnickerHopeAfterBattleText:
 	done
 
 PicnickerSharonSeenText:
-	text "Um…"
+	text "Um…" ; "Um…"
 	line "Ik…" ; "I…"
 	done
 
 PicnickerSharonBeatenText:
-	text "…"
+	text "…" ; "…"
 	done
 
 PicnickerSharonAfterBattleText:

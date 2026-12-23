@@ -49,7 +49,7 @@ ToddBattleRematchText:
 	para "Ik wacht wel op" ; "I'll be waiting on"
 	line "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "."
+	text "." ; "."
 	done
 
 ToddHangUpText:
@@ -99,7 +99,7 @@ ToddLookingForwardToBattleText:
 	para "Ik wacht op" ; "I'll be waiting on"
 	line "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "."
+	text "." ; "."
 	done
 
 ToddHaveYouGoneToDepartmentStoreText:

@@ -59,11 +59,11 @@ PokefanmCarterSeenText:
 	done
 
 PokefanmCarterBeatenText:
-	text "Awaaah!"
+	text "Awaaah!" ; "Awaaah!"
 	done
 
 PokefanmCarterAfterBattleText:
-	text "SCHILDNAT, VLAMAN-"
+	text "SCHILDNAT, VLAMAN-" ; "SQUIRTLE, CHARMAN-"
 	line "DER en KNOPSAURUS…" ; "DER and BULBASAUR…"
 
 	para "Ik denk dat het" ; "I think that's a"
@@ -85,7 +85,7 @@ BirdKeeperRoyBeatenText:
 
 BirdKeeperRoyAfterBattleText:
 	text "Je hebt #MON" ; "You have #MON"
-	line "die de VM VLIEG" ; "that know the HM"
+	line "die de VM VLIEGEN" ; "that know the HM"
 
 	para "kennen, toch?" ; "move FLY, don't"
 	line "Ik ben jaloers." ; "you? I envy you."

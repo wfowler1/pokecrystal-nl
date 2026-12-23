@@ -263,7 +263,7 @@ Route30_MikeysRattataAttacksMovement:
 Text_UseTackle:
 	text "Ga, RATTATA!" ; "Go, RATTATA!"
 
-	para "TACKLE!"
+	para "TACKLE!" ; "TACKLE!"
 	done
 
 Text_ThisIsABigBattle:
@@ -364,10 +364,10 @@ Route30CooltrainerFText:
 	done
 
 Route30SignText:
-	text "ROUTE 30"
+	text "ROUTE 30" ; "ROUTE 30"
 
-	para "VIOLET CITY -"
-	line "CHERRYGROVE CITY"
+	para "VIOLET CITY -" ; "VIOLET CITY -"
+	line "CHERRYGROVE CITY" ; "CHERRYGROVE CITY"
 	done
 
 MrPokemonsHouseDirectionsSignText:

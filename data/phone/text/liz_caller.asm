@@ -4,7 +4,7 @@ LizMonAlwaysWantsToNuzzleText:
 
 	para "Mijn @" ; "My @"
 	text_ram wStringBuffer4 ; MaxLength MaxPokemonNameLength
-	text " is"
+	text " is" ; " is"
 	line "zo aandoenlijk!" ; "so adorable!"
 
 	para "Het wil altijd met" ; "It always wants to"
@@ -33,7 +33,7 @@ LizLostAMonText:
 	line "adembenemende" ; "really gorgeous"
 	cont "@"
 	text_ram wStringBuffer4 ; MaxLength MaxPokemonNameLength
-	text "."
+	text "." ; "."
 
 	para "Maar ik was aan" ; "But I was on the"
 	line "het bellen, dus" ; "phone, so it got"
@@ -55,7 +55,7 @@ LizBattleRematchText:
 	para "Ik wacht op" ; "I'll be waiting on"
 	line "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "."
+	text "." ; "."
 
 	para "Laat me weten als" ; "Let me know when"
 	line "je er bent!" ; "you get here!"
@@ -74,7 +74,7 @@ LizWrongNumberText:
 
 LizHangUpText:
 	text "OK, ik bel je" ; "OK, I'll call you"
-	line "later!"
+	line "later!" ; "later!"
 	done
 
 LizRuinsOfAlphGossipText:
@@ -174,7 +174,7 @@ LizSalonGossipText:
 	text "Luister, luister!" ; "Listen, listen!"
 
 	para "Er is een #MON-" ; "There's a #MON"
-	line "SALON in GOLDENROD"
+	line "SALON in GOLDENROD" ; "SALON in GOLDENROD"
 
 	para "die wordt beheerd" ; "that's run by two"
 	line "door twee broers." ; "brothers."
@@ -201,7 +201,7 @@ LizSalonGossipText:
 LizWhitneyGossipText:
 	text "Luister, luister!" ; "Listen, listen!"
 
-	para "GOLDENROD GYM's"
+	para "GOLDENROD GYM's" ; "GOLDENROD GYM's"
 	line "WHITNEY begon pas" ; "WHITNEY began"
 
 	para "recent met" ; "battling only a"
@@ -242,7 +242,7 @@ LizBeautifulTrainerGossipText:
 	para "Ik zag een fraaie" ; "I saw a beautiful"
 	line "@"
 	text_ram wStringBuffer4 ; MaxLength MaxPokemonNameLength
-	text "!"
+	text "!" ; "!"
 
 	para "Kon ik maar een" ; "I wish I could"
 	line "mooie @" ; "become a beautiful"
@@ -265,7 +265,7 @@ LizFawningOverMonText:
 
 	para "Mijn @" ; "My @"
 	text_ram wStringBuffer4 ; MaxLength MaxPokemonNameLength
-	text "…"
+	text "…" ; "…"
 	line "het… zo mooi…" ; "it… so pretty…"
 
 	para "en… giechel… zo" ; "and… giggle… so"
@@ -304,5 +304,5 @@ LizReminderText:
 	para "Ik wacht op" ; "I'll be waiting on"
 	line "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "!"
+	text "!" ; "!"
 	done

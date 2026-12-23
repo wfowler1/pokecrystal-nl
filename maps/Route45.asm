@@ -384,7 +384,7 @@ HikerTimothySeenText:
 	line "er zijn." ; "there."
 
 	para "Waarom train ik" ; "Why do I train"
-	line "#MON?"
+	line "#MON?" ; "#MON?"
 
 	para "Gewoon, omdat ze" ; "Because they're"
 	line "er zijn!" ; "there!"
@@ -400,7 +400,7 @@ HikerTimothyAfterBattleText:
 	line "ooit overkwam was" ; "ever happen to me"
 
 	para "de ontdekking van" ; "was discovering"
-	line "#MON."
+	line "#MON." ; "#MON."
 	done
 
 HikerParryGivesIronText:
@@ -425,7 +425,7 @@ BlackbeltKenji3SeenText:
 	done
 
 BlackbeltKenji3BeatenText:
-	text "Waaaargh!"
+	text "Waaaargh!" ; "Waaaargh!"
 	done
 
 BlackbeltKenjiAfterBattleText:
@@ -527,7 +527,7 @@ CamperQuentinAfterBattleText:
 	done
 
 Route45SignText:
-	text "ROUTE 45"
+	text "ROUTE 45" ; "ROUTE 45"
 	line "BERGPAD NABIJ" ; "MOUNTAIN RD. AHEAD"
 	done
 

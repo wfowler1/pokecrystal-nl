@@ -388,10 +388,10 @@ DebugColor_InitScreen:
 	db "レア", DEBUGTEST_BLACK, DEBUGTEST_BLACK, "@" ; Rare (shiny)
 
 .NormalText:
-	db "ノーマル@" ; Normal
+	db "ノーマル@" ; "ノーマル@" Normal
 
 .SwitchText:
-	db DEBUGTEST_A, "きりかえ▶@" ; (A) Switches
+	db DEBUGTEST_A, "きりかえ▶@" ; "きりかえ▶@" (A) Switches
 
 DebugColor_LoadRGBMeter:
 	decoord 0, 11, wAttrmap
@@ -794,10 +794,10 @@ DebugColor_PrintTMHMMove:
 	ret
 
 .AbleText:
-	db "おぼえられる@" ; Learnable
+	db "おぼえられる@" ; "おぼえられる@" Learnable
 
 .NotAbleText:
-	db "おぼえられない@" ; Not learnable
+	db "おぼえられない@" ; "おぼえられない@" Not learnable
 
 .GetNumberedTMHM:
 	cp NUM_TMS
@@ -1058,9 +1058,9 @@ DebugColor_PlaceCursor:
 	ret
 
 DebugColor_AreYouFinishedString:
-	db   "おわりますか？"                        ; Are you finished?
-	next "はい．．．", DEBUGTEST_A ; YES...(A)
-	next "いいえ．．", DEBUGTEST_B     ; NO..(B)
+	db   "おわりますか？" ; "おわりますか？" Are you finished?
+	next "はい．．．", DEBUGTEST_A ; "はい．．．" YES...(A)
+	next "いいえ．．", DEBUGTEST_B ; "いいえ．．" NO..(B)
 	db   "@"
 
 DebugColor_UpArrowGFX:

@@ -297,7 +297,7 @@ MoveDeletersHouseSignText:
 	done
 
 DragonDensSignText:
-	text "DRAKENGROT" ; "DRAGON'S DEN"
+	text "DRAKENNEST" ; "DRAGON'S DEN"
 	line "NABIJ" ; "AHEAD"
 	done
 

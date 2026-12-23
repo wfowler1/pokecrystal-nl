@@ -375,7 +375,7 @@ NationalParkTeacher2Text:
 	done
 
 NationalParkPersianText:
-	text "PERZ: Fufushaa!"
+	text "PERZ: Fufushaa!" ; "PERSIAN: Fufushaa!"
 	done
 
 NationalParkGameboyKidText:
@@ -478,7 +478,7 @@ LassKriseSeenText:
 	done
 
 LassKriseBeatenText:
-	text "…Hmmm…"
+	text "…Hmmm…" ; "…Hmmm…"
 	done
 
 LassKriseAfterBattleText:

@@ -58,11 +58,11 @@ VermilionPokecenter1FFishingGuruText_FoughtSnorlax:
 	done
 
 VermilionPokecenter1FSailorText:
-	text "Op het SNELLE" ; "The FAST SHIP is a"
-	line "SCHIP kun je" ; "great place to"
+	text "Op het SNELSCHIP" ; "The FAST SHIP is a"
+	line "kun je trainers" ; "great place to"
 
-	para "trainers ontmoeten" ; "meet and battle"
-	line "en bevechten." ; "trainers."
+	para "ontmoeten en" ; "meet and battle"
+	line "bevechten." ; "trainers."
 	done
 
 VermilionPokecenter1FBugCatcherText:

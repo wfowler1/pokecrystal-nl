@@ -15,7 +15,7 @@ RalphDefeatedMonText:
 	text "Ik versloeg een" ; "I just beat a wild"
 	line "@"
 	text_ram wStringBuffer4 ; MaxLength MaxPokemonNameLength
-	text "."
+	text "." ; "."
 
 	para "Ik vertelde het" ; "I told my kid, but"
 	line "aan mijn kind," ; "he scoffed that he"
@@ -58,7 +58,7 @@ RalphBattleRematchText:
 
 	para "@"
 	text_ram wStringBuffer5 ; MaxLength 15
-	text " is"
+	text " is" ; " is"
 	line "de plek!" ; "the spot!"
 	done
 
@@ -81,7 +81,7 @@ RalphItemText:
 	para "nabij" ; "over here on"
 	line "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "!"
+	text "!" ; "!"
 
 	para "Aiyee! Auw!" ; "Aiyee! Ouch!"
 	line "Een prikte me!" ; "One jabbed me!"
@@ -114,7 +114,7 @@ RalphReminderText:
 	para "komt opdagen op" ; "you to show up on"
 	line "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "."
+	text "." ; "."
 
 	para "Laat ouderen nooit" ; "You shouldn't make"
 	line "op je wachten!" ; "your elders wait!"

@@ -550,7 +550,7 @@ KurtsHouseKurtDontBotherMeText:
 	done
 
 KurtsHouseKurtJustFinishedYourBallText:
-	text "KURT: Ah, <PLAYER>!"
+	text "KURT: Ah, <PLAYER>!" ; "KURT: Ah, <PLAYER>!"
 	line "Ik was net klaar" ; "I just finished"
 	cont "met je BAL. Hier!" ; "your BALL. Here!"
 	done
@@ -598,7 +598,7 @@ KurtsHouseKurtAhHaISeeText:
 	done
 
 KurtsHouseKurtThisBallStartedToShakeText:
-	text "<PLAYER>!"
+	text "<PLAYER>!" ; "<PLAYER>!"
 
 	para "Deze BAL begon te" ; "This BALL started"
 	line "schudden toen ik" ; "to shake while I"
@@ -663,13 +663,13 @@ KurtsGranddaughterGSBallText:
 	done
 
 KurtsHouseSlowpokeText:
-	text "LANGSAAM: …"
+	text "LANGSAAM: …" ; "SLOWPOKE: …"
 	line "Gaap?" ; "Yawn?"
 	done
 
 KurtsHouseOakPhotoText:
 	text "…Een jonge PROF." ; "…A young PROF."
-	line "OAK?"
+	line "OAK?" ; "OAK?"
 	done
 
 KurtsHouseCelebiStatueText:

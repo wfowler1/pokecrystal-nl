@@ -457,7 +457,7 @@ OfficerDirkPrettyToughText:
 	done
 
 Route35SignText:
-	text "ROUTE 35"
+	text "ROUTE 35" ; "ROUTE 35"
 	done
 
 Route35_MapEvents:

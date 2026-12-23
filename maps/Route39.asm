@@ -181,7 +181,7 @@ Route39HiddenNugget:
 	hiddenitem NUGGET, EVENT_ROUTE_39_HIDDEN_NUGGET
 
 Route39MiltankText:
-	text "MELTANK: Mooo!"
+	text "MELTANK: Mooo!" ; "MILTANK: Mooo!"
 	done
 
 SailorEugeneSeenText:
@@ -193,7 +193,7 @@ SailorEugeneSeenText:
 	done
 
 SailorEugeneBeatenText:
-	text "Awaaargh!"
+	text "Awaaargh!" ; "Awaaargh!"
 	done
 
 SailorEugeneAfterBattleText:
@@ -314,10 +314,10 @@ PokefanfJaimeAfterBattleText:
 	done
 
 Route39SignText:
-	text "ROUTE 39"
+	text "ROUTE 39" ; "ROUTE 39"
 
-	para "OLIVINE CITY -"
-	line "ECRUTEAK CITY"
+	para "OLIVINE CITY -" ; "OLIVINE CITY -"
+	line "ECRUTEAK CITY" ; "ECRUTEAK CITY"
 	done
 
 MoomooFarmSignText:

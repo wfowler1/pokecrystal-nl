@@ -201,7 +201,7 @@ WhitneyBeforeText:
 WhitneyShouldntBeSoSeriousText:
 	text "Snik…" ; "Sob…"
 
-	para "…Waaaaaaah!"
+	para "…Waaaaaaah!" ; "…Waaaaaaah!"
 	line "Je bent gemeen!" ; "You're mean!"
 
 	para "Je moet niet zo" ; "You shouldn't be"
@@ -210,9 +210,9 @@ WhitneyShouldntBeSoSeriousText:
 	done
 
 WhitneyYouMeanieText:
-	text "Waaaaah!"
+	text "Waaaaah!" ; "Waaaaah!"
 
-	para "Waaaaah!"
+	para "Waaaaah!" ; "Waaaaah!"
 
 	para "…Snotter, hik…" ; "…Snivel, hic…"
 	line "…Jij gemenerd!" ; "…You meanie!"

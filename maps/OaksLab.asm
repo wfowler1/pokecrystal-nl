@@ -78,7 +78,7 @@ OaksLabPC:
 	jumptext OaksLabPCText
 
 OakWelcomeKantoText:
-	text "OAK: Ah, <PLAY_G>!"
+	text "OAK: Ah, <PLAY_G>!" ; "OAK: Ah, <PLAY_G>!"
 	line "Goed dat je" ; "It's good of you"
 
 	para "helemaal naar" ; "to come all this"
@@ -184,7 +184,7 @@ OakYesKantoBadgesText:
 	line "geven." ; "for you."
 
 	para "Doe je best," ; "Keep trying hard,"
-	line "<PLAY_G>!"
+	line "<PLAY_G>!" ; "<PLAY_G>!"
 	done
 
 OaksAssistant1Text:
@@ -238,7 +238,7 @@ OaksLabPCText:
 	text "Er is een e-mail-" ; "There's an e-mail"
 	line "bericht op de PC." ; "message on the PC."
 
-	para "…"
+	para "…" ; "…"
 
 	para "PROF.OAK, hoe" ; "PROF.OAK, how is"
 	line "gaat het met je" ; "your research"
@@ -256,8 +256,8 @@ OaksLabPCText:
 	para "Het verheugt me" ; "I'm delighted to"
 	line "dat te horen." ; "hear that."
 
-	para "ELM in NEW BARK"
-	line "TOWN 8-)"
+	para "ELM in NEW BARK" ; "ELM in NEW BARK"
+	line "TOWN 8-)" ; "TOWN 8-)"
 	done
 
 OaksLab_MapEvents:

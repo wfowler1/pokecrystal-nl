@@ -464,7 +464,7 @@ DragonShrinePassedTestText:
 	done
 
 DragonShrineMustIInformLanceText:
-	text "CLAIR!"
+	text "CLAIR!" ; "CLAIR!"
 
 	para "Dit kind is" ; "This child is"
 	line "onberispelijk," ; "impeccable, in"
@@ -480,7 +480,7 @@ DragonShrineMustIInformLanceText:
 	done
 
 DragonShrineElderScoldsClairText:
-	text "CLAIR…"
+	text "CLAIR…" ; "CLAIR…"
 
 	para "Reflecteer op wat" ; "Reflect upon what"
 	line "bij jou ontbreekt" ; "it is that you"
@@ -513,7 +513,7 @@ DragonShrineTakeThisDratiniText:
 
 DragonShrinePlayerReceivedDratiniText:
 	text "<PLAYER> ontving" ; "<PLAYER> received"
-	line "DRAKIE!"
+	line "DRAKIE!" ; "DRATINI!"
 	done
 
 DragonShrinePartyFullText:
@@ -602,7 +602,7 @@ DragonShrineClairYouPassedText:
 
 	para "Je faalde, toch?" ; "You did fail?"
 
-	para "<……><……><……><……><……><……>"
+	para "<……><……><……><……><……><……>" ; "<……><……><……><……><……><……>"
 
 	para "…Wat? Je slaagde?" ; "…What? You passed?"
 	done
@@ -653,7 +653,7 @@ DragonShrineRisingBadgeExplanationText:
 	done
 
 DragonShrineSpeechlessText:
-	text "<……><……><……><……><……><……>"
+	text "<……><……><……><……><……><……>" ; "<……><……><……><……><……><……>"
 	done
 
 DragonShrine_MapEvents:

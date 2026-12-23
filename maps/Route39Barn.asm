@@ -134,11 +134,11 @@ Route39BarnTwinMoomooIsSickText:
 
 Route39BarnTwinWereFeedingMoomooText:
 	text "We voeren" ; "We're feeding"
-	line "MOOMOO!"
+	line "MOOMOO!" ; "MOOMOO!"
 	done
 
 MoomooWeakMooText:
-	text "MELTANK: …Moo…"
+	text "MELTANK: …Moo…" ; "MILTANK: …Moo…"
 	done
 
 Route39BarnItsCryIsWeakText:
@@ -146,12 +146,12 @@ Route39BarnItsCryIsWeakText:
 	done
 
 MoomooHappyMooText:
-	text "MELTANK: Mooo!"
+	text "MELTANK: Mooo!" ; "MILTANK: Mooo!"
 	done
 
 Route39BarnAskGiveBerryText:
 	text "Geef een BES aan" ; "Give a BERRY to"
-	line "MELTANK?"
+	line "MELTANK?" ; "MILTANK?"
 	done
 
 Route39BarnGaveBerryText:

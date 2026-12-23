@@ -77,7 +77,7 @@ _LinkAskTradeForText::
 	text_start
 	line "voor @" ; "for @"
 	text_ram wStringBuffer1 ; MaxLength MaxPokemonNameLength
-	text "?"
+	text "?" ; "?"
 	done
 
 _MobileBattleMustPickThreeMonText::
@@ -126,7 +126,7 @@ _WouldYouLikeToMobileBattleText::
 	text "De resterende tijd" ; "Today's remaining"
 	line "vandaag is @" ; "time is @"
 	text_decimal wStringBuffer2, 1, 2
-	text " min."
+	text " min." ; " min."
 
 	para "Wil je gaan" ; "Would you like to"
 	line "vechten?" ; "battle?"
@@ -182,7 +182,7 @@ _MobileBattleRemainingTimeText::
 	text "Resterende tijd" ; "Today's remaining"
 	line "vandaag is @" ; "time is @"
 	text_decimal wStringBuffer2, 1, 2
-	text " min."
+	text " min." ; " min."
 	done
 
 _WouldYouLikeToSaveTheGameText::
@@ -259,17 +259,17 @@ _ReceivedItemText::
 	text "<PLAYER> ontving" ; "<PLAYER> received"
 	line "@"
 	text_ram wStringBuffer4 ; MaxLength MaxItemNameLength
-	text "."
+	text "." ; "."
 	done
 
 _PutItemInPocketText::
 	text "<PLAYER> stopte" ; "<PLAYER> put the"
 	line "@"
 	text_ram wStringBuffer1 ; MaxLength MaxItemNameLength
-	text " in"
+	text " in" ; " in"
 	cont "de @" ; "the @"
 	text_ram wStringBuffer3 ; MaxLength MaxBagPocketNameLength
-	text "."
+	text "." ; "."
 	prompt
 
 _PocketIsFullText::
@@ -303,24 +303,24 @@ _SeerNameLocationText::
 	cont "zag:"
 	cont "@"
 	text_ram wSeerCaughtLocation
-	text "!"
+	text "!" ; "!"
 	prompt
 
 _SeerTimeLevelText::
 	text "De tijd was" ; "The time was"
 	line "@"
 	text_ram wSeerTimeOfDay
-	text "!"
+	text "!" ; "!"
 
 	para "Het level was @" ; "Its level was @"
 	text_ram wSeerCaughtLevelString
-	text "!"
+	text "!" ; "!"
 
 	para "Ik ben goed he?" ; "Am I good or what?"
 	prompt
 
 _SeerTradeText::
-	text "Hm… @"
+	text "Hm… @" ; "Hm… @"
 	text_ram wSeerNickname
 	text_start
 	line "kwam van @" ; "came from @"
@@ -354,7 +354,7 @@ _SeerNoLocationText::
 	cont "maar het was" ; "was at level @"
 	cont "level @"
 	text_ram wSeerCaughtLevelString
-	text "."
+	text "." ; "."
 
 	para "Ik ben goed he?" ; "Am I good or what?"
 	prompt
@@ -437,7 +437,7 @@ _SeerImpressedText::
 	line "was @" ; "mighty as this"
 	; cont "@"
 	text_ram wSeerNickname
-	text "."
+	text "." ; "."
 
 	para "Iedereen zou" ; "I'm sure that"
 	line "@" ; "seeing @"
@@ -462,11 +462,11 @@ _EvolvedIntoText::
 	para "evolueerde in" ; "evolved into"
 	line "@"
 	text_ram wStringBuffer1 ; MaxLength MaxPokemonNameLength
-	text "!"
+	text "!" ; "!"
 	done
 
 _StoppedEvolvingText::
-	text "Huh? @"
+	text "Huh? @" ; "Huh? @"
 	text_ram wStringBuffer2 ; MaxLength MaxPokemonNameLength
 	text_start
 	line "stopte de" ; "stopped evolving!"
@@ -491,7 +491,7 @@ _MartFinalPriceText::
 	text_start ; text "(S)"
 	line "is dan ¥@" ; "will be ¥@"
 	text_decimal hMoneyTemp, 3, 6
-	text "."
+	text "." ; "."
 	done
 
 _HerbShopLadyIntroText::
@@ -506,7 +506,7 @@ _HerbShopLadyIntroText::
 	para "Je #MON vindt" ; "Your #MON may"
 	line "ze wellicht vies." ; "not like them."
 
-	para "Hehehehe…"
+	para "Hehehehe…" ; "Hehehehe…"
 	done
 
 _HerbalLadyHowManyText::
@@ -520,12 +520,12 @@ _HerbalLadyFinalPriceText::
 	text_start ; text "(S)"
 	line "is dan ¥@" ; "will be ¥@"
 	text_decimal hMoneyTemp, 3, 6
-	text "."
+	text "." ; "."
 	done
 
 _HerbalLadyThanksText::
 	text "Dankje, schat." ; "Thank you, dear."
-	line "Hehehehe…"
+	line "Hehehehe…" ; "Hehehehe…"
 	done
 
 _HerbalLadyPackFullText::
@@ -540,7 +540,7 @@ _HerbalLadyNoMoneyText::
 
 _HerbalLadyComeAgainText::
 	text "Tot snel, schat." ; "Come again, dear."
-	line "Hehehehe…"
+	line "Hehehehe…" ; "Hehehehe…"
 	done
 
 _BargainShopIntroText::
@@ -557,7 +557,7 @@ _BargainShopIntroText::
 _BargainShopFinalPriceText::
 	text_ram wStringBuffer2 ; MaxLength MaxItemNameLength
 	text " kost" ; " costs"
-	line "¥@"
+	line "¥@" ; "¥@"
 	text_decimal hMoneyTemp, 3, 6
 	text ". Wil je" ; ". Want it?"
 	cont "het?"
@@ -604,7 +604,7 @@ _PharmacyFinalPriceText::
 	text_start ; text "(S)"
 	line "kost je ¥@" ; "will cost ¥@"
 	text_decimal hMoneyTemp, 3, 6
-	text "."
+	text "." ; "."
 	done
 
 _PharmacyThanksText::
@@ -637,7 +637,7 @@ _MartSellHowManyText::
 
 _MartSellPriceText::
 	text "Ik kan je" ; "I can pay you"
-	line "¥@"
+	line "¥@" ; "¥@"
 	text_decimal hMoneyTemp, 3, 6
 	text " betalen." ; "."
 
@@ -693,7 +693,7 @@ _SlotsBetHowManyCoinsText::
 	done
 
 _SlotsStartText::
-	text "Start!"
+	text "Start!" ; "Start!"
 	done
 
 _SlotsNotEnoughCoinsText::
@@ -712,7 +712,7 @@ _SlotsPlayAgainText::
 
 _SlotsLinedUpText::
 	text "op een rij!" ; "lined up!"
-	line "Won @"
+	line "Won @" ; "Won @"
 	text_ram wStringBuffer2 ; MaxLength 3
 	text " munten!" ; " coins!"
 	done
@@ -737,10 +737,10 @@ _MobileStadiumSuccessText::
 	line "voltooid." ; "complete."
 
 	para "Veel plezier met" ; "We hope you enjoy"
-	line "MOBILE STADIUM"
+	line "MOBILE STADIUM" ; "MOBILE STADIUM"
 
 	para "gevechten in" ; "battles in the N64"
-	line "#MON STADIUM 2."
+	line "#MON STADIUM 2." ; "#MON STADIUM 2."
 
 	para ""
 	done
@@ -766,13 +766,13 @@ _MobilePickThreeMonForBattleText::
 
 _MobileUseTheseThreeMonText::
 	text_ram wMobileParticipant1Nickname
-	text ","
+	text "," ; ","
 	line "@"
 	text_ram wMobileParticipant2Nickname
 	text " en" ; " and"
 	cont "@"
 	text_ram wMobileParticipant3Nickname
-	text "."
+	text "." ; "."
 
 	para "Gebruik deze drie?" ; "Use these three?"
 	done
@@ -894,7 +894,7 @@ _PhoneClickText::
 	done
 
 _PhoneEllipseText::
-	text "<……>"
+	text "<……>" ; "<……>"
 	done
 
 _PhoneOutOfAreaText::
@@ -912,7 +912,7 @@ _PhoneThankYouText::
 	done
 
 _SpaceSpaceColonText:: ; unreferenced
-	text "  :"
+	text "  :" ; "  :"
 	done
 
 _PasswordAskResetText::
@@ -937,7 +937,7 @@ _PasswordAskEnterText::
 
 _ClearAllSaveDataText::
 	text "Wis alle opslag-" ; "Clear all save"
-	line "data?"
+	line "data?" ; "data?"
 	done
 
 _LearnedMoveText::
@@ -945,7 +945,7 @@ _LearnedMoveText::
 	text " leerde" ; " learned"
 	line "@"
 	text_ram wStringBuffer2 ; MaxLength MaxMoveNameLength
-	text "!@"
+	text "!@" ; "!@"
 	sound_dex_fanfare_50_79
 	text_promptbutton
 	text_end
@@ -961,7 +961,7 @@ _StopLearningMoveText::
 	text "Stop met leren van" ; "Stop learning"
 	line "@"
 	text_ram wStringBuffer2 ; MaxLength MaxMoveNameLength
-	text "?"
+	text "?" ; "?"
 	done
 
 _DidNotLearnMoveText::
@@ -970,7 +970,7 @@ _DidNotLearnMoveText::
 	line "leerde niet" ; "did not learn"
 	cont "@"
 	text_ram wStringBuffer2 ; MaxLength MaxMoveNameLength
-	text "."
+	text "." ; "."
 	prompt
 
 _AskForgetMoveText::
@@ -992,7 +992,7 @@ _AskForgetMoveText::
 	line "aanval voor" ; "move to make room"
 	cont "@" ; "for @"
 	text_ram wStringBuffer2 ; MaxLength MaxMoveNameLength
-	text "?"
+	text "?" ; "?"
 	done
 
 Text_MoveForgetCount::
@@ -1012,7 +1012,7 @@ _MoveForgotText::
 	text " vergat" ; " forgot"
 	line "@"
 	text_ram wStringBuffer1 ; MaxLength MaxMoveNameLength
-	text "."
+	text "." ; "."
 
 	para "En…" ; "And…"
 	prompt
@@ -1064,7 +1064,7 @@ _GearTodayText::
 	text_end ; unreferenced
 
 _GearEllipseText::
-	text "<……>"
+	text "<……>" ; "<……>"
 	done
 
 _GearOutOfServiceText::
@@ -1094,7 +1094,7 @@ _BuenaAskWhichPrizeText::
 
 _BuenaIsThatRightText::
 	text_ram wStringBuffer1 ; MaxLength MaxItemNameLength
-	text "?"
+	text "?" ; "?"
 	line "Is dat hem?" ; "Is that right?"
 	done
 
@@ -1165,7 +1165,7 @@ _OnlyThreeMonMayBeEnteredText::
 _TheMonMustAllBeDifferentKindsText::
 	text "De @" ; "The @"
 	text_ram wStringBuffer2 ; MaxLength 1
-	text " #MON"
+	text " #MON" ; " #MON"
 	line "moeten elk andere" ; "must all be"
 	cont "types hebben." ; "different kinds."
 
@@ -1175,7 +1175,7 @@ _TheMonMustAllBeDifferentKindsText::
 _TheMonMustNotHoldTheSameItemsText::
 	text "De @" ; "The @"
 	text_ram wStringBuffer2 ; MaxLength 1
-	text " #MON"
+	text " #MON" ; " #MON"
 	line "mogen geen iden-" ; "must not hold the"
 	cont "tieke voorwerpen." ; "same items."
 
@@ -1199,7 +1199,7 @@ _YouCantTakeAnEggText::
 
 ;_BallMissedText::
 ;	text "Je miste de" ; "You missed the"
-;	line "#MON!"
+;	line "#MON!" ; "#MON!"
 ;	prompt
 
 _BallBrokeFreeText::
@@ -1213,7 +1213,7 @@ _BallAppearedCaughtText::
 	prompt
 
 _BallAlmostHadItText::
-	text "Aargh!"
+	text "Aargh!" ; "Aargh!"
 	line "Bijna gelukt!" ; "Almost had it!"
 	prompt
 
@@ -1246,7 +1246,7 @@ _BallSentToPCText::
 
 _NewDexDataText::
 	text_ram wEnemyMonNickname
-	text "'s data"
+	text "'s data" ; "'s data"
 	line "werd toegevoegd" ; "was newly added to"
 	cont "aan de #DEX.@" ; "the #DEX.@"
 	sound_slot_machine_start
@@ -1259,12 +1259,12 @@ _AskGiveNicknameText::
 	text "Geef een naam aan" ; "Give a nickname to"
 	line "@"
 	text_ram wStringBuffer1 ; MaxLength MaxPokemonNameLength
-	text "?"
+	text "?" ; "?"
 	done
 
 _ItemStatRoseText::
 	text_ram wStringBuffer1 ; MaxLength MaxPokemonNameLength
-	text "'s"
+	text "'s" ; "'s"
 	line "@"
 	text_ram wStringBuffer2 ; MaxLength MaxStatNameLength
 	text " steeg." ; " rose."
@@ -1365,7 +1365,7 @@ _ItemCantUseOnEggText::
 	prompt
 
 _ItemOakWarningText::
-	text "OAK: <PLAYER>!"
+	text "OAK: <PLAYER>!" ; "OAK: <PLAYER>!"
 	line "Dit is niet het" ; "This isn't the"
 	cont "moment daarvoor!" ; "time to use that!"
 	prompt
@@ -1411,14 +1411,14 @@ _ItemUsedText::
 	text "<PLAYER> gebruikte@" ; "<PLAYER> used the@"
 	text_low
 	text_ram wStringBuffer2 ; MaxLength MaxItemNameLength
-	text "."
+	text "." ; "."
 	done
 
 ;_ItemGotOnText::
 ;	text "<PLAYER> ging op de@" ; "<PLAYER> got on the@"
 ;	text_low
 ;	text_ram wStringBuffer2 ; MaxLength MaxItemNameLength
-;	text "."
+;	text "." ; "."
 ;	prompt
 
 ;_ItemGotOffText::
@@ -1426,7 +1426,7 @@ _ItemUsedText::
 ;	text_low
 ;	text "de @" ; "the @"
 ;	text_ram wStringBuffer2 ; MaxLength MaxItemNameLength
-;	text "."
+;	text "." ; "."
 ;	prompt
 
 _KnowsMoveText::
@@ -1434,7 +1434,7 @@ _KnowsMoveText::
 	text " kent" ; " knows"
 	line "@"
 	text_ram wStringBuffer2 ; MaxLength MaxMoveNameLength
-	text "."
+	text "." ; "."
 	prompt
 
 _MoveKnowsOneText::
@@ -1491,7 +1491,7 @@ _DSTIsThatOKText::
 	done
 
 _TimeAskOkayText::
-	text ","
+	text "," ; ","
 	line "is dat OK?" ; "is that OK?"
 	done
 

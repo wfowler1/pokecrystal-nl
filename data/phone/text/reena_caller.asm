@@ -4,12 +4,12 @@ ReenaMonsIsAPerfectMatchText:
 	para "Herinner je mijn" ; "Do you recall my"
 	line "@"
 	text_ram wStringBuffer4 ; MaxLength MaxPokemonNameLength
-	text "?"
+	text "?" ; "?"
 
 	para "Ja, precies. Die" ; "Yes, exactly. That"
 	line "lieve @" ; "lovely @"
 	text_ram wStringBuffer4 ; MaxLength MaxPokemonNameLength
-	text "."
+	text "." ; "."
 
 	para "Vind je het ook" ; "Wouldn't you agree"
 	line "niet een perfecte" ; "it's a perfect"
@@ -43,7 +43,7 @@ ReenaLostAMonText:
 
 	para "@"
 	text_ram wStringBuffer4 ; MaxLength MaxPokemonNameLength
-	text "…"
+	text "…" ; "…"
 	line "Oh! Laat maar!" ; "Oh! Never mind!"
 	done
 
@@ -54,7 +54,7 @@ ReenaBattleRematchText:
 	para "De locatie wordt" ; "The place shall be"
 	line "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "!"
+	text "!" ; "!"
 
 	para "Laat me niet" ; "Don't make me"
 	line "wachten! Begrepen?" ; "wait! Got it?"
@@ -83,7 +83,7 @@ ReenaHurryText:
 
 	para "@"
 	text_ram wStringBuffer5 ; MaxLength MaxLandmarkLength
-	text "!"
+	text "!" ; "!"
 	line "Probeer niet te" ; "Don't try to run!"
 	cont "vluchten!"
 	done

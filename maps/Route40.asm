@@ -198,7 +198,7 @@ SwimmermRandallAfterBattleText:
 
 SwimmerfElaineSeenText:
 	text "Ga je naar" ; "Are you going to"
-	line "CIANWOOD?"
+	line "CIANWOOD?" ; "CIANWOOD?"
 
 	para "Wat dacht je van" ; "How about a quick"
 	line "eerst vechten?" ; "battle first?"
@@ -330,10 +330,10 @@ MonicaNotMondayText:
 	done
 
 Route40SignText:
-	text "ROUTE 40"
+	text "ROUTE 40" ; "ROUTE 40"
 
-	para "CIANWOOD CITY -"
-	line "OLIVINE CITY"
+	para "CIANWOOD CITY -" ; "CIANWOOD CITY -"
+	line "OLIVINE CITY" ; "OLIVINE CITY"
 	done
 
 Route40_MapEvents:

@@ -2,9 +2,9 @@ TiffanyAnswerPhoneText:
 	text "Ja? Met" ; "Yes? This is"
 	line "@"
 	text_ram wStringBuffer3 ; MaxLength 7
-	text "."
+	text "." ; "."
 
-	para "Oh, <PLAY_G>."
+	para "Oh, <PLAY_G>." ; "Oh, <PLAY_G>."
 	line "Goedemorgen." ; "Good morning."
 	done
 
@@ -12,9 +12,9 @@ TiffanyAnswerPhoneDayText:
 	text "Ja? Met" ; "Yes? This is"
 	line "@"
 	text_ram wStringBuffer3 ; MaxLength 7
-	text "."
+	text "." ; "."
 
-	para "Oh, <PLAY_G>."
+	para "Oh, <PLAY_G>." ; "Oh, <PLAY_G>."
 	line "Hallo." ; "Hello."
 	done
 
@@ -22,7 +22,7 @@ TiffanyAnswerPhoneNiteText:
 	text "Ja? Met" ; "Yes? This is"
 	line "@"
 	text_ram wStringBuffer3 ; MaxLength 7
-	text "."
+	text "." ; "."
 
 	para "Oh, <PLAY_G>," ; "Oh, <PLAY_G>, good"
 	line "goedenavond." ; "evening."
@@ -32,9 +32,9 @@ TiffanyGreetText:
 	text "Is dit <PLAY_G>?" ; "Is this <PLAY_G>?"
 
 	para "Goedemorgen. Dit" ; "Good morning. This"
-	line "is @"
+	line "is @" ; "is @"
 	text_ram wStringBuffer3 ; MaxLength 7
-	text "."
+	text "." ; "."
 	done
 
 TiffanyGreetDayText:
@@ -42,16 +42,16 @@ TiffanyGreetDayText:
 
 	para "Hoi, met @" ; "Hi, it's @"
 	text_ram wStringBuffer3 ; MaxLength 7
-	text "."
+	text "." ; "."
 	done
 
 TiffanyGreetNiteText:
 	text "Is dit <PLAY_G>?" ; "Is this <PLAY_G>?"
 
 	para "Goedenavond. Dit" ; "Good evening. This"
-	line "is @"
+	line "is @" ; "is @"
 	text_ram wStringBuffer3 ; MaxLength 7
-	text "."
+	text "." ; "."
 	done
 
 TiffanyGenericText:
@@ -67,7 +67,7 @@ TiffanyGenericText:
 
 	para "Mijn @" ; "My @"
 	text_ram wStringBuffer4 ; MaxLength MaxPokemonNameLength
-	text " is"
+	text " is" ; " is"
 	line "lief en levendig," ; "cute and lively"
 
 	para "juist omdat we" ; "precisely because"

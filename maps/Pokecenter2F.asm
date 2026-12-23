@@ -910,7 +910,7 @@ Text_PleaseEnter: ; unreferenced
 	prompt
 
 Text_RejectNewMon:
-	text "Sorry--@"
+	text "Sorry--@" ; "Sorry--@"
 	text_ram wStringBuffer1 ; MaxLength MaxPokemonNameLength
 	text_start
 	line "mag niet mee." ; "can't be taken."
@@ -923,7 +923,7 @@ Text_RejectMonWithNewMove:
 	text " mee met" ; " with a"
 	cont "@"
 	text_ram wStringBuffer2 ; MaxLength MaxItemNameLength
-	text "."
+	text "." ; "."
 	prompt
 
 Text_RejectMonWithMail:

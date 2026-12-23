@@ -30,7 +30,7 @@ BlackthornDragonSpeechHouseGrannyText:
 
 	para "draken commanderen" ; "command dragons"
 	line "woont hier in" ; "live right here in"
-	cont "BLACKTHORN."
+	cont "BLACKTHORN." ; "BLACKTHORN."
 
 	para "Hierdoor zijn er" ; "As a result, there"
 	line "veel legenden over" ; "are many legends"
@@ -40,7 +40,7 @@ BlackthornDragonSpeechHouseGrannyText:
 	done
 
 BlackthornDragonSpeechHouseDratiniText:
-	text "DRAKIE: Draa!"
+	text "DRAKIE: Draa!" ; "DRATINI: Draa!"
 	done
 
 BlackthornDragonSpeechHouse_MapEvents:
