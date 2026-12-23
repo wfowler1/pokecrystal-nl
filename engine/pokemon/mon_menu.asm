@@ -1381,7 +1381,7 @@ String_MoveAcc:
 String_MoveEff:
 	db "KNS/@" ; "EFF/@"
 String_MoveNoPower:
-	db "---@"
+	db "---@" ; "---@"
 
 PlaceMoveScreenArrows:
 	call PlaceMoveScreenLeftArrow

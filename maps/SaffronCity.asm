@@ -162,7 +162,7 @@ SaffronCityCooltrainerMText:
 	done
 
 SaffronCityCooltrainerFText:
-	text "Dit is SILPH B.V," ; "This is SILPH CO.,"
+	text "Dit is SILPH B.V.," ; "This is SILPH CO.,"
 	line "bekend van hun" ; "famous for #MON"
 	cont "#MON-producten." ; "merchandise."
 
@@ -226,14 +226,14 @@ SaffronCityLass2Text:
 	done
 
 SaffronCitySignText:
-	text "SAFFRON CITY" ; "SAFFRON CITY"
+	text "SAFFRAANSTAD" ; "SAFFRON CITY"
 
 	para "Glanzend, Gouden" ; "Shining, Golden"
 	line "Land van de Handel" ; "Land of Commerce"
 	done
 
 SaffronGymSignText:
-	text "SAFFRON CITY" ; "SAFFRON CITY"
+	text "SAFFRAANSTAD" ; "SAFFRON CITY"
 	line "#MON-GYMLEIDER:" ; "#MON GYM"
 	cont "SABRINA" ; "LEADER: SABRINA"
 
@@ -257,7 +257,7 @@ MrPsychicsHouseSignText:
 	done
 
 SaffronCityMagnetTrainStationSignText:
-	text "SAFFRON CITY" ; "SAFFRON CITY"
+	text "SAFFRAANSTAD" ; "SAFFRON CITY"
 	line "ZWEEFTREIN-STATION" ; "MAGNET TRAIN"
 	;cont "STATION" ; "STATION"
 	done

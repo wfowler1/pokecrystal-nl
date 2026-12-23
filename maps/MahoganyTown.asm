@@ -144,7 +144,7 @@ RageCandyBarMerchantTryOneText:
 
 	para "Ik zie dat je" ; "I see you're new"
 	line "nieuw bent in" ; "in MAHOGANY TOWN."
-	cont "MAHOGANY TOWN." ;
+	cont "MAHONIEDORP." ;
 
 	para "Omdat je nieuw" ; "Since you're new,"
 	line "bent, probeer" ; "you should try a"
@@ -224,7 +224,7 @@ MahoganyTownLassText:
 	done
 
 MahoganyTownSignText:
-	text "MAHOGANY TOWN"
+	text "MAHONIEDORP" ; "MAHOGANY TOWN"
 
 	para "Welkom bij het" ; "Welcome to the"
 	line "Huis van de Ninja" ; "Home of the Ninja"
@@ -234,11 +234,11 @@ MahoganyTownRagecandybarSignText:
 	text "Probeer de WOEDE-" ; "While visiting"
 	line "REEP tijdens je" ; "MAHOGANY TOWN, try"
 	cont "bezoek aan" ; "a RAGECANDYBAR!"
-	cont "MAHOGANY TOWN!" ;
+	cont "MAHONIEDORP!" ;
 	done
 
 MahoganyGymSignText:
-	text "MAHOGANY TOWN"
+	text "MAHONIEDORP" ; "MAHOGANY TOWN"
 	line "#MON-GYMLEIDER:"
 	cont "PRYCE" ; "LEADER: PRYCE"
 

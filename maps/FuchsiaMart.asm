@@ -22,17 +22,16 @@ FuchsiaMartCooltrainerFScript:
 
 FuchsiaMartFisherText:
 	text "Ik wou wat" ; "I was hoping to"
-	line "SAFARIZONE-" ; "buy some SAFARI"
+	line "SAFARIGEBIED-" ; "buy some SAFARI"
 
 	para "souvenirs kopen," ; "ZONE souvenirs,"
 	line "maar het is dicht…" ; "but it's closed…"
 	done
 
 FuchsiaMartCooltrainerFText:
-	text "De kleindochter" ; "The SAFARI ZONE"
-	line "van de SAFARIZONE-" ; "WARDEN's grand-"
-	cont "OPZICHTER leeft" ; "daughter lives in"
-	cont "in de stad." ; "town."
+	text "De dochter van de" ; "The SAFARI ZONE"
+	line "opzichter woont in" ; "WARDEN's grand-"
+	cont "de stad." ; "daughter lives in"
 	done
 
 FuchsiaMart_MapEvents:

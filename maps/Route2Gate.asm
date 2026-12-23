@@ -19,8 +19,8 @@ Route2GateScientistText:
 	line "dat je hier was." ; "you were out here."
 
 	para "PROF.OAK's LAB is" ; "PROF.OAK's LAB is"
-	line "dichtbij in PALLET" ; "nearby in PALLET"
-	cont "TOWN."
+	line "dichtbij in" ; "nearby in PALLET"
+	cont "PALETDORP." ; "TOWN."
 	done
 
 Route2Gate_MapEvents:

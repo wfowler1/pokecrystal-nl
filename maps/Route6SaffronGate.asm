@@ -27,8 +27,8 @@ Route6SaffronGuardScript:
 	end
 
 Route6SaffronGuardWelcomeText:
-	text "Welkom in SAFFRON" ; "Welcome to SAFFRON"
-	line "CITY, thuisbasis" ; "CITY, home of the"
+	text "Welkom in" ; "Welcome to SAFFRON"
+	line "SAFFRAANSTAD, huis" ; "CITY, home of the"
 	cont "van de ZWEEFTREIN!" ; "MAGNET TRAIN!"
 
 	para "…Dat zou ik nor-" ; "…That's what I'd"

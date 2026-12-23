@@ -138,12 +138,12 @@ BugCatcherDougAfterBattleText:
 Route2SignText:
 	text "ROUTE 2"
 
-	para "VIRIDIAN CITY -"
-	line "PEWTER CITY"
+	para "VIRIDAANSTAD -" ; "VIRIDIAN CITY -"
+	line "PEAUTERSTAD" ; "PEWTER CITY"
 	done
 
 Route2DiglettsCaveSignText:
-	text "GRAAFJE-GROT" ; "DIGLETT'S CAVE"
+	text "GRAAFJESGROT" ; "DIGLETT'S CAVE"
 	done
 
 Route2_MapEvents:

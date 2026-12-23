@@ -285,7 +285,7 @@ LakeOfRageLanceRadioSignalText:
 	text "LANCE: Uitstekend!" ; "LANCE: Excellent!"
 
 	para "Het lijkt dat de" ; "It seems that the"
-	line "MAGIKARP worden" ; "LAKE's MAGIKARP"
+	line "MAGIKARPER worden" ; "LAKE's MAGIKARP"
 
 	para "gedwongen om te" ; "are being forced"
 	line "evolueren." ; "to evolve."

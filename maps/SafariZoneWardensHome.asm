@@ -33,7 +33,7 @@ WardensHomeBookshelf:
 
 WardensGranddaughterText1:
 	text "Mijn opa is de" ; "My grandpa is the"
-	line "SAFARIZONE-" ; "SAFARI ZONE WAR-"
+	line "SAFARIGEBIED-" ; "SAFARI ZONE WAR-"
 	cont "BOSWACHTER." ; "DEN."
 
 	para "Tenminste, dat" ; "At least he was…"
@@ -47,16 +47,17 @@ WardensGranddaughterText1:
 
 	para "Zo stopte hij" ; "He quit running"
 	line "zomaar met de" ; "SAFARI ZONE just"
-	cont "SAFARIZONE." ; "like that."
+	cont "SAFARIGEBIED." ; "like that."
 	done
 
 WardensGranddaughterText2:
 	text "Veel mensen waren" ; "Many people were"
 	line "teleurgesteld dat" ; "disappointed that"
 
-	para "SAFARIZONE dicht-" ; "SAFARI ZONE closed"
-	line "ging, maar Opa" ; "down, but Grandpa"
-	cont "is zo koppig…" ; "is so stubborn…"
+	para "SAFARIGEBIED" ; "SAFARI ZONE closed"
+	line "dichtging, maar" ; "down, but Grandpa"
+	cont "Opa" ; "is so stubborn…"
+	cont "is zo koppig…"
 	done
 
 WardenPhotoText:

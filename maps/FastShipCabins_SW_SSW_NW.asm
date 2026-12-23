@@ -211,7 +211,7 @@ FastShipBedText2:
 FastShipArrivedOlivineText:
 	text "SNELSCHIP S.S.AQUA" ; "FAST SHIP S.S.
 	line "is aangekomen in" ; "has arrived in"
-	cont "OLIVINE CITY." ; "OLIVINE CITY."
+	cont "OLIVIJNDAM." ; "OLIVINE CITY."
 	done
 
 FastShipArrivedVermilionText:

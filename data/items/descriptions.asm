@@ -767,7 +767,7 @@ CardKeyDesc:
 
 MachinePartDesc:
 	db   "Onderdeel uit de" ; "A machine part for"
-	next "STROOMCENTRALE.@" ; "the POWER PLANT.@"
+	next "ENERGIECENTRALE.@" ; "the POWER PLANT.@"
 
 EggTicketDesc:
 	db   "Gebruik in Golden-" ; "May use at Golden-"

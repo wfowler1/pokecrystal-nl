@@ -231,7 +231,7 @@ RuinsOfAlphResearchCenterScientist3_PrinterAvailable:
 
 	para "Hier vind je de" ; "I've set up the"
 	line "printer voor" ; "printer here for"
-	cont "UNOWN." ; "handling UNOWN."
+	cont "ONKEND." ; "handling UNOWN."
 
 	para "Gebruik hem maar" ; "Feel free to use"
 	line "wanneer je wil." ; "it anytime."

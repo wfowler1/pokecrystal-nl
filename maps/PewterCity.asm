@@ -119,13 +119,13 @@ PewterCityGrampsText_GotSilverWing:
 	done
 
 PewterCitySignText:
-	text "PEWTER CITY"
+	text "PEAUTERSTAD" ; "PEWTER CITY"
 	line "Een Steengrijze" ; "A Stone Gray City"
 	cont "Stad" ;
 	done
 
 PewterGymSignText:
-	text "PEWTER CITY"
+	text "PEAUTERSTAD" ; "PEWTER CITY"
 	line "#MON-GYMLEIDER:"
 	cont "BROCK" ; "LEADER: BROCK"
 
@@ -154,7 +154,7 @@ PewterCityMtMoonGiftShopSignText:
 
 PewterCityWelcomeSignText:
 	text "WELKOM IN" ; "WELCOME TO"
-	line "PEWTER CITY!"
+	line "PEAUTERSTAD!" ; "PEWTER CITY!"
 	done
 
 PewterCity_MapEvents:

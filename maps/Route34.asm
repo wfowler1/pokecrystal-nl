@@ -517,7 +517,7 @@ YoungsterSamuelBeatenText:
 
 YoungsterSamuelMobileText: ; unreferenced
 	text "Ben je bekend met" ; "Have you been to"
-	line "GOLDENROD CITY?" ; "GOLDENROD CITY?"
+	line "GULDENSTAD?" ; "GOLDENROD CITY?"
 
 	para "Was je niet onder" ; "Weren't you amazed"
 	line "de indruk van het" ; "by how they've"
@@ -732,8 +732,8 @@ Route34IlexForestSignText:
 Route34SignText:
 	text "ROUTE 34" ; "ROUTE 34"
 
-	para "GOLDENROD CITY -" ; "GOLDENROD CITY -"
-	line "AZALEA TOWN" ; "AZALEA TOWN"
+	para "GULDENSTAD -" ; "GOLDENROD CITY -"
+	line "AZALEADORP" ; "AZALEA TOWN"
 
 	para "EIKENWOUD" ; "ILEX FOREST"
 	line "GENE ZIJDE" ; "SOMEWHERE BETWEEN"

@@ -401,15 +401,15 @@ TuscanyNotTuesdayText:
 Route29Sign1Text:
 	text "ROUTE 29"
 
-	para "CHERRYGROVE CITY -"
-	line "NEW BARK TOWN"
+	para "KERSENBURG -" ; "CHERRYGROVE CITY -"
+	line "NIEUWLOOF" ; "NEW BARK TOWN"
 	done
 
 Route29Sign2Text:
 	text "ROUTE 29"
 
-	para "CHERRYGROVE CITY -"
-	line "NEW BARK TOWN"
+	para "KERSENBURG -" ; "CHERRYGROVE CITY -"
+	line "NIEUWLOOF" ; "NEW BARK TOWN"
 	done
 
 Route29_MapEvents:

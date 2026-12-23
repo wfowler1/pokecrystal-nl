@@ -294,10 +294,10 @@ CooltrainermGavenAfterText:
 	text "Om bij de #MON" ; "To get to #MON"
 	line "LEAGUE te komen," ; "LEAGUE, you have"
 
-	para "moet je door" ; "to get through"
-	line "VICTORY ROAD heen." ; "VICTORY ROAD."
+	para "moet je door de" ; "to get through"
+	line "OVERWINNINGSWEG." ; "VICTORY ROAD."
 
-	para "Maar VICTORY ROAD" ; "But VICTORY ROAD"
+	para "Maar die route" ; "But VICTORY ROAD"
 	line "is moeilijk." ; "is tough."
 
 	para "Praktisch niemand" ; "Practically nobody"

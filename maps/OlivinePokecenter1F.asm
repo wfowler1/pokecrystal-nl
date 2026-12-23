@@ -38,7 +38,7 @@ OlivinePokecenter1FFisherText:
 
 OlivinePokecenter1FTeacherText:
 	text "Er is iemand" ; "There's a person"
-	line "in CIANWOOD CITY" ; "in CIANWOOD CITY"
+	line "in AZUURDAM" ; "in CIANWOOD CITY"
 	cont "over de zee." ; "across the sea."
 
 	para "Ik hoorde hem" ; "I heard him brag-"

@@ -40,17 +40,17 @@ BattleTowerOutsideYoungsterText_NotYetOpen: ; unreferenced
 	done
 
 BattleTowerOutsideYoungsterText_Mobile: ; unreferenced
-	text "Wow, the BATTLE"
-	line "TOWER is huge!"
+	text "Wauw, de GEVECHTS-" ; "Wow, the BATTLE"
+	line "TOREN is giga!" ; "TOWER is huge!"
 
-	para "Since there are a"
-	line "whole bunch of"
+	para "Met alle trainers" ; "Since there are a"
+	line "daar binnen, zijn" ; "whole bunch of"
 
-	para "trainers inside,"
-	line "there must also be"
+	para "er vast ook" ; "trainers inside,"
+	line "veel verschillende" ; "there must also be"
 
-	para "a wide variety of"
-	line "#MON."
+	para "soorten #MON" ; "a wide variety of"
+	line "te zien." ; "#MON."
 	done
 
 BattleTowerOutsideYoungsterText:
@@ -119,8 +119,8 @@ BattleTowerOutsideSignText:
 
 BattleTowerOutsideText_DoorsClosed: ; unreferenced
 ; originally shown when the Battle Tower was closed
-	text "The BATTLE TOWER's"
-	line "doors are closed…"
+	text "De GEVECHTSTOREN" ; "The BATTLE TOWER's"
+	line "is gesloten…" ; "doors are closed…"
 	done
 
 BattleTowerOutsideText_DoorsOpen: ; unreferenced

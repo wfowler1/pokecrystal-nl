@@ -191,9 +191,9 @@ Route19Fisher1Text:
 	cont "onderhoud." ; "construction."
 
 	para "Ga zuidwaarts via" ; "If you want to get"
-	line "PALLET TOWN als" ; "to CINNABAR, you'd"
+	line "PALETDORP als" ; "to CINNABAR, you'd"
 
-	para "je naar CINNABAR" ; "beter zuidwaarts" ; "better go south"
+	para "je naar CINNABER" ; "beter zuidwaarts" ; "better go south"
 	line "toe wil gaan." ; "from PALLET TOWN."
 	done
 
@@ -219,7 +219,7 @@ Route19Fisher2Text_RocksCleared:
 Route19SignText:
 	text "ROUTE 19" ; "ROUTE 19"
 
-	para "FUCHSIA CITY -" ; "FUCHSIA CITY -"
+	para "FUCHSIASTAD -" ; "FUCHSIA CITY -"
 	line "ZEESCHUIM-EILANDEN" ; "SEAFOAM ISLANDS"
 	done
 

@@ -189,7 +189,7 @@ EcruteakPokecenter1FPokefanMTextMobile:
 	para "Waar, vraag je?" ; "Where, you ask?"
 
 	para "Het is even voor-" ; "It's a little past"
-	line "bij OLIVINE CITY." ; "OLIVINE CITY."
+	line "bij OLIVIJNDAM." ; "OLIVINE CITY."
 	done
 
 EcruteakPokecenter1FCooltrainerFText:

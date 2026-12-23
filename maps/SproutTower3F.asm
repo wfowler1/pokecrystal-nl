@@ -207,7 +207,7 @@ SageLiSeenText:
 	text "Wat goed dat je" ; "So good of you to"
 	line "bent gekomen!" ; "come here!"
 
-	para "SPROUT-TOREN is" ; "SPROUT TOWER is a"
+	para "SCHEUTTOREN is" ; "SPROUT TOWER is a"
 	line "een trainingsplek." ; "place of training."
 
 	para "Mensen en #MON" ; "People and #MON"

@@ -977,7 +977,7 @@ _AnimationTypeText:: ; unreferenced
 	text " @"
 	text_ram wStringBuffer1 ; MaxLength 14
 	text_start
-	line "Animation type @"
+	line "Animation type @" ; "Animation type @"
 	text_ram wStringBuffer2 ; MaxLength 3
 	text_end
 

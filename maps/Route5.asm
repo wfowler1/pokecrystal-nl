@@ -27,7 +27,7 @@ Route5PokefanMText:
 Route5UndergroundPathSignText:
 	text "ONDERGRONDS PAD" ; "UNDERGROUND PATH"
 
-	para "CERULEAN CITY -"
+	para "CERULEUMSTAD -" ; "CERULEAN CITY -"
 	line "VERMILION CITY"
 	done
 

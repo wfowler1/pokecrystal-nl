@@ -99,7 +99,7 @@ SaffronPokecenter1FFisherReturnedMachinePartText:
 	done
 
 SaffronPokecenter1FYoungsterText:
-	text "SILPH B.V's" ; "SILPH CO.'s HEAD"
+	text "SILPH B.V.'s" ; "SILPH CO.'s HEAD"
 	line "HOOFDKANTOOR en" ; "OFFICE and the"
 
 	para "het ZWEEFTREIN-" ; "MAGNET TRAIN STA-"

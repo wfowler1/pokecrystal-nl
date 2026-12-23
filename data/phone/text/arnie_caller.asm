@@ -88,7 +88,7 @@ ArnieReminderText:
 	line "nu?" ; "now?"
 
 	para "Laten we vechten." ; "Let's battle. I'll"
-	line "ik wacht op je" ; "be waiting for you"
+	line "Ik wacht op je" ; "be waiting for you"
 	cont "op @" ; "on @"
 	text_ram wStringBuffer5 ; MaxLength 14
 	text "!" ; "!"

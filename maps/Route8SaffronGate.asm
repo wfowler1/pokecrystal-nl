@@ -10,8 +10,9 @@ Route8SaffronGateOfficerScript:
 	jumptextfaceplayer Route8SaffronGateOfficerText
 
 Route8SaffronGateOfficerText:
-	text "Ben je in LAVENDER" ; "Have you been to"
-	line "TOWN geweest?" ; "LAVENDER TOWN?"
+	text "Ben je in" ; "Have you been to"
+	line "LAVENDELVEEN" ; "LAVENDER TOWN?"
+	cont "geweest?"
 
 	para "Er is daar een" ; "There's a tall"
 	line "hoge RADIOTOREN." ; "RADIO TOWER there."

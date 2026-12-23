@@ -42,10 +42,10 @@ ElmPhoneAssistantText:
 	text "Hallo, <PLAY_G>?" ; "Hello, <PLAY_G>?"
 
 	para "Heb je mijn assi-" ; "Did you see my"
-	line "stent gezien? Hij" ; "assistant? He's at"
+	line "stent gezien in" ; "assistant? He's at"
 
-	para "is in het #MON-" ; "the #MON CENTER"
-	line "CENTRUM in VIOLET." ; "#MON" "in VIOLET CITY."
+	para "het #MONCENTRUM" ; "the #MON CENTER"
+	line "van VIOOLHOVEN?" ; "#MON" "in VIOLET CITY."
 	done
 
 ElmPhoneHowIsTheEggText:
@@ -153,8 +153,8 @@ ElmPhoneEggAssistantText:
 	para "Mijn assistent is" ; "My assistant is at"
 	line "in het #MONCEN-" ; "the #MON CENTER"
 
-	para "TRUM in VIOLET" ; "in VIOLET CITY. "
-	line "CITY. Kun je met" ; "Could you talk to"
+	para "TRUM in VIOOL-" ; "in VIOLET CITY. "
+	line "HOVEN. Kun je met" ; "Could you talk to"
 	cont "hem spreken?" ; "him?"
 	done
 

@@ -71,8 +71,8 @@ BirdKeeperBobAfterBattleText:
 Route18SignText:
 	text "ROUTE 18"
 
-	para "CELADON CITY -"
-	line "FUCHSIA CITY"
+	para "ZEEGROENSTAD -" ; "CELADON CITY -"
+	line "FUCHSIASTAD" ; "FUCHSIA CITY"
 	done
 
 Route18_MapEvents:

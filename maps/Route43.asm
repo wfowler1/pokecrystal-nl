@@ -466,14 +466,14 @@ Route43Sign1Text:
 	text "ROUTE 43"
 
 	para "MEER VAN RAZERNIJ" ; "LAKE OF RAGE -"
-	line "MAHOGANY TOWN"
+	line "MAHONIEDORP" ; "MAHOGANY TOWN"
 	done
 
 Route43Sign2Text:
 	text "ROUTE 43"
 
 	para "MEER VAN RAZERNIJ" ; "LAKE OF RAGE -"
-	line "MAHOGANY TOWN"
+	line "MAHONIEDORP" ; "MAHOGANY TOWN"
 	done
 
 Route43TrainerTipsText:
